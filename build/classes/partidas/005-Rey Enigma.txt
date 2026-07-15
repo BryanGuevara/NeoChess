@@ -1,37 +1,43 @@
-[Jugador "Rey Enigma"]
-[IA "MiniMax"]
-[Ganador "Rey Enigma"]
-[Fecha "2026-04-09 16:15"]
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.04.09"]
+[Round "-"]
+[White "Rey Enigma IA"]
+[Black "MiniMax"]
+[Result "1-0"]
+[Variant "Standard"]
+[FEN "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"]
+[Termination "Checkmate"]
 
-1.Nf3 f6
-2.e4 c6
-3.Nc3 Nh6
-4.d4 Qc7
-5.Bxh6 gxh6
-6.Bd3 Rg8
-7.O-O Qf4
-8.h3 a5
-9.Kh1 Ra7
-10.e5 fxe5
-11.Ne2 Qf6
-12.Bxh7 Rg7
-13.dxe5 Qf7
-14.Qd4 Ra6
-15.Bd3 e6
-16.Bxa6 Nxa6
-17.Rd1 Qg6
-18.Nf4 Qxc2
-19.Nxe6 dxe6
-20.Qd8 Kf7
-21.Qxc8 Qxb2
-22.Rb1 Qxa2
-23.Rxb7 Kg8
-24.Rxg7 Kxg7
-25.Qxa6 Qd5
-26.Rc1 Ba3
-27.Rxc6 Qd1
-28.Kh2 Qa4
-29.Rc7 Kg8
-30.Qxe6 Kh8
-31.Qxh6 Kg8
-32.Qg7#
+1. Nf3 f6
+2. e4 c6
+3. Nc3 Nh6
+4. d4 Qc7
+5. Bxh6 gxh6
+6. Bd3 Rg8
+7. O-O Qf4
+8. h3 a5
+9. Kh1 Ra7
+10. e5 fxe5
+11. Ne2 Qf6
+12. Bxh7 Rg7
+13. dxe5 Qf7
+14. Qd4 Ra6
+15. Bd3 e6
+16. Bxa6 Nxa6
+17. Rd1 Qg6
+18. Nf4 Qxc2
+19. Nxe6 dxe6
+20. Qd8 Kf7
+21. Qxc8 Qxb2
+22. Rb1 Qxa2
+23. Rxb7 Kg8
+24. Rxg7+ Kxg7
+25. Qxa6 Qd5
+26. Rc1 Ba3
+27. Rxc6 Qd1
+28. Kh2 Qa4
+29. Rc7 Kg8
+30. Qxe6 Kh8
+31. Qxh6+ Kg8
+32. Qg7#

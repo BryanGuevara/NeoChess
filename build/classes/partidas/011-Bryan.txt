@@ -1,0 +1,41 @@
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.04.15"]
+[Round "-"]
+[White "Bryan"]
+[Black "MiniMax"]
+[Result "1-0"]
+[Variant "Chino"]
+[FEN "xneqkenx/pppppppp/8/8/8/8/PPPPPPPP/XNEQKENX w - - 0 1"]
+[Termination "White resigned"]
+
+1. d4 Xxa2
+2. c3 b5
+3. e3 Xxh2
+4. Xxh7 Xa6
+5. Xxa7 Xe6+
+6. Ne2 Xh1+
+7. Kd2 Xxd1
+8. Kxd1 Nc6
+9. Xa8 Nb8
+10. Nf4 Xf6
+11. Nd5 Xxf1
+12. Xh5 e6
+13. Xe5+ exd5
+14. Ea3 Qg5
+15. Xxb5 Qg4+
+16. Ke1 Kd8
+17. Kxf1 18. f3 Qg3
+19. Ke2 c6
+20. Xc5 Qxg2+
+21. Kd3 Qxb2
+22. Xxc8 Qxb1+
+23. Kd2 Qb2+
+24. Kd1 Qxa3
+25. Xxf8+ Qxa8
+26. e4 Ke8
+27. c4 Qa4+
+28. Kc1 Qxc4+
+29. Kb2 Kxf8
+30. exd5 cxd5
+31. f4 Qxd4+

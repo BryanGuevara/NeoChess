@@ -1,0 +1,15 @@
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.04.15"]
+[Round "-"]
+[White "Bryan"]
+[Black "MiniMax"]
+[Result "1-0"]
+[Variant "Sandbox"]
+[FEN "K2R4/3R4/8/8/8/8/8/7k w - - 0 1"]
+[Termination "Checkmate"]
+
+1. Rh8+ Kg2
+2. Rf7 Kg1
+3. Rg8+ Kh1
+4. Rh7#

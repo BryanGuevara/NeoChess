@@ -12,7 +12,6 @@ import clases.*;
 import java.awt.image.BufferedImage;
 import java.io.File;
 import java.io.FileWriter;
-import java.io.IOException;
 import java.util.*;
 import java.util.List;
 import javax.imageio.ImageIO;
@@ -29,6 +28,7 @@ public class Tablero extends javax.swing.JFrame {
 
     private int tamanioTablero = 1;
     private int[][] tablero;
+    private int[][] tableroInicial;
     private Casilla casillaSeleccionada = null;
     private boolean turnoJugador = true;
 
@@ -38,17 +38,31 @@ public class Tablero extends javax.swing.JFrame {
 
     private String nombreJugador;
     private String partidaJugada;
+    List<String> movimientosFEN = new ArrayList<>();
+
+    String movIA;
+    String mov;
+
+    private String partidaJugadaStyle;
     private int partidaRonda = 1;
     private int puntoJugador = 0;
     private int puntoIA = 0;
+    private int modo = 5;
 
-    private Map<Integer, String> piezasBlancas = new HashMap<>();
+    private String finJuego = "Checkmate";
+
+    String tema = "invertir";
 
     public Tablero() {
+    }
+
+    public Tablero(int modoGame, String nameGame, String Player) {
         initComponents();
 
-        setTitle("Neo Chess");
+        setTitle(nameGame);
         setLocationRelativeTo(null);
+        nombreJugador = Player;
+        modo = modoGame;
 
         if (nombreJugador == null) {
             pedirNombre();
@@ -62,32 +76,31 @@ public class Tablero extends javax.swing.JFrame {
 
         TxtJugadores.setText(nombreJugador + " - " + puntoJugador + " : " + puntoIA + " - MiniMax");
         jTextPane1.setText("Encantado de conocerte " + nombreJugador + " tengamos una buena partida.");
-        jTextPane2.setText(partidaJugada);
+        TxtPanelFen.setContentType("text/html");
+        TxtPanelFen.setText(partidaJugadaStyle);
+        partidaJugada = generarHTMLPartida();
 
         logica = new TableroLogica();
 
-        ia = new IA(logica, 4, this);
+        ia = new IA(logica, 5, this);
         dialogo = new Dialogo();
 
         tablero = logica.tablero;
-
-        piezasBlancas.put(1, "img/peon_blanco.png");
-        piezasBlancas.put(2, "img/torre_blanca.png");
-        piezasBlancas.put(3, "img/caballo_blanco.png");
-        piezasBlancas.put(4, "img/alfil_blanco.png");
-        piezasBlancas.put(5, "img/dama_blanca.png");
-        piezasBlancas.put(6, "img/elefante_blanca.png");
-        piezasBlancas.put(7, "img/campeon_blanco.png");
-        piezasBlancas.put(8, "img/centauro_blanca.png");
-        piezasBlancas.put(9, "img/Canion_blanca.png");
-        piezasBlancas.put(10, "img/amazona_blanca.png");
-        piezasBlancas.put(99, "img/amazona_infected_blanca.png");
-        piezasBlancas.put(100, "img/rey_blanca.png");
 
         reiniciarJuego();
         jPanel1.setLayout(new GridLayout(tamanioTablero, tamanioTablero));
         generarTableroVisual();
 
+    }
+
+    public int[][] copiarTablero(int[][] original) {
+        int[][] copia = new int[original.length][original[0].length];
+
+        for (int i = 0; i < original.length; i++) {
+            System.arraycopy(original[i], 0, copia[i], 0, original[i].length);
+        }
+
+        return copia;
     }
 
     public void generarTableroVisual() {
@@ -102,37 +115,33 @@ public class Tablero extends javax.swing.JFrame {
                 // Asignar imagen de pieza
                 int pieza = tablero[i][j];
                 if (pieza != 0) {
-                    String ruta = piezasBlancas.get(Math.abs(pieza));
+
+                    Pieza p = Piezas.get(Math.abs(pieza));
+                    String ruta = null;
+
+                    if (p != null) {
+                        ruta = p.getImg();
+                    }
+
                     ImageIcon icon;
                     try {
                         BufferedImage img;
-                        if (pieza > 0) {
-                            img = ImageIO.read(getClass().getResourceAsStream("/img/" + new File(ruta).getName()));
+
+                        if (ruta != null) {
+                            img = ImageIO.read(getClass().getResourceAsStream(ruta));
                         } else {
-                            img = ImageIO.read(getClass().getResourceAsStream("/img/" + new File(ruta).getName()));
-                            // invertir colores
-                            BufferedImage invertida = new BufferedImage(img.getWidth(), img.getHeight(), BufferedImage.TYPE_INT_ARGB);
-                            for (int x = 0; x < img.getWidth(); x++) {
-                                for (int y = 0; y < img.getHeight(); y++) {
-                                    int rgb = img.getRGB(x, y);
-                                    int alpha = (rgb >> 24) & 0xff;
-                                    int red = 255 - ((rgb >> 16) & 0xff);
-                                    int green = 255 - ((rgb >> 8) & 0xff);
-                                    int blue = 255 - (rgb & 0xff);
-                                    int nuevoRGB = (alpha << 24) | (red << 16) | (green << 8) | blue;
-                                    invertida.setRGB(x, y, nuevoRGB);
-                                }
-                            }
-                            img = invertida;
+                            img = null;
                         }
 
-                        // Escalar al tamaño del botón
+                        if (img != null && pieza < 0 && pieza != 13) {
+                            img = Colorear.aplicarTema(img, tema);
+                        }
                         Image scaled = img.getScaledInstance(botonSize, botonSize, Image.SCALE_SMOOTH);
                         icon = new ImageIcon(scaled);
 
-                    } catch (IOException e) {
+                    } catch (Exception e) {
                         e.printStackTrace();
-                        icon = new ImageIcon(); // imagen vacía en caso de error
+                        icon = new ImageIcon();
                     }
 
                     boton.setIcon(icon);
@@ -205,12 +214,15 @@ public class Tablero extends javax.swing.JFrame {
             }
         }
 
-        // ✅ SI ES MOVIMIENTO VÁLIDO
         if (movSeleccionado != null) {
 
-            System.out.println(nombreJugador + ": " + aNotacionSimple(movSeleccionado, tablero));
-            partidaJugada += partidaRonda + "." + aNotacionSimple(movSeleccionado, tablero) + " ";
-            jTextPane2.setText(partidaJugada);
+            mov = aNotacionSimple(movSeleccionado, tablero);
+
+            partidaJugada += partidaRonda + ". " + mov + " ";
+            movimientosFEN.add(mov);
+
+            TxtPanelFen.setText(generarHTMLPartida());
+            partidaRonda++;
             partidaRonda++;
 
             int pieza = tablero[movSeleccionado.fromFila][movSeleccionado.fromCol];
@@ -224,13 +236,18 @@ public class Tablero extends javax.swing.JFrame {
 
             logica.hacerMovimiento(tablero, movSeleccionado);
 
-            // 🔥 JAQUE MATE ENEMIGO
+            // 🔥 JAQUE MATE ENEMIGO (JUGADOR GANA)
             if (logica.esJaqueMate(tablero, false)) {
+
+                generarTableroVisual();   // 👈 FIX VISUAL
+                jPanel1.repaint();        // 👈 asegura render
+
                 if (partidaJugada.length() > 0) {
-                    partidaJugada = partidaJugada.substring(0, partidaJugada.length() - 1) + "#";
-                    jTextPane2.setText(partidaJugada);
+                    partidaJugada = partidaJugada.substring(0, partidaJugada.length() - 2) + "#";
+                    TxtPanelFen.setText(partidaJugada);
                 }
-                guardarPartida(nombreJugador);
+
+                guardarPartida(nombreJugador, nombreJugador, "MiniMax");
                 mostrarFinJuego("Ganaste");
                 return;
             }
@@ -252,19 +269,27 @@ public class Tablero extends javax.swing.JFrame {
                         Movimiento movimientoIA = get();
 
                         if (movimientoIA != null) {
-                            System.out.println("MiniMax: " + aNotacionSimple(movimientoIA, tablero));
-                            partidaJugada += aNotacionSimple(movimientoIA, tablero) + "\n";
-                            jTextPane2.setText(partidaJugada);
+                            movIA = aNotacionSimple(movimientoIA, tablero);
+
+                            partidaJugada += movIA + "\n";
+                            movimientosFEN.add(movIA);
+
+                            TxtPanelFen.setText(generarHTMLPartida());
                             logica.hacerMovimiento(tablero, movimientoIA);
                         }
 
+                        // 🔥 JAQUE MATE (IA GANA)
                         if (logica.esJaqueMate(tablero, true)) {
 
+                            generarTableroVisual(); // 👈 FIX VISUAL FINAL
+                            jPanel1.repaint();
+
                             if (partidaJugada.length() > 0) {
-                                partidaJugada = partidaJugada.substring(0, partidaJugada.length() - 1) + "#";
-                                jTextPane2.setText(partidaJugada);
+                                partidaJugada = partidaJugada.substring(0, partidaJugada.length() - 2) + "#";
+                                TxtPanelFen.setText(partidaJugada);
                             }
-                            guardarPartida("MimiMax");
+
+                            guardarPartida("MiniMax", nombreJugador, "MiniMax");
                             mostrarFinJuego("Perdiste");
                             return;
                         }
@@ -285,7 +310,7 @@ public class Tablero extends javax.swing.JFrame {
             return;
         }
 
-        // 🔄 SI NO ES MOVIMIENTO VÁLIDO → CAMBIAR SELECCIÓN
+        // 🔄 RESELECCIÓN
         if (tablero[c.fila][c.col] > 0) {
 
             quitarColores();
@@ -304,7 +329,6 @@ public class Tablero extends javax.swing.JFrame {
             }
 
         } else {
-            // ❌ clic en vacío → limpiar selección
             casillaSeleccionada = null;
             quitarColores();
         }
@@ -315,7 +339,7 @@ public class Tablero extends javax.swing.JFrame {
 
         int eleccion = JOptionPane.showOptionDialog(
                 this,
-                "Elige promoción",
+                "Elige promocion",
                 "Promoción",
                 JOptionPane.DEFAULT_OPTION,
                 JOptionPane.PLAIN_MESSAGE,
@@ -378,11 +402,12 @@ public class Tablero extends javax.swing.JFrame {
         jScrollPane2 = new javax.swing.JScrollPane();
         jTextPane1 = new javax.swing.JTextPane();
         jScrollPane1 = new javax.swing.JScrollPane();
-        jTextPane2 = new javax.swing.JTextPane();
+        TxtPanelFen = new javax.swing.JTextPane();
+        jButton1 = new javax.swing.JButton();
 
         jTextField1.setText("jTextField1");
 
-        setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setDefaultCloseOperation(javax.swing.WindowConstants.DISPOSE_ON_CLOSE);
 
         jPanel1.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
 
@@ -411,8 +436,17 @@ public class Tablero extends javax.swing.JFrame {
         jTextPane1.setFont(new java.awt.Font("Segoe UI", 0, 24)); // NOI18N
         jScrollPane2.setViewportView(jTextPane1);
 
-        jTextPane2.setEditable(false);
-        jScrollPane1.setViewportView(jTextPane2);
+        TxtPanelFen.setEditable(false);
+        TxtPanelFen.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        jScrollPane1.setViewportView(TxtPanelFen);
+        TxtPanelFen.getAccessibleContext().setAccessibleDescription("text/html");
+
+        jButton1.setText("Rendirse");
+        jButton1.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButton1ActionPerformed(evt);
+            }
+        });
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
@@ -426,7 +460,10 @@ public class Tablero extends javax.swing.JFrame {
                     .addComponent(jScrollPane2, javax.swing.GroupLayout.Alignment.TRAILING)
                     .addComponent(TxtJugadores, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, 313, Short.MAX_VALUE)
                     .addComponent(jScrollPane1)
-                    .addComponent(TxtEmocion))
+                    .addComponent(TxtEmocion)
+                    .addGroup(layout.createSequentialGroup()
+                        .addComponent(jButton1, javax.swing.GroupLayout.PREFERRED_SIZE, 113, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(0, 0, Short.MAX_VALUE)))
                 .addContainerGap())
         );
         layout.setVerticalGroup(
@@ -434,6 +471,7 @@ public class Tablero extends javax.swing.JFrame {
             .addGroup(layout.createSequentialGroup()
                 .addContainerGap()
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addGroup(layout.createSequentialGroup()
                         .addComponent(TxtJugadores, javax.swing.GroupLayout.PREFERRED_SIZE, 50, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
@@ -441,15 +479,20 @@ public class Tablero extends javax.swing.JFrame {
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 115, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jScrollPane1))
-                    .addGroup(layout.createSequentialGroup()
-                        .addComponent(jPanel1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(0, 0, Short.MAX_VALUE)))
-                .addContainerGap())
+                        .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 381, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(jButton1)))
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
+        finJuego = "White resigned";
+        guardarPartida(nombreJugador, nombreJugador, "MiniMax");
+        mostrarFinJuego("Te haz rendido");
+    }//GEN-LAST:event_jButton1ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -479,16 +522,19 @@ public class Tablero extends javax.swing.JFrame {
     public void reiniciarJuego() {
 
         ModosJuego modos = new ModosJuego();
+        finJuego = "Checkmate";
+        ModosJuego.ConfiguracionJuego config = modos.gameMode(modo);
 
-        tablero = modos.gameMode(1);
+        tablero = config.tablero;
 
         tamanioTablero = tablero.length;
 
-        for (int i = 0; i < tablero.length; i++) {
-            System.out.println(Arrays.toString(tablero[i]));
-        }
+        tableroInicial = copiarTablero(tablero);
 
         turnoJugador = true;
+
+        logica.permitirEnroque = config.permitirEnroque;
+
         generarTableroVisual();
     }
 
@@ -528,11 +574,7 @@ public class Tablero extends javax.swing.JFrame {
         // ENROQUE
         // =========================
         if (Math.abs(pieza) == 100 && Math.abs(m.toCol - m.fromCol) == 2) {
-            if (m.toCol > m.fromCol) {
-                return "O-O"; // corto
-            } else {
-                return "O-O-O"; // largo
-            }
+            return (m.toCol > m.fromCol) ? "O-O" : "O-O-O";
         }
 
         // =========================
@@ -542,25 +584,38 @@ public class Tablero extends javax.swing.JFrame {
             case 1 ->
                 "";   // Peón
             case 2 ->
-                "R"; // Torre
+                "R";  // Torre
             case 3 ->
-                "N"; // Caballo
+                "N";  // Caballo
             case 4 ->
-                "B"; // Alfil
+                "B";  // Alfil
             case 5 ->
-                "Q"; // Dama
+                "Q";  // Dama
             case 6 ->
-                "E"; // Elefante
+                "E";  // Elefante
             case 7 ->
-                "C"; // Campeón
+                "C";  // Campeón
             case 8 ->
-                "T"; // Centauro
+                "T";  // Centauro
             case 9 ->
-                "X"; // Cañón
+                "X";  // Cañón
             case 10 ->
                 "A"; // Amazona
+
+            case 11 ->
+                "F"; // 🧩 Ficha
+            case 12 ->
+                "Cr"; // Corona
+            case 13 ->
+                "D"; // Duck
+
+            case 98 ->
+                "M"; // Mimic
+            case 99 ->
+                "I"; // Infected
             case 100 ->
-                "K";
+                "K"; // Rey
+
             default ->
                 "?";
         };
@@ -570,12 +625,44 @@ public class Tablero extends javax.swing.JFrame {
 
         boolean captura = tab[m.toFila][m.toCol] != 0;
 
-        if (Math.abs(pieza) == 1 && captura) {
-            char colOrigen = (char) ('a' + m.fromCol);
-            return "" + colOrigen + "x" + colDestino + filaDestino;
+        String notacion;
+
+        // =========================
+        // PEONES
+        // =========================
+        if (Math.abs(pieza) == 1) {
+            if (captura) {
+                char colOrigen = (char) ('a' + m.fromCol);
+                notacion = "" + colOrigen + "x" + colDestino + filaDestino;
+            } else {
+                notacion = "" + colDestino + filaDestino;
+            }
+        } else {
+            notacion = letra + (captura ? "x" : "") + colDestino + filaDestino;
         }
 
-        return letra + (captura ? "x" : "") + colDestino + filaDestino;
+        // =========================
+        // DETECTAR JAQUE (+)
+        // =========================
+        int[][] copia = copiarTablero(tab);
+
+        // ⚠️ guardar estado de la lógica
+        TableroLogica.Estado estado = logica.guardarEstado();
+
+        // hacer el movimiento en la copia
+        logica.hacerMovimiento(copia, m);
+
+        // detectar jaque al enemigo
+        boolean enemigo = (pieza > 0) ? false : true;
+
+        if (logica.enJaque(copia, enemigo)) {
+            notacion += "+";
+        }
+
+        // ⚠️ restaurar estado para no romper el motor
+        logica.restaurarEstado(estado);
+
+        return notacion;
     }
 
     public void pedirNombre() {
@@ -596,67 +683,307 @@ public class Tablero extends javax.swing.JFrame {
         jTextPane1.setText(frase);
     }
 
-    public void guardarPartida(String ganador) {
+    public String piezaAFEN(int pieza) {
+        return switch (pieza) {
+
+            case 1 ->
+                "P";
+            case -1 ->
+                "p";
+
+            case 2 ->
+                "R";
+            case -2 ->
+                "r";
+
+            case 3 ->
+                "N";
+            case -3 ->
+                "n";
+
+            case 4 ->
+                "B";
+            case -4 ->
+                "b";
+
+            case 5 ->
+                "Q";
+            case -5 ->
+                "q";
+
+            case 100 ->
+                "K";
+            case -100 ->
+                "k";
+
+            // piezas custom
+            case 6 ->
+                "E";
+            case -6 ->
+                "e";
+
+            case 7 ->
+                "C";
+            case -7 ->
+                "c";
+
+            case 8 ->
+                "T";
+            case -8 ->
+                "t";
+
+            case 9 ->
+                "X";
+            case -9 ->
+                "x";
+
+            case 10 ->
+                "A";
+            case -10 ->
+                "a";
+
+            case 11 ->
+                "F"; // ficha
+            case -11 ->
+                "f";
+
+            case 12 ->
+                "Cr"; // corona (mejor evitar símbolos raros si exportas)
+            case -12 ->
+                "cr";
+
+            case 13 ->
+                "D";
+            case -13 ->
+                "d";
+
+            case 98 ->
+                "M";
+            case -98 ->
+                "m";
+
+            case 99 ->
+                "S";
+            case -99 ->
+                "s";
+
+            default ->
+                "?";
+        };
+    }
+
+    public String generarFEN(int[][] tab, boolean turnoBlancas) {
+        StringBuilder fen = new StringBuilder();
+
+        int n = tab.length;
+
+        for (int i = 0; i < n; i++) {
+            int vacias = 0;
+
+            for (int j = 0; j < n; j++) {
+                int p = tab[i][j];
+
+                if (p == 0) {
+                    vacias++;
+                    continue;
+                }
+
+                if (vacias > 0) {
+                    fen.append(vacias);
+                    vacias = 0;
+                }
+
+                fen.append(piezaAFEN(p));
+            }
+
+            if (vacias > 0) {
+                fen.append(vacias);
+            }
+
+            if (i < n - 1) {
+                fen.append("/");
+            }
+        }
+
+        String enroque = "-";
+
+        if (logica.permitirEnroque) {
+            enroque = "KQkq";
+        }
+
+        fen.append(" ");
+        fen.append(turnoBlancas ? "w" : "b");
+        fen.append(" ");
+        fen.append(enroque);
+        fen.append(" - 0 1");
+
+        return fen.toString();
+    }
+
+    public String resultadoPGN(String ganador, String white, String black) {
+        if (ganador == null) {
+            return "1/2-1/2";
+        }
+
+        if (ganador.equalsIgnoreCase(white)) {
+            return "1-0";
+        }
+        if (ganador.equalsIgnoreCase(black)) {
+            return "0-1";
+        }
+
+        return "1/2-1/2";
+    }
+
+    public String variantFromMode(int modo) {
+        return switch (modo) {
+            case 1 ->
+                "Standard";
+            case 2 ->
+                "Chino";
+            case 3 ->
+                "AllPieces";
+            case 4 ->
+                "Fairy";
+            case 100 ->
+                "Sandbox";
+            case 5 ->
+                "Chess960";
+            default ->
+                "Unknown";
+        };
+    }
+
+    public String generarCabeceraPGN(String resultado, int modo, int[][] tab) {
+        DateTimeFormatter f = DateTimeFormatter.ofPattern("yyyy.MM.dd");
+        String fecha = LocalDateTime.now().format(f);
+
+        String fen = generarFEN(tab, true);
+
+        return "[Event \"Bot Match\"]\n"
+                + "[Site \"Local Engine\"]\n"
+                + "[Date \"" + fecha + "\"]\n"
+                + "[Round \"-\"]\n"
+                + "[White \"" + nombreJugador + "\"]\n"
+                + "[Black \"MiniMax\"]\n"
+                + "[Result \"" + resultado + "\"]\n"
+                + "[Variant \"" + variantFromMode(modo) + "\"]\n"
+                + "[FEN \"" + fen + "\"]\n"
+                + "[Termination \"" + finJuego + "\"]\n\n";
+    }
+
+    public String generarNombreArchivo() {
+        File carpeta = new File("src/partidas");
+        if (!carpeta.exists()) {
+            carpeta.mkdirs();
+        }
+
+        File[] files = carpeta.listFiles((d, n) -> n.endsWith(".txt"));
+
+        int max = 0;
+
+        if (files != null) {
+            for (File f : files) {
+                if (f.getName().matches("\\d{3}-.*\\.txt")) {
+                    max = Math.max(max,
+                            Integer.parseInt(f.getName().substring(0, 3)));
+                }
+            }
+        }
+
+        return String.format("%03d-%s.txt", max + 1, nombreJugador);
+    }
+
+    public void guardarPartida(String ganador, String white, String black) {
         try {
             File carpeta = new File("src/partidas");
-
             if (!carpeta.exists()) {
                 carpeta.mkdirs();
             }
-            String contenido = partidaJugada;
 
-            DateTimeFormatter formato = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm");
-            String time = LocalDateTime.now().format(formato);
+            String resultado = resultadoPGN(ganador, white, black);
+            String cabecera = generarCabeceraPGN(resultado, modo, tableroInicial);
 
-            String cabecera = "[Jugador \"" + nombreJugador + "\"]\n"
-                    + "[IA \"MiniMax\"]\n"
-                    + "[Ganador \"" + ganador + "\"]\n"
-                    + "[Fecha \"" + time + "\"]\n\n";
+            int salto = partidaJugada.indexOf("\n");
 
-            contenido = contenido.replace(nombreJugador + " vs MiniMax\n", cabecera);
-
-            File[] archivos = carpeta.listFiles((dir, name) -> name.endsWith(".txt"));
-
-            int maxNumero = 0;
-
-            if (archivos != null) {
-                for (File f : archivos) {
-                    String nombre = f.getName();
-
-                    if (nombre.matches("\\d{3}-.*\\.txt")) {
-                        int numero = Integer.parseInt(nombre.substring(0, 3));
-                        if (numero > maxNumero) {
-                            maxNumero = numero;
-                        }
-                    }
-                }
+            if (salto != -1) {
+                partidaJugada = partidaJugada.substring(salto + 1);
             }
 
-            int nuevoNumero = maxNumero + 1;
+            String contenido = cabecera + partidaJugada;
 
-            String nombreArchivo = String.format("%03d-%s.txt", nuevoNumero, nombreJugador);
+            File archivo = new File(carpeta, generarNombreArchivo());
 
-            File archivoNuevo = new File(carpeta, nombreArchivo);
-
-            FileWriter writer = new FileWriter(archivoNuevo);
-            writer.write(contenido);
-            writer.close();
-
-            System.out.println("Partida guardada en: " + archivoNuevo.getAbsolutePath());
+            try (FileWriter w = new FileWriter(archivo)) {
+                w.write(contenido);
+            }
 
         } catch (Exception e) {
             e.printStackTrace();
         }
     }
 
+    public String generarHTMLPartida() {
+        StringBuilder html = new StringBuilder();
+
+        html.append("<html><body style='")
+                .append("font-family:Segoe UI, sans-serif;")
+                .append("background:linear-gradient(135deg,#1e1e1e,#252526);")
+                .append("color:white; padding:20px;'>");
+
+        html.append("<div style='max-width:600px; margin:auto; ")
+                .append("background:#2d2d30; border-radius:10px; ")
+                .append("box-shadow:0 0 15px rgba(0,0,0,0.5); padding:15px;'>");
+
+        html.append("<h2 style='color:#00d4ff; text-align:center; margin-bottom:15px;'>")
+                .append(nombreJugador)
+                .append(" vs MiniMax</h2>");
+
+        html.append("<table style='width:100%; border-collapse:collapse;'>");
+
+        for (int i = 0; i < movimientosFEN.size(); i += 2) {
+
+            String bgColor = (i / 2) % 2 == 0 ? "#2d2d30" : "#3a3a3d";
+
+            html.append("<tr style='background:")
+                    .append(bgColor)
+                    .append("; transition:0.2s;'>");
+
+            html.append("<td style='color:#888; padding:6px; width:40px;'>")
+                    .append((i / 2) + 1)
+                    .append(".</td>");
+
+            html.append("<td style='padding:6px; font-weight:bold;'>")
+                    .append(movimientosFEN.get(i))
+                    .append("</td>");
+
+            if (i + 1 < movimientosFEN.size()) {
+                html.append("<td style='padding:6px; color:#ccc;'>")
+                        .append(movimientosFEN.get(i + 1))
+                        .append("</td>");
+            } else {
+                html.append("<td></td>");
+            }
+
+            html.append("</tr>");
+        }
+
+        html.append("</table>");
+        html.append("</div>");
+        html.append("</body></html>");
+
+        return html.toString();
+    }
+
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JTextField TxtEmocion;
     private javax.swing.JTextField TxtJugadores;
+    private javax.swing.JTextPane TxtPanelFen;
+    private javax.swing.JButton jButton1;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JScrollPane jScrollPane2;
     private javax.swing.JTextField jTextField1;
     private javax.swing.JTextPane jTextPane1;
-    private javax.swing.JTextPane jTextPane2;
     // End of variables declaration//GEN-END:variables
 }

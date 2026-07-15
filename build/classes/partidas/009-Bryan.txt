@@ -1,0 +1,35 @@
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.04.15"]
+[Round "-"]
+[White "Bryan"]
+[Black "MiniMax"]
+[Result "0-1"]
+[Variant "Standard"]
+[FEN "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"]
+[Termination "Checkmate"]
+
+1. d4 c6
+2. e3 Qb6
+3. c3 Na6
+4. Qd3 Rb8
+5. Nf3 Ra8
+6. Na3 Rb8
+7. Ne5 Ra8
+8. Nc4 Qc7
+9. Bd2 Rb8
+10. O-O-O Ra8
+11. Be2 Rb8
+12. Bh5 Nh6
+13. Kb1 Ra8
+14. Rc1 Rb8
+15. b4 Ra8
+16. Na5 b6
+17. Nxc6 dxc6
+18. d5 Qxe5
+19. dxc6 Qxh5
+20. c7 Nxc7
+21. c4 Qg6
+22. Bc3 Qxd3+
+23. Rc2 Bf5
+24. Kc1 Qxc2#
