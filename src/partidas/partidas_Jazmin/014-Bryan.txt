@@ -1,0 +1,94 @@
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.12.13"]
+[Round "-"]
+[White "Bryan"]
+[Black "Jazmin"]
+[Result "1-0"]
+[Variant "Invasión a Oriente"]
+[FEN "rnewkwenr/9/1c5c1/s1s1s1s1s/9/9/9/9/PPPPPPPPP/RNBQKBuBNR w - - 0 1"]
+[Termination "Checkmate"]
+[Piezas: "P = Peón", "R = Torre", "N = Caballo", "B = Alfil", "Q = Dama", "C = Cañón", "W = Visir", "N = Caballo", "S = Soldado", "E = Elefante", "Bu = Bufon", "K = Rey"]
+
+1. d4 Cxh1
+2. Rxh1 Cxb1
+3. Rxb1 Ee8
+4. c3 Nc8
+5. e3 Ng8
+6. Qd3 Se6
+7. Qh7 Ne7
+8. Qxg8+ Nxg8
+9. Bue2 Sa6
+10. b4 Ne7
+11. a4 Sg6
+12. c4 Sg5
+13. f4 Sc6
+14. fxg5 Sa5
+15. c5 Sxc5
+16. bxa5 Rxa5
+17. dxc5 Rxc5
+18. Bud3 Rxc1+
+19. Rxc1 Se5
+20. Bue4 Sxe4
+21. g4 Sxe3
+22. Kf2 Si6
+23. Kxe3 Si5
+24. Bf2 Ri6
+25. Kf4 Re6
+26. Ba7 Si4
+27. Rc10 Exc10
+28. Rd1 Ee8
+29. Rxd10+ Ke9
+30. g6 Exg6
+31. g5 Ee8
+32. h3 Si3
+33. h4 Sxi2
+34. h5 Si1
+35. h6 Ec6
+36. h7 Ke8
+37. h8 We9
+38. h9 Wxd10
+39. h10=Q We9
+40. Qh8+ Wf8
+41. Bd10 Kf9
+42. Qh9+ Ke8
+43. a5 Kd8
+44. a6 Re5
+45. Kxe5 Ee8
+46. a7 Eg6
+47. Kf6 Ke8
+48. a8 Exa8
+49. Ke6 Ec6
+50. Qe9+ Wxe9
+51. Bxe9 Kxe9
+52. Kd7 Kf10
+53. Kxe7 Kf9
+54. Kd8 Kf8
+55. Kd7 Kf9
+56. Ke6 Kf8
+57. Ke5 Ee8
+58. Ke6 Kf9
+59. Ke7 Ke10
+60. Kf8 Kd10
+61. Kg7 Ke9
+62. Kg8 Ke10
+63. Kg9 Ke9
+64. Kh10 Ke10
+65. Ki9 Ec6
+66. Kh8 Kf10
+67. Kg7 Ke10
+68. Kxg6 Ke9
+69. Kf6 Ke8
+70. g6 Ke9
+71. g7 Kd10
+72. g8 Kd9
+73. g9 Kd10
+74. g10=Q+ Kd9
+75. Qg9+ Kd8
+76. Ke6 Ee8
+77. Qg8 Ke9
+78. Ke7 Kd9
+79. Qxe8+ Kd10
+80. Kf8 Sh1
+81. Qe9#
+1-0

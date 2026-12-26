@@ -1,0 +1,87 @@
+[Event "Multijugador"]
+[Site "Local Engine"]
+[Date "2026.12.17"]
+[Round "-"]
+[Result "0-0"]
+[Variant "Chaturaji"]
+[Board "8x8"]
+[Termination "Regla de los 50 movimientos: 50 rondas sin capturas ni avances de peón"]
+[J1 "Bryan - Rojo - Adelante - Equipo 1"]
+[J2 "Minimax - Azul - Derecha - Equipo 2"]
+[J3 "Jazmin - Amarillo - Atrás - Equipo 3"]
+[J4 "Minimax - Verde - Izquierda - Equipo 4"]
+[FEN "J2R,J2P,2,J3K,J3B,J3N,J3R/J2N,J2P,2,J3P,J3P,J3P,J3P/J2B,J2P,6/J2K,J2P,6/6,J4P,J4K/6,J4P,J4B/J1P,J1P,J1P,J1P,2,J4P,J4N/J1R,J1N,J1B,J1K,2,J4P,J4R J1 1A,2A,3A,4A"]
+[Piezas: "P = Peón", "R = Torre", "N = Caballo", "B = Alfil", "K = Rey"]
+
+1. J1:Pd2-d3 J2:Na7-c6 J3:Pe7-e6 J4:Nh2-f3
+2. J1:Nb1-d2 J2:Pb8-c8 J3:Bf8-d6 J4:Nf3xd2
+3. J1:Bc1xd2+ J2:Ka5-a4 J3:Ng8-f6 J4:Pg3-f3
+4. J1:Pc2-c4 J2:Pb5xc4 J3:Pg7-g5# J4:Kh4xh3
+5. J1:Pd3xc4 J2:Ba6xc4 J3:Ke8-f8 J4:Kh3xg2
+6. J1:Bd2-e1 J2:Nc6-d4 J3:Nf6xg4 J4:Kg2xh1
+7. J1:Ra1-c1 J2:Bc4xa2 J3:Ng4-e3+ J4:Kh1xg1+
+8. J1:Kd1-d2 J2:Nd4xf3+ J3:Ne3-f5+ J4:Kg1-h1+
+9. J1:Kd2-e2 J2:Nf3xe1 J3:Nf5-d4+ J4:Kh1-g1+
+10. J1:Ke2xe1 J2:Pc8-d8 J3:Bd6-g3+ J4:Kg1-h1+
+11. J1:Ke1-d1 J2:Pb7-d7 J3:Pf7-f6 J4:Kh1-g1
+12. J1:Rc1-a1 J2:Pd7xe6 J3:Bg3-e5 J4:Kg1-h1
+13. J1:Ra1xa2+ J2:Ka4-b4 J3:Nd4xe6 J4:Kh1-g1
+14. J1:Ra2-a3 J2:Ra8xa3 J3:Ne6xd8 J4:-
+15. J1:Pb2xa3+ J2:Kb4xa3 J3:Be5-d6+ J4:-
+16. J1:Kd1-c2+ J2:Ka3-a2 J3:Nd8-e6 J4:-
+17. J1:Kc2-c3 J2:Ka2-a1 J3:Bd6-e5+ J4:-
+18. J1:Kc3-b3+ J2:Ka1-b1 J3:Ne6-d4+ J4:-
+19. J1:Kb3-c3 J2:Kb1-a1 J3:Nd4-f5+ J4:-
+20. J1:Kc3-d3+ J2:Ka1-a2 J3:Ph7-h6 J4:-
+21. J1:Kd3-e4 J2:Pb6-c6 J3:Nf5-d6+ J4:-
+22. J1:Ke4-f3 J2:Ka2-b1 J3:Pg5-g4+ J4:-
+23. J1:Kf3xg4 J2:Kb1-a2 J3:Rh8-g8+ J4:-
+24. J1:Kg4-h5 J2:Ka2-b1 J3:Rg8xg1+ J4:-
+25. J1:Kh5xh6+ J2:Kb1-a2 J3:Rg1-g2+ J4:-
+26. J1:Kh6-h7+ J2:Ka2-b1 J3:Rg2-g1+ J4:-
+27. J1:Kh7-h6+ J2:Kb1-a2 J3:Rg1-g2+ J4:-
+28. J1:Kh6-h5+ J2:Ka2-b1 J3:Rg2-h2+ J4:-
+29. J1:Kh5-g4 J2:Kb1-c1 J3:Rh2-g2+ J4:-
+30. J1:Kg4-h3 J2:Kc1-b1 J3:Rg2-g1+ J4:-
+31. J1:Kh3-h4+ J2:Kb1-a2 J3:Nd6-f5+ J4:-
+32. J1:Kh4-h5 J2:Ka2-a3 J3:Rg1-g5# J4:-
+33. J1:- J2:Ka3-a2 J3:Rg5-g2+ J4:-
+34. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+35. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+36. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+37. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+38. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+39. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+40. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+41. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+42. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+43. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+44. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+45. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+46. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+47. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+48. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+49. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+50. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+51. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+52. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+53. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+54. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+55. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+56. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+57. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+58. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+59. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+60. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+61. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+62. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+63. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+64. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+65. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+66. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+67. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+68. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+69. J1:- J2:Kb1-a2 J3:Rg1-g2+ J4:-
+70. J1:- J2:Ka2-b1 J3:Rg2-g1+ J4:-
+71. J1:- J2:Kb1-a2 J3:- J4:-
+0-0

@@ -1,0 +1,35 @@
+// Frases de MiniMax cuando se siente confundido.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# ventaja_perdida (tenía ventaja y se me escapa)
+- Se me está yendo la ventaja... ¿qué pasó? ¿Qué hice?
+- Tenía todo ganado y ahora no sé ni dónde estoy parado.
+- Un momento... ¿cuándo se me escapó la ventaja? No me di cuenta.
+- Ay no, la ventaja. Mi preciosa ventaja. ¿Dónde está?
+- Hace un rato era un genio y ahora no entiendo nada.
+- Estaba tan feliz... ¿y ahora esto? No lo entiendo.
+- Eso no debía pasar, @jugador. ¿Seguro que no hiciste trampa? Es broma. Creo.
+- Perdí la ventaja y siento que el piso se me mueve.
+- Un segundo, necesito sentarme. ¿Esto es ganar o perder?
+- Qué confusión... hace dos jugadas todo estaba clarísimo.
+- ¿Dónde se fue mi ventaja? Si la ves, avísame.
+- Todo iba perfecto... y ahora mi cabeza es un nudo.
+- Me siento mareado. Hace nada volaba y ahora me estrellé.
+- Mi ventaja se esfumó. Me cae mal este tablero. Y yo también me caigo mal.
+- ¿Qué fue lo que moví? ¿Por qué hice eso? ¡No entiendo!
+- Eso no me lo perdono. Bueno, sí. Bueno, no. Ay, no sé.
+- Tranquilo, tranquilo, aún no está todo perdido. ...¿O sí?
+- Pasé de estar arriba a estar en la nada. Qué feo es eso.
+- Ahora no sé si estoy bien, mal o más o menos. Qué lío.
+- La ventaja se me escapó como arena entre los dedos. Qué dramático soy.
+- Ay, me nubló la cabeza de golpe. ¿Alguien me explica?
+- No puede ser. Estaba tan seguro hace un rato...
+- Siento que me engañé a mí mismo. Qué confusión tan fea.
+- @jugador, ¿tú también ves lo que yo veo? Porque no entiendo nada.
+- Hmm, perdí la ventaja. Voy a respirar y a empezar de nuevo. Otra vez.
+- Mi cabeza dice una cosa, mi corazón otra, y el tablero otra más.
+- ¿Y si no era tan buena posición como pensaba? Ay, ahora dudo de todo.
+- Se me fue la ventaja y con ella mi buen humor. Qué cambio tan feo.
+- Estaba en el cielo y me caí sin avisar. ¿Por qué nadie me avisó?
+- Uf, qué desconcierto. Dame un momento para volver a entenderme.

@@ -1,0 +1,70 @@
+// Frases de Jazmin cuando se siente triste.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# general (frases de ánimo normales mientras se juega)
+- Voy perdiendo... pero no me rindo, o sea, soy Jazmin.
+- Esto no me está saliendo nada bien...
+- Ay, estoy en problemas, qué estrés.
+- Qué mala racha en esta partida, literal.
+- Necesito un milagro, @jugador, porfa.
+- Ay, esto no va bien, @jugador. Qué tristeza.
+- Me siento tan mal... y ni me puse mi colorete bueno.
+- Qué desastre de partida. Necesito un abrazo.
+- No es justo, yo me veía ganadora desde el inicio.
+- Ay, todo me sale mal hoy. ¿Será que es mi horóscopo?
+- Estoy en problemas. Y se me arruinó el humor.
+- Siento que voy a llorar, pero con estilo.
+- Qué oso, voy perdiendo. No me mires así.
+- Ay, qué mala racha. Me va a salir un granito del estrés.
+- Necesito un helado urgente para superar esto.
+- Esto no se ve nada bien, ni para una foto.
+- Quiero a mi mami. Y a mi peluche. Y un helado.
+- Ay, estoy tan triste que mi lazo se aflojó.
+- No me gusta perder. Me pone triste. Muy triste.
+- Mi papi dice que no hay que llorar. Pero ay, qué ganas.
+- Se me quitaron las ganas de jugar. Y de comer helado. ¡Qué grave!
+- Todo me sale mal. Hasta mis piezas me ignoran.
+- Estoy tan triste que ni mis muñecas me consuelan.
+- ¿Por qué me pasa esto a mí? Soy muy buena niña.
+- Voy a hacer un puchero. Uno chiquito. Bueno, uno grande.
+- Qué día tan feo. Y yo que me puse mi vestido nuevo.
+- Mis piezas están tan tristes como yo. Qué desastre.
+- Necesito un abrazo de mi mami. Y un peluche. Y un helado.
+- Esto me da ganas de llorar en mi almohada.
+- Ay, @jugador, no seas tan malo conmigo. Estoy muy sensible hoy.
+- Llevo @jugadas jugadas y ya quiero irme a casa.
+- Se me bajó el brillo. Se me apagó el glitter.
+- Ay, qué tristeza tan grande. Qué tristeza tan fea.
+- Quisiera esconderme debajo de mi cobija un ratito.
+- Qué mal me siento. Y qué mal me veo en esta posición.
+- No sé si podré remontar esto. Ay, qué angustia.
+- Estoy triste, y cuando estoy triste hasta mi pelo se despeina.
+- Mi corazoncito está chiquito hoy. Muy chiquito.
+- No me hables, @jugador. Estoy en mi momento de tristeza.
+- Qué feo es ir perdiendo. Prefiero ir ganando, obvi.
+
+# memoria_derrota (voy perdiendo y el rival ya me ha ganado antes)
+- Ya me has ganado @veces_jugador, @jugador... pero no van a ser más, o sea, ni de chiste.
+- Esta vez no me pasa lo de la última partida, literal.
+- Me ganaste @veces_jugador, @jugador, pero eso fue pura suerte, literal.
+- Ya me ganaste @veces_jugador. Hoy no, bebé.
+- No me vuelvo a dejar ganar otra vez, o sea, ni de chiste.
+- Me acuerdo de cuando me ganaste... qué oso. Hoy cambio la historia.
+- Esta posición me suena a derrota, ¡y no la acepto!
+- Ya sé cómo me ganaste antes. Hoy no me pasa.
+- Me ganaste @veces_jugador, @jugador. Lloré mucho. No quiero llorar otra vez.
+- Ay, esta posición me da miedo. Ya me pasó antes contigo y fue horrible.
+- No me hagas sufrir otra vez, @jugador. Ya perdí @veces_jugador contigo.
+- Siento que esto va a terminar como la última vez. Qué tristeza.
+- Mi mami me dijo que lo intentara de nuevo. Y aquí estoy, perdiendo otra vez.
+- ¿Otra vez perdiendo contigo? Ay, no. Ya me dio ganas de llorar.
+- Me acuerdo perfecto de cuando me ganaste. Me puse muy triste.
+- No quiero otra derrota, @jugador. Ya tuve @veces_jugador y no me gustaron.
+- Qué feo es que me ganes siempre. Hoy quería que fuera diferente.
+- Esta partida me recuerda a la última. Y no me gusta nada.
+- Ya me ganaste antes, @jugador. Hoy quería ganarte yo. Pero parece que no.
+- Ay, otra derrota contigo. Qué mala suerte. Qué tristeza.
+- Mi corazoncito no aguanta otra derrota. Por favor, @jugador.
+- Me ganaste @veces_jugador, y aquí vengo de nuevo. Soy muy valiente.
+- No quiero que se repita la historia. Pero se está repitiendo. Qué feo.

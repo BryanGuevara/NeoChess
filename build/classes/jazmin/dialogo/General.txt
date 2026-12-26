@@ -1,0 +1,34 @@
+// Frases de Jazmin que no dependen de una emoción concreta.
+// Se usan cuando la emoción elegida no tiene esa sección, o para completar otra frase.
+
+# saludo_marcador (se agrega al final del saludo (historial con este rival))
+- (Yo @victorias_mias - @jugador @victorias_jugador@tablas_txt)
+- (Marcador: yo @victorias_mias, tú @victorias_jugador@tablas_txt, o sea, voy ganando... o casi)
+- (Historial entre las dos: yo @victorias_mias - @jugador @victorias_jugador@tablas_txt)
+- (Cuenta de victorias: yo @victorias_mias, tú @victorias_jugador@tablas_txt. Anótalo, bebé)
+- (Para que no se te olvide, @jugador: @victorias_mias a @victorias_jugador@tablas_txt)
+- (Mi mami dice que hay que llevar la cuenta: yo @victorias_mias, tú @victorias_jugador@tablas_txt)
+- (Mira cómo vamos: yo @victorias_mias, tú @victorias_jugador@tablas_txt)
+- (El marcador es: Jazmin @victorias_mias - @jugador @victorias_jugador@tablas_txt)
+
+# saludo_leccion (se agrega al final del saludo solo si hay lección del análisis)
+- Ah, y me acuerdo de lo que aprendí: @leccion
+- Y no se me olvida lo que aprendí en el análisis: @leccion
+- Mi mami dice que hay que recordar lo aprendido: @leccion
+- Ay, por cierto, esto lo aprendí en el análisis: @leccion
+- Hoy me voy a acordar de esto: @leccion
+- Tengo una lección bien guardadita: @leccion
+- Ah, y mi cerebrito se acuerda de esto: @leccion
+- No lo voy a olvidar, obvi: @leccion
+
+# memoria_leccion (recuerda la lección del análisis durante la partida (solo si hay lección))
+- Ay, me acuerdo de lo que aprendí en el análisis: @leccion
+- Espérame, @jugador, me acordé de esto del análisis: @leccion
+- Mi cerebrito se acaba de acordar: @leccion
+- Hello, esto lo vimos en el análisis, o sea: @leccion
+- Ay, ahora sí me acuerdo de lo que decía el análisis: @leccion
+- Mi mami dice que hay que aprender de los errores. Y yo aprendí esto: @leccion
+- Obvi me acuerdo de lo que aprendí: @leccion
+- No voy a cometer el mismo error, literal. Aprendí que: @leccion
+- Se me prendió el foquito, @jugador. La lección era: @leccion
+- Ay, justo esto vimos en el análisis, ¿no? @leccion

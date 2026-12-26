@@ -1,0 +1,20 @@
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.12.16"]
+[Round "-"]
+[White "Bryan"]
+[Black "Jazmin"]
+[Result "1/2-1/2"]
+[Variant "4x4"]
+[FEN "rqpar/pppp/PPPP/RQPaR w - - 0 1"]
+[Termination "Stalemate"]
+[Piezas: "P = Peón", "R = Torre", "Q = Dama", "Pa = Pastor"]
+
+1. cxb3+ Paxb3
+2. Paxc3 axb2+
+3. Paxb2 Qxb1+
+4. Paxb1 Pab4
+5. Rb1+ Pac4
+6. Pab2 Rxa2+
+7. Paxa2
+1/2-1/2

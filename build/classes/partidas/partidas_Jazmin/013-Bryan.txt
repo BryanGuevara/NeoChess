@@ -1,0 +1,77 @@
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.12.13"]
+[Round "-"]
+[White "Bryan"]
+[Black "Jazmin"]
+[Result "1/2-1/2"]
+[Variant "Mundo abierto"]
+[FEN "20/20/20/20/20/20/6rnbqkbnr6/6pppppppp6/20/20/20/20/6PPPPPPPP6/6RNBQKBNR6/20/20/20/20/20/20 w - - 0 1"]
+[Termination "Insufficient material"]
+[Piezas: "P = Peón", "R = Torre", "N = Caballo", "B = Alfil", "Q = Dama", "K = Rey"]
+
+1. j10 i11
+2. k9 ixj10
+3. kxj10 j11
+4. i9 k11
+5. Qn11 kxj10
+6. Bq15 jxi9
+7. Nxi9 g11
+8. Nh11 m11
+9. n10 mxn10
+10. m9 nxm9
+11. lxm9 Bk12
+12. Nl9 j10
+13. Nxj10 Qxj10
+14. Kl6 Qxh8
+15. Rd7 Qxh11
+16. Qxh11+ Ni12
+17. Qc16 Bxg8
+18. Qk16+ Nk15
+19. Bn18 Rxn18
+20. Bo10 h11
+21. Rd13 n11
+22. Bt5 Rn12
+23. Rk7+ Bk12
+24. m10 nxm10
+25. Rd7 Rj14
+26. Rd12 Rj10
+27. Rd14+ Kj13
+28. Rd13+ Kj12
+29. Rxl14 l11
+30. Qxk15 h10
+31. Qj15+ Kk11
+32. Rk14 Rxj15
+33. Rxk12+ Rxk12
+34. Rd11 Rj11
+35. Rd12 l10
+36. Bs4 h9
+37. Br3 m9
+38. Bxj11 Kxj11
+39. Rd11 l9
+40. Rd9 g10
+41. Rd10 g9
+42. Rd7 h8
+43. Rf7 h7
+44. Rxh7 g8
+45. Rh8 l8
+46. Rxg8 m8
+47. Rk8 Rxk8
+48. Km6 l7+
+49. Km7 l6
+50. Kxl6 m7+
+51. Kxm7 Nk11
+52. Kl7 Rk10
+53. Kl8 Kj12
+54. Km9 Kj11
+55. Kl8 Ki10
+56. Kl7 Ki9
+57. Kl6 Kj8
+58. Kl7 Ki8
+59. Kl8 Rj10
+60. Kk9 Ki9
+61. Kk8 Rj11
+62. Kk9 Kh10
+63. Kk10 Kg10
+64. Kxj11
+1/2-1/2

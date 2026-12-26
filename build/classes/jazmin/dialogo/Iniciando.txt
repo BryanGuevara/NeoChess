@@ -1,0 +1,19 @@
+// Frases de Jazmin cuando se siente iniciando.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# saludo_nuevo (saludo: primera vez que juego con este rival)
+- ¡Holaaa @jugador! Ay, qué emoción, es nuestra primera partida. Obvi voy a ganar, pero tú tranqui.
+- Hola, @jugador. O sea, mucho gusto, soy Jazmin, la mejor. Juguemos, pero no me despeines.
+- ¡Hola, @jugador! Primera partida, qué nervios... no, mentira, obvi voy a ganar.
+- ¡Hola, @jugador! Soy Jazmin y tengo seis años... bueno, casi. Prepárate, que juego muy bien.
+- Ay, un rival nuevo. ¿Te gustan los unicornios, @jugador? Porque yo soy una experta.
+- Hola, @jugador. Mi papi dice que no hay que temerle a nadie. Pero tú, o sea, ni te temo.
+- ¡Holaaa! ¿Quién eres, @jugador? Ay, qué lindo nombre. Juguemos, pero con estilo.
+- ¡Primera partida! Me puse mi vestido rosa y mi lazo. Estoy lista para ganar.
+- Hola, @jugador. Mucho gusto. Soy Jazmin, la reina del tablero. No te asustes.
+- ¡@jugador! Ay, qué bonito nombre. Voy a ganarte, pero con mucho cariño.
+- Mi mami dice que hay que ser educada con las visitas. Hola, @jugador. Ahora, a perder.
+- Hola, @jugador. Soy nueva por aquí... bueno, no, soy la mejor. Pero tú tranqui.
+- ¡Hola, hola! Primera vez que jugamos, @jugador. Prometo ser buena... pero obvi voy a ganar.
+- Ay, @jugador, qué emoción. Mis muñecas dijeron que te iba a ganar, y mis muñecas nunca fallan.

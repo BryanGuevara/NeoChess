@@ -1,0 +1,39 @@
+[Event "IA Match"]
+[Site "Local Engine"]
+[Date "2026.12.09"]
+[Round "-"]
+[White "MiniMax"]
+[Black "Jazmin"]
+[Result "1-0"]
+[Variant "Fiebre equina"]
+[FEN "clabnaknabcl/p(N)p(N)p(N)p(N)p(N)p(N)p(N)p(N)/8/8/8/8/P(N)P(N)P(N)P(N)P(N)P(N)P(N)P(N)/ClAbNAKNAbCl w - - 0 1"]
+[Termination "Checkmate"]
+[Piezas: "N = Caballo", "A = Amazona", "Ab = Arzobispo", "Cl = Canciller", "K = Rey", "(N) = Peón de Caballo"]
+
+1. (N)f3 Abc6
+2. (N)c4 (N)g6
+3. Ne3 Abd4
+4. Abc3 Abxc3
+5. (N)xc3 Ne6
+6. (N)a4 Abf6
+7. (N)g3 (N)a5
+8. (N)g4 (N)h5
+9. Nd3 Clb6
+10. (N)xh5 (N)xh5
+11. (N)b3 Na7
+12. Nf5 (N)c5
+13. (N)e4 Abh7
+14. (N)f4 Clg6
+15. Abf3 Clf6
+16. Af2 (N)d5
+17. (N)xd5 Ac8
+18. Abe5 Clg8
+19. (N)xe6 (N)xe6
+20. Ng7+ Kf8
+21. Nxh5 Abg6
+22. Clg3 Abe8
+23. Clxg8+ Kxg8
+24. Af3 Abd7
+25. Ag1+ Kf8
+26. Ag6#
+1-0

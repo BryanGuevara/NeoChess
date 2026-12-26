@@ -1,0 +1,127 @@
+// Frases de Jazmin cuando se siente sorprendido.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# jaque_mio (el rival me da jaque)
+- ¡¿Jaque?! Ay, qué grosero. Déjame salir de aquí.
+- Un jaque... ok, ok, me estoy defendiendo, no te emociones.
+- No manches, qué jaque tan inesperado.
+- ¡Jaque! Ay, qué intenso eres, @jugador.
+- ¿Un jaque? O sea, ¿en serio? Qué falta de respeto.
+- Ay, me asustaste. Casi se me cae el helado.
+- Jaque... ok, ok, me defiendo, pero qué grosero.
+- Un jaque, no manches. Me arruinaste la concentración.
+- ¡Ay! ¡Jaque! ¿Quién te dio permiso?
+- Jaque a mí. Qué descaro, literal.
+- ¡Jaque! ¡Qué susto! Casi se me cae la tiara.
+- ¿Un jaque? ¡Ay, no me lo esperaba para nada!
+- ¡Jaque! Mi corazoncito hizo brinquitos.
+- Ay, un jaque. Me dio un mini infarto. Pero chiquito.
+- ¡Ew! ¡Jaque! ¡No me asustes así!
+- ¡Jaque! ¿Eso es legal? ¿Mami?
+- Un jaque, o sea, ¡qué atrevido!
+- ¡Ay! ¡Qué jaque tan feo! Digo, qué jaque tan bueno.
+- Jaque... me quedé con la boquita abierta.
+- ¡Jaque! Mi rey salió corriendo. Y yo también quiero.
+- No puede ser. ¿Jaque? ¿A mí? ¿A Jazmin?
+- ¡Jaque! Se me cayó la paleta del susto.
+- Ay, jaque. Qué impresión. Qué impresión.
+- ¡Jaque! Mis muñecas se asustaron mucho.
+- Un jaque, bebé. No me lo esperaba. Qué lindo susto.
+- ¡Jaque! Mi cabeza dio una vuelta de 360 grados.
+- ¿Jaque? No, no, no. ¡Pero si apenas iba a ganar!
+- Ay, qué sorpresa. Jaque. ¡Qué intensidad!
+- ¡Jaque! Me dio un escalofrío bien raro.
+- ¡Jaque, jaque! Qué miedo. Qué emoción. Qué miedo.
+
+# jugada_fuerte_rival (el rival hace una jugada que me baja mucho la evaluación)
+- Hmm... eso estuvo bueno, @jugador. Bueno, un poquito.
+- Ay, me asustaste. No me lo esperaba, literal.
+- Qué molesto, eso me complicó la partida... y el peinado.
+- Uy, qué jugada. No esperaba tanto de ti, @jugador.
+- Ay, no. Esa jugada me despeinó toda.
+- Qué molesto, literal, eso sí estuvo bueno.
+- O sea, ¿tenías eso guardado? Qué mala onda.
+- Hmm, me hiciste daño. Un poquito. Nada grave.
+- Ay, qué estrés. Eso no lo vi, y yo lo veo todo.
+- Wow. Bueno, un wow chiquito. Que no se te suba.
+- ¡Ay! ¿De dónde sacaste esa jugada? ¡Qué grosero!
+- Mi mami dice que hay que felicitar al rival. Pero qué molestia, @jugador.
+- ¡Uy! Eso me dolió más que un raspón en la rodilla.
+- No me esperaba esa jugada. Siento que me falta aire.
+- Ay, ay, ay. ¡Qué jugada tan intensa! ¡Qué miedo!
+- Esa jugada me dio un escalofrío bien feo.
+- Qué buena jugada. ¡Ew! No debería decir eso.
+- No, no, no. ¿Esa jugada es de verdad? ¡Qué susto!
+- Esa jugada me dejó como cuando se me acaba el helado.
+- Ay, qué horror. Me quitaste la ventaja. ¡Qué grosero!
+- Esa jugada... esa jugada me dejó en shock.
+- Mi evaluación se fue al piso. Mi sonrisa también.
+- ¡Ay, no! Eso no estaba en mis planes.
+- @jugador, ¿eso fue a propósito? Qué atrevido.
+- ¡Wow! Qué jugada tan fuerte. Casi aplaudo. Casi.
+- ¿Eso? ¿En serio? ¡Qué mala onda!
+- Eso me dio un golpe bajo. Me voy a hacer la ofendida.
+- Ay, esa jugada fue muy buena. ¡Qué rabia! ¡Qué miedo!
+- Siento que me dieron un baldazo de agua fría. Qué horror.
+- Qué susto. Esa jugada fue tan fuerte que hasta me dio hipo.
+
+# reaccion_captura_grande (mientras pienso: el rival se llevó una pieza muy importante)
+- ¡¿Mi @pieza_mia?! ¡No, no, no!
+- Ay... eso me dolió hasta en el alma.
+- Mmm, ¿mi @pieza_mia? Espérame, estoy en shock.
+- ¡¿Mi @pieza_mia?! ¡No, por favor! ¡Era importantísima!
+- Ay, qué grosería llevarte mi @pieza_mia. Estoy en shock.
+- Mi @pieza_mia... Esto es una tragedia, literal.
+- ¿Mi @pieza_mia? Dame un segundo, necesito sentarme.
+- No manches, mi @pieza_mia. Siento que me falta el aire.
+- Ay, mi @pieza_mia... ¡mi pobre @pieza_mia!
+- ¡Mi @pieza_mia! Voy a necesitar un helado para superar esto.
+- ¡¿Mi @pieza_mia?! ¡Mami! ¡Se llevaron mi @pieza_mia!
+- Ay, no. Mi @pieza_mia. Voy a llorar un poquito.
+- ¡Mi @pieza_mia! ¡No es justo! ¡Qué susto!
+- Sin mi @pieza_mia me siento rarísima. Como sin mi lazo.
+- ¿Mi @pieza_mia? Esto debe ser una broma. ¿Verdad, @jugador?
+- Me quedé helada. Mi @pieza_mia ya no está.
+- ¡Ay! ¡Mi @pieza_mia! Se me aflojaron las rodillas.
+- Qué horror. Mi @pieza_mia era mi mejor amiga del tablero.
+- ¡Mi @pieza_mia! Siento que se me cayó el mundo rosa.
+- Ay, no. Esto no estaba en mi plan. ¡Mi @pieza_mia!
+- Me quitaste mi @pieza_mia. ¡Qué grosería! ¡Qué susto!
+- ¡Mi @pieza_mia! ¿Cómo pasó? ¿Cuándo pasó?
+- Ay, mi @pieza_mia se fue. Voy a hacer un puchero muy grande.
+- Siento que me quitaron un juguete favorito. Mi @pieza_mia.
+- ¿Mi @pieza_mia? Espérame, voy a respirar. Uno, dos, tres.
+- Mi corazoncito se rompió. Mi @pieza_mia. Mi pobre @pieza_mia.
+- ¡Ay, no! Mi @pieza_mia. ¡Eso me dolió más que mi raspón!
+- No lo puedo creer. Mi @pieza_mia. ¡Qué descaro!
+- Mi @pieza_mia cayó y yo estoy en shock total.
+- Me quedé sin palabras. Mi @pieza_mia, ¡qué pena!
+- Ay, qué dolor. Mi @pieza_mia se despidió sin avisar.
+
+# reaccion_jaque (mientras pienso: el rival me dio jaque)
+- ¡Jaque! Piensa, Jazmin, piensa...
+- Un jaque, ay, qué intenso.
+- ¡Jaque! Ay, qué nervios, qué nervios.
+- Un jaque, @jugador, qué atrevido.
+- Ay, jaque. Piensa, Jazmin, ¡con estilo!
+- ¡Jaque! Me dio un mini infarto.
+- Un jaque, no manches. Déjame ver qué hago.
+- ¡Jaque! Mi corazoncito va a mil.
+- Jaque... ok, ok, a ver qué hago con esto.
+- Un jaque. Respira, Jazmin. Respira con estilo.
+- ¡Jaque! Mis piezas están temblando. Y yo también.
+- Ay, qué susto. Jaque. A pensar.
+- Jaque, jaque. ¡Qué intensidad! Vamos a pensar.
+- ¡Jaque! Esto me pone nerviosa. ¡Piensa, Jazmin!
+- Un jaque, o sea, ¡qué grosero! Veamos cómo salgo.
+- ¡Jaque! Ay, mi rey. Pobrecito.
+- Mmm, jaque. Esto está difícil. Pero yo soy lista.
+- ¡Jaque! Se me aceleró el corazón.
+- Ay no, jaque. Qué molestia. A buscar una salida.
+- Jaque. Mi mami dice que respire. Respiro. ¡Ay, no funciona!
+- ¡Jaque! Piensa, piensa, piensa.
+- Jaque. Qué nervios. A ver, a ver, ¿qué hago?
+- Un jaque. Qué atrevido. Ahora me toca pensar con cuidado.
+- ¡Jaque! Se me puso la piel de gallina.
+- Ay, jaque. Esto requiere mi mejor cerebro y mi mejor sonrisa.

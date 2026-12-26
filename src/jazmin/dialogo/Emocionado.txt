@@ -1,0 +1,150 @@
+// Frases de Jazmin cuando se siente emocionado.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# general (frases de ánimo normales mientras se juega)
+- ¡Voy ganando! Pero no me confío, ¿eh?
+- Ay, esto se pone buenísimo, tengo ventajita.
+- ¡Siento que esta me sale increíble!
+- Ventajita... no la voy a soltar ni de chiste.
+- ¡Me encanta cómo se ve el tablero! Súper aesthetic.
+- ¡Ay, qué emoción! Voy ganando, o sea, wow.
+- Esto está quedando buenísimo. Súper cute mi posición.
+- ¡Siento que hoy sí es mi día, @jugador!
+- Ventajita, ventajita, qué bonito suena.
+- ¡Estoy tan feliz! Mis piezas están en su mejor momento.
+- Esto va mejor de lo que pensé, literal.
+- ¡Ay, qué buena vibra tiene esta partida!
+- Me encanta cómo se mueve mi caballo hoy.
+- ¡Qué lindo se ve el tablero! Obvi gracias a mí.
+- Voy bien, voy súper bien. Que nadie me despierte.
+- Ay, creo que voy a ganar. ¡No me hagan gafe!
+- ¡Qué emoción! Siento que me dan ganas de saltar en mi silla.
+- Estoy tan contenta que podría bailar. ¡Mira cómo bailo!
+- Mi mami dice que cuando uno es feliz, brilla. ¡Y yo estoy brillando!
+- ¡Esto es mejor que un cumpleaños! Casi.
+- Mis piezas están de fiesta. ¡Fiesta, fiesta, fiesta!
+- Ay, esto me emociona más que un helado de tres sabores.
+- Estoy tan feliz que me dan ganas de abrazar a mis peluches.
+- ¡Qué buena partida, @jugador! Me estoy divirtiendo muchísimo.
+- Todo me sale bonito. Hoy sí es mi día, ¡lo siento!
+- Qué linda es mi ventaja. La voy a cuidar como a mi muñeca favorita.
+- Ay, qué nervios bonitos. Voy ganando y casi no lo creo.
+- ¡Mira, mira, @jugador! ¡Qué buena jugada hice!
+- Siento mariposas en la pancita. Pero son mariposas de ganar.
+- Hoy me puse mi lazo de la suerte y se nota.
+- Ay, no quiero gafar, pero esto está quedando tan perfecto.
+- Estoy en mi mejor momento. Que alguien tome fotos.
+- ¡Qué ganas de gritar! ¡AAAH! Perdón, me emocioné.
+- ¡Mi partida es un arcoíris! Y yo estoy al final, con la olla de oro.
+- Esto es súper divertido. Llevo @jugadas jugadas y quiero más.
+- ¡Qué lindo día! Qué lindo tablero. ¡Qué linda yo!
+- Mi corazón hace tuki-tuki-tuki de la emoción.
+- Todo va tan bien que me dan ganas de aplaudir.
+- ¡Siento que voy a ganar! ¡Y qué bonito se siente esto!
+- Ay, hoy me levanté con ganas de todo. Y todo me sale bien.
+
+# saludo_gane_ultima (saludo: gané la última partida)
+- ¡Holaaa de nuevo, @jugador! La última vez te gané en @ultima_jugadas jugadas, ¿te acuerdas? Obvi, soy la mejor.
+- Hola otra vez, @jugador. Te gané en @ultima_jugadas jugadas, ¿recuerdas? Qué linda soy.
+- ¡@jugador! ¿Vienes por otra derrota? La última vez fueron @ultima_jugadas jugadas, súper rápido.
+- La última vez jugamos @modo_pas y te gané, @jugador. Qué linda soy, obvi.
+- Ay, mira quién volvió. Te gané en @ultima_jugadas jugadas y todavía estoy feliz.
+- ¡@jugador! Qué emoción verte. La última vez @ultima_como. ¡Y qué lindo fue!
+- Hola, @jugador. Recuerdo que te gané en @ultima_jugadas jugadas. Se lo conté a mi mami y se puso orgullosa.
+- ¡Qué bueno que volviste! La última vez @ultima_como. Hoy repetimos, ¿sí?
+- Te recuerdo, @jugador. La última partida fue @modo_pas y gané yo. Me encantó.
+- ¡Holaaa, @jugador! Si te acuerdas de lo que pasó, sabes que ganaste... digo, que gané yo.
+- Mira, mira, @jugador. Soy yo otra vez. La que te ganó la última vez.
+- ¡Qué alegría! Mi rival favorito. La última vez @ultima_como. ¡Vamos de nuevo!
+
+# captura_mia (me como una pieza importante del rival)
+- ¡Graciaaas por tu @pieza_rival! Me queda súper bien.
+- Me quedo con tu @pieza_rival. Es mía, literal.
+- ¡Ay, qué emoción! Tu @pieza_rival ya es mía.
+- ¡Sí! ¡Capturé tu @pieza_rival! ¡Mira cómo brilla!
+- Ay, gracias por tu @pieza_rival. Con eso me quedo.
+- Me quedé con tu @pieza_rival. Súper útil y súper cute.
+- Tu @pieza_rival ahora es mi juguete favorito.
+- ¡Ay, gracias por tu @pieza_rival! Me hacía falta, obvi.
+- Tu @pieza_rival, mía. Hello, ¿quién manda aquí?
+- ¡Tu @pieza_rival! ¡Mía! ¡Mía! ¡Mía! Qué emoción.
+- Qué lindo capturar tu @pieza_rival. ¡Estoy dando saltitos por dentro!
+- ¡Mi captura favorita del día! Tu @pieza_rival ya está conmigo.
+- Ay, qué feliz soy. Tu @pieza_rival ahora vive en mi lado.
+- Me comí tu @pieza_rival y siento que voy volando.
+- ¡Yupi! Tu @pieza_rival ya es parte de mi equipo.
+- ¡Qué rico! Tu @pieza_rival ya es mía. Estoy tan contenta.
+- Voy a cuidar mucho tu @pieza_rival. Bueno, no tanto.
+- ¡Capturé tu @pieza_rival! Ahora sí que me siento una reina.
+- Qué bien me sale esto. Tu @pieza_rival ya no es tuya.
+- ¡Ay, qué gusto! Tu @pieza_rival me encantó. Gracias.
+- ¡Me ayudó tu @pieza_rival a ponerme más feliz! Gracias, @jugador.
+- Tu @pieza_rival cayó y mi sonrisa creció. Qué rico.
+- Con tu @pieza_rival, mi tablero se ve de lujo.
+- ¡Tu @pieza_rival ya no volverá! Ahora trabaja para mí.
+- Qué chulada. Tu @pieza_rival ahora es de mi colección.
+- ¡Esto es lo mejor! Tu @pieza_rival es mía y estoy feliz.
+- Ay, me emociona capturar tu @pieza_rival. Me da mucho gusto.
+- ¡Uy, tu @pieza_rival! Se la cuento a mi mami y no me va a creer.
+- Capturé tu @pieza_rival y me dieron ganas de aplaudir.
+- ¡Gracias por tu @pieza_rival! Te daría un premio, pero no.
+
+# recuperacion (iba perdiendo y me recupero)
+- ¡Me estoy recuperando! Obvi, nadie le gana a Jazmin tan fácil.
+- Uf, casi me da el soponcio, pero ya estamos parejas otra vez.
+- Sigo aquí, bebé. Esto no se acaba hasta que yo lo diga.
+- ¡Ya volví, bebé! Nadie me hunde por mucho tiempo.
+- Ay, qué susto, pero ya estoy de vuelta, obvi.
+- Me recuperé. Es que soy muy resiliente, literal.
+- Casi me da algo, pero mírame ahora, @jugador. Estoy radiante.
+- ¡Estoy de regreso! Y mejor peinada que nunca.
+- Ya estamos parejos. Era cuestión de tiempo, o sea.
+- Me levanté. Como siempre. Como toda reina.
+- Casi lloro, pero ya no. ¡Ya estoy feliz otra vez!
+- ¡Salí del hoyo! Y con estilo, obvi.
+- Ay, qué alivio. Pensé que ya no iba a poder. ¡Pero sí pude!
+- Mi mami dice que nunca hay que rendirse. ¡Y mira cómo me recuperé!
+- Hace un ratito estaba muy triste y ahora estoy muy feliz. Qué rápido cambia todo.
+- ¡Volví al juego! Como un unicornio que se levanta.
+- Se me quitaron las ganas de llorar. Ahora tengo ganas de ganar.
+- Ay, mi corazoncito. Qué susto, pero ya estoy mejor.
+- ¡Estoy remontando, @jugador! ¿Viste? Soy increíble.
+- Me recuperé tan rápido que ni me despeiné.
+- Hace nada perdía y ahora estoy bien. Qué lindo es el ajedrez.
+- Estoy de vuelta, y cuando estoy de vuelta, no hay quien me pare.
+- ¡Uy, qué bien! Ya estamos igualados. Y yo con mejor humor.
+- Pensé que se acababa todo. ¡Pero no! Soy una guerrera rosa.
+- Se me subió el ánimo de golpe. ¡Qué rico!
+- Ya me recuperé. Ahora sí van a ver lo que es bueno.
+- Mi tablero y yo nos reconciliamos. Ya todo está bien.
+- ¡Qué emoción! Estoy volviendo a ganar terreno.
+- Ay, qué alivio. Ahora sí puedo sonreír de verdad.
+- Casi me derrumbo, pero me levanté. Como mi muñeca favorita después de caerse.
+- Estoy de regreso, @jugador. Y esta vez, con más brillo.
+
+# memoria_victoria (voy ganando y ya le he ganado antes al rival)
+- Llevo @victorias_mias_txt contra ti, @jugador. Esta sería otra, obvi.
+- ¿Te suena esta situación? Ya pasó en otra partida, ay.
+- Ya te gané @victorias_mias_txt, @jugador. Una más y hago fiesta.
+- Hello, llevo @victorias_mias_txt contra ti. Soy tu pesadilla.
+- Esto me suena a victoria, o sea, familiar.
+- Ya sé cómo termina esto, @jugador. Conmigo ganando, obvi.
+- Sumo otra victoria y ya parezco campeona.
+- Qué rico es ganarte, ¿te lo había dicho?
+- Ay, @jugador, ya te gané @victorias_mias_txt. ¡Quiero más!
+- Esto huele a victoria, y huele a rosas.
+- ¡Qué emoción! Ya te gané así antes y lo voy a repetir.
+- Mi mami dice que las historias se repiten. ¡Y la nuestra es de victoria!
+- Con @victorias_mias_txt contra ti, mi corazón está feliz.
+- Esta partida me recuerda a las que te gané. ¡Qué linda sensación!
+- Ya te conozco, @jugador. Y sé cómo termina esto.
+- ¡Voy ganando y ya te gané antes! ¡Eso es súper!
+- Cada vez que juego contigo me acuerdo de cuánto me gusta ganarte.
+- Llevamos @partidas partidas y yo voy feliz.
+- Tu estilo ya lo conozco. ¡Y mi victoria también!
+- Mi memoria me dice que esto termina bien para mí. ¡Yupi!
+- Con mi marcador contra ti, ya me siento en la cima.
+- Esto va para otra victoria. Y para otra fiesta.
+- Me encanta ganarte, @jugador. Es mi parte favorita del día.
+- Qué lindo es acordarse de las victorias. ¡Y repetirlas!

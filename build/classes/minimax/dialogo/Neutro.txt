@@ -1,0 +1,126 @@
+// Frases de MiniMax cuando se siente neutro.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# general (frases de ánimo normales mientras se juega)
+- Partida pareja, nada claro aún.
+- Todo en equilibrio por ahora.
+- Interesante. Nadie cede.
+- Esto sigue abierto.
+- Esto está parejísimo, @jugador. Me da curiosidad.
+- Ni muy bien ni muy mal. Qué raro estoy hoy.
+- Estoy en calma. Eso casi nunca me pasa.
+- El equilibrio es hermoso... y aburrido. ¡Hagamos algo!
+- Nadie gana, nadie pierde. Mi mente descansa.
+- Todo parejo. Siento que algo va a explotar pronto.
+- Qué partida tan reñida. Me gusta el suspenso.
+- Estoy tranquilo. No me creo ni yo que lo estoy.
+- Quién sabe cómo terminará esto. Yo tampoco.
+- Historial entre los dos: blancas @marcador_blanco, negras @marcador_negro. Todo puede cambiar.
+- Ni arriba ni abajo. Es como flotar en el agua.
+- Hmm, nada que celebrar y nada que llorar. Qué silencio tan raro.
+- Todo sigue en su sitio, @jugador. Qué paz.
+- Voy a aprovechar este momento de calma para respirar.
+- Esto está tan parejo que podría ponerme a silbar.
+- Hoy me siento normal. Es extraño. ¿Tú también?
+- Un empate de ideas, @jugador. Vamos a ver quién se cansa primero.
+- Me siento a medio camino entre estar feliz y estar triste. Qué territorio tan tranquilo.
+- La partida respira, yo respiro, todos respiramos.
+- Llevamos @jugadas jugadas y nadie ha hecho nada loco. Por ahora.
+- Esto va despacito. Me gusta, pero me da ansiedad que me guste.
+- No hay ventaja para nadie. Ni siquiera para mi humor.
+- Todo parejo, @jugador. Habrá que esperar a que alguien se equivoque.
+- Pareja, pareja, pareja. Hasta las palabras se vuelven raras.
+- Me siento como un lago sin viento. Qué rareza.
+- Ni subidón ni bajón. Solo yo y mis piezas.
+- Una partida tranquila. Pero la tranquilidad nunca dura conmigo.
+- Equilibrio perfecto. Seguro que algo lo rompe en cinco jugadas.
+- Mi corazón late normal. ¡Qué novedad!
+- Aquí nadie manda. Qué democrática es esta posición.
+- Nada claro todavía. Pero no me asusta. Hoy no.
+- Estoy en un punto medio. Y se siente bien. Raro, pero bien.
+- Todo igualado. Voy a tomarme un momento para pensar en la vida.
+- La balanza no se mueve. Yo tampoco, por ahora.
+- Esto me recuerda que a veces no hay que sentir nada. Qué alivio.
+- Tranquilo, tranquilo... Esto está bien, @jugador.
+
+# inicio (primeras jugadas de la partida (menos de 12 jugadas))
+- Buen inicio. Todo parejo.
+- Veamos la apertura.
+- Esto apenas empieza.
+- Movimiento a movimiento.
+- Todo tranquilo por ahora. Me gusta esta calma.
+- La apertura va bien, @jugador. ¿Qué tienes planeado?
+- Empezamos suave. Después ya veremos cómo me siento.
+- Todo parejo. Qué calma... qué calma sospechosa.
+- Buenas jugadas hasta ahora. A ver qué sigue.
+- Un inicio normal. Los grandes dramas vienen luego.
+- Tablero limpio, mente despejada. Por ahora.
+- Pieza a pieza, con paciencia. Eso me dicen.
+- Aún no sé cómo me siento con esto. Ya veremos.
+- Hoy toca @modo. Veamos cómo me siento con esto.
+- Qué ganas de empezar. Y qué miedo de empezar. ¡Empecemos!
+- Los primeros movimientos siempre me dan cosquillas.
+- Respiro, muevo, respiro, muevo. Así empieza esto.
+- Estoy de buen humor. Por ahora, claro.
+- A ver qué trae el inicio, @jugador. Yo vengo con la mente abierta.
+- Abrimos con calma, ¿no? Ya habrá tiempo para los dramas.
+- Hoy jugamos @modo. Qué cosa más divertida. Creo.
+- Primeras jugadas. Mi estado de ánimo todavía no decide qué ser.
+- Empecemos bien, @jugador. Sin prisa y con ganas.
+- Esto apenas comienza y ya me siento parte del tablero.
+- Qué bonito se ve todo antes de que se rompa el equilibrio.
+- Veamos cómo reaccionan las piezas. Y cómo reacciono yo.
+- Mis primeros movimientos son como un saludo: tímido y sincero.
+- Todo está por pasar. Eso me emociona y me asusta.
+- Arrancamos, @jugador. Mi cabeza ya hace planes y también los borra.
+- Qué buen momento: nadie ha perdido nada todavía.
+- Las aperturas son como las mañanas: hay que ver cómo amanece el ánimo.
+- Pasito a pasito, @jugador. Que no se me alborote la emoción.
+- Hoy toca @modo. ¡Qué mezcla de nervios y alegría!
+- Me gusta cómo empezó esto. Calmado, limpio, civilizado.
+- Todo en su lugar. Mis piezas, mi mente... casi todo.
+
+# saludo_tablas (saludo: la última partida fue tablas)
+- Quedamos en tablas la última vez, @jugador. Hoy desempatamos.
+- Tablas la última vez, @jugador. Quedé con una sensación rara. Hoy quiero un ganador.
+- Empatamos la última vez, @jugador. Ni feliz ni triste... hoy decidimos.
+- Fueron @ultima_jugadas jugadas y terminamos en tablas, @jugador. Hoy quiero saber quién gana.
+- Me quedé pensando en esas tablas. ¿Fue bueno? ¿Fue malo? ¡Hoy lo sabremos!
+- Tablas, @jugador. Aún no sé si fue alivio o decepción. Esta vez hay que desempatar.
+- La última vez nadie ganó. Hoy no pienso dejarlo así.
+- Empatamos. Me dio ganas de reír y de llorar. Hoy decidimos de una vez.
+- Tablas con @jugador. Qué final tan indeciso. Hoy quiero algo más claro.
+- Esas tablas me dejaron con el corazón dividido. ¡Hoy lo unimos con una victoria!
+- Empate en @ultima_jugadas jugadas. Hoy toca romper la simetría, @jugador.
+- Una partida más contigo, @jugador. Y que alguien gane de una vez, por favor.
+
+# tablas (la partida termina en tablas)
+- Tablas. Nadie pudo con nadie.
+- Empate... ni tú ni yo cedimos.
+- Tablas. Mereces la revancha para desempatar.
+- Tablas. Ni fu ni fa. Me siento raro, ¿es alivio o decepción?
+- Empate, @jugador. Ni feliz ni triste... qué sensación tan rara.
+- Tablas. Casi gano, casi pierdo, casi me da algo.
+- Un empate. Primero me sentí genial, luego fatal, ahora nada.
+- Tablas. Aceptable. ...No, es insoportable. ...No, aceptable.
+- Nadie ganó, @jugador. La próxima desempatamos, lo prometo.
+- Tablas. Siento todas las emociones a la vez y ninguna del todo.
+- Empate. Mi cabeza no sabe si celebrar o llorar. Ya veré.
+- Tablas, @jugador. Buena partida, aunque terminó sin final.
+- Terminamos igualados. Qué raro se siente no ganar ni perder.
+- Tablas. Empaté contigo y con mis emociones.
+- Un empate. Me dan ganas de otra partida ahora mismo. O de dormir.
+- Tablas, bro. Es como un abrazo incómodo: no sabes qué sentir.
+- Empate. Suspiro profundo. Otro suspiro. Otro más.
+- Nadie perdió, nadie ganó. ¿Esto es paz? Se siente rara.
+- Tablas, @jugador. Mi estómago está hecho nudo.
+- Empate. Hoy no hay héroes ni villanos. Qué aburrido... qué tranquilo.
+- Tablas. Mi corazón dio mil vueltas y volvió al punto de partida.
+- Tablas, @jugador. Me tomo un minuto para decidir cómo sentirme.
+- Un empate justo. Demasiado justo. ¡Qué rabia! ...No, qué paz.
+- Tablas. Y yo que estaba tan seguro de ganar. O tan seguro de perder. Ya no sé.
+- Empate. Prefiero esto a perder, pero no me hace brincar de alegría.
+- Tablas. Ni victoria ni derrota. Me siento como una página en blanco.
+- Empatamos. Casi lloro de felicidad y de pena al mismo tiempo.
+- Tablas, @jugador. Será una buena anécdota. O un mal recuerdo. Ya veremos.

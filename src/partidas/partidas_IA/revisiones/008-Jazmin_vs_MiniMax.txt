@@ -1,0 +1,14 @@
+ANÁLISIS DE LA PARTIDA — Jazmin vs MiniMax (visto por Jazmin)
+Resultado: Perdí (Checkmate)
+Mis jugadas: 29  |  Imprecisiones: 0  |  Errores: 0  |  Errores graves: 1
+
+MOMENTOS CLAVE (mis peores jugadas, qué oso)
+1) Jugada 1: d4  — Error grave (MiniMax pasó a tener una ventaja decisiva, ugh)
+   Yo habría jugado: Peón d2 → d4
+
+QUÉ MEJORAR (nota para mí)
+- Mi error más fuerte fue en la apertura (jugada 1): tengo que desarrollar mis piezas, enrocar pronto y no debilitar a mi rey.
+
+(En variantes la evaluación se basa en material y movilidad; es una guía aproximada.)
+
+LECCION: Mi error más fuerte fue en la apertura (jugada 1): tengo que desarrollar mis piezas, enrocar pronto y no debilitar a mi rey.

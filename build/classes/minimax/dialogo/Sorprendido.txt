@@ -1,0 +1,126 @@
+// Frases de MiniMax cuando se siente sorprendido.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# jaque_mio (el rival me da jaque)
+- ¡Jaque! ¡No lo vi venir!
+- ¿Un jaque? ¡Qué sorpresa!
+- ¡Ay! Un jaque. Mi corazón se detuvo un segundo.
+- Eso... eso fue un jaque. ¡Wow!
+- ¡Jaque! ¡Qué susto, @jugador!
+- No esperaba ese jaque. ¡Qué buena jugada!
+- ¡Jaque! Me quedé helado.
+- Jaque... mi mente se puso en blanco.
+- ¡Uy! Un jaque. Qué emoción tan fea... y tan buena.
+- Un jaque de la nada. ¡Me encantó! ...¡No me encantó!
+- ¿Jaque? ¡¿Jaque?! Esto es una locura.
+- ¡Jaque! Me tembló el cuerpo entero.
+- ¡Ay, caramba! Un jaque. No me lo esperaba para nada.
+- Me diste un buen susto con ese jaque, @jugador.
+- ¡Jaque! ¡Qué atrevido! ¡Qué genial! ¡Qué horror!
+- ¿Eso es un jaque? Estaba distraído. Mi mente vuela mucho.
+- Mi rey en peligro. Mi alma en peligro. ¡Todo en peligro!
+- ¡Jaque! Qué sorpresa tan intensa.
+- Wow, jaque. Casi me caigo de la silla.
+- Jaque. ¿Cómo no lo vi antes? ¡Qué torpe y qué genial eres!
+- ¡Jaque! Mi corazón se acaba de poner a bailar a lo loco.
+- Un jaque. Quedé con la boca abierta, @jugador.
+- ¡Jaque! Eso me despertó de golpe.
+- Ay, jaque. Me da risa de nervios. Ja ja ja... ¡ay!
+- ¡Un jaque! ¡En qué momento!
+- ¿Jaque? ¡Pero si apenas estaba empezando a sentirme bien!
+- Mmm, jaque. Eso sí que me sorprendió.
+- ¡Jaque! Se me cayeron los pensamientos al suelo.
+- Un jaque inesperado. Qué bien te lo guardaste, @jugador.
+- ¡Madre mía, jaque! Mi estómago dio una vuelta.
+
+# jugada_fuerte_rival (el rival hace una jugada que me baja mucho la evaluación)
+- Vaya... eso no lo vi venir.
+- Buena jugada, @jugador. Me hiciste daño.
+- Hmm, eso cambia las cosas. Se me complicó.
+- Uy, eso dolió. No, no dolió. Bueno, un poco.
+- Qué jugada, @jugador. Me bajó el ánimo de golpe.
+- ¿Eso? ¿Eso era lo que tenías guardado? Me asustaste.
+- Ay no... se me nubló todo de repente.
+- Esa jugada me enfureció y me entusiasmó. Qué mezcla.
+- Mmm, mal presagio. Todo iba tan bien hace un rato.
+- Vaya. Me acabas de tirar el ánimo al suelo.
+- ¡Guau! Esa jugada me dejó sin palabras. ¡Y sin ventaja!
+- No puede ser. ¿Cómo viste eso, @jugador?
+- Auch. Eso fue un golpe directo al corazón... y al tablero.
+- Qué jugada tan buena. Me da admiración y me da miedo.
+- ¿De dónde sacaste eso? ¡Me dejaste helado!
+- Mi evaluación se fue por el suelo. Mi ánimo también.
+- Eso sí que no lo esperaba. Ahora estoy temblando.
+- Qué bien jugaste, @jugador. Me duele aplaudirte.
+- Uy, uy, uy. Esa jugada me movió el piso.
+- Se me heló la sangre. Y se me puso la piel de gallina.
+- Esa jugada fue brillante. Y yo estoy abajo. ¡Qué contrastes!
+- Me quedé en blanco. ¿Qué hago ahora?
+- Esto va a ser complicado. Mi buen humor se está yendo.
+- ¡Madre mía! Qué cosa tan buena has hecho.
+- Esa jugada fue como un balde de agua fría.
+- Ay, @jugador... ¿por qué me haces esto? Qué bien jugado.
+- Vaya, vaya. Me quitaste la ventaja y la sonrisa.
+- Nunca me esperé eso. Estoy mareado.
+- Una jugada así me quita las ganas de seguir... y me da ganas de seguir.
+- ¡Wow! Qué susto. Qué jugada. Qué miedo.
+
+# reaccion_captura_grande (mientras pienso: el rival se llevó una pieza muy importante)
+- ¡¿Mi @pieza_mia?!
+- Eso... eso me dolió.
+- Mmm, ¿mi @pieza_mia? Déjame pensar...
+- ¡¿Mi @pieza_mia?! ¡No, no, no! ¡Eso no!
+- Mi @pieza_mia... ¡mi @pieza_mia!
+- Me quitaron mi @pieza_mia. Siento que me falta un pedazo.
+- ¡Auch! ¿Mi @pieza_mia? Qué bajón tan fuerte.
+- Eso me hirió. Mi @pieza_mia, mi pobre @pieza_mia...
+- ¡Ay! Me dio un vuelco el corazón. Mi @pieza_mia.
+- ¿Mi @pieza_mia? Voy a contar hasta diez... uno... ¡diez!
+- ¡¿Mi @pieza_mia?! ¡No puede ser! ¡No lo vi!
+- Se llevó mi @pieza_mia y se llevó mi tranquilidad.
+- Mi @pieza_mia... no, no, no. ¿Cómo pasó?
+- ¡Wow! Mi @pieza_mia desapareció. ¡Qué rápido!
+- ¡Mi @pieza_mia! Siento que se me cayó el mundo encima.
+- Mmm... ¿mi @pieza_mia? Mi cerebro tardó en procesarlo.
+- Ay, mi @pieza_mia se fue. Qué cosa más triste.
+- Eso no me lo esperaba. Mi @pieza_mia era clave.
+- ¡Mi @pieza_mia! Se me aflojaron las piernas.
+- Sin mi @pieza_mia siento un vacío enorme.
+- ¿Mi @pieza_mia? ¿De verdad? Necesito un momento.
+- Mi @pieza_mia cayó. ¿Qué hago ahora? ¿Qué hago?
+- Un golpe duro. Mi @pieza_mia, mi mejor compañía.
+- ¡Mi @pieza_mia! ¡Qué susto! ¡Qué dolor!
+- Me quitaste mi @pieza_mia. Estoy en shock.
+- Siento que todo da vueltas. Mi @pieza_mia ya no está.
+- ¡Mi @pieza_mia! No me hagas esto, @jugador.
+- ¡Caramba! Mi @pieza_mia. No me lo esperaba para nada.
+- Eso fue demasiado. Mi @pieza_mia... mi pobre @pieza_mia.
+- ¡¿Mi @pieza_mia?! Ahora sí que estoy en problemas.
+
+# reaccion_jaque (mientras pienso: el rival me dio jaque)
+- ¡Jaque! Piensa, piensa...
+- Un jaque, interesante...
+- ¡Jaque! ¡Ay, ay, ay! ¡Calma!
+- Un jaque... qué molesto. Pienso, pienso...
+- ¡Jaque! Mi corazón va a mil por hora.
+- Jaque... ¿y ahora? Respira, respira.
+- ¡Eso es un jaque! ¡Qué intenso!
+- ¡Jaque! Mi mente se llenó de ruido.
+- Un jaque. Veamos cómo salgo de esta.
+- Jaque. Ok, ok, ok. Concentración.
+- ¡Jaque! Esto exige pensar rápido.
+- Mmm, jaque. Déjame ver las opciones.
+- ¡Jaque! Respira, @jugador no me va a ganar tan fácil... ¿o sí?
+- Jaque. Qué sorpresa. Pienso con cuidado.
+- ¡Jaque! Mis manos están temblando. Pensemos.
+- Un jaque. Voy a salir de esta... creo.
+- Jaque... mi cabeza ya está buscando salidas.
+- Jaque. Esto se pone interesante. Y peligroso. Y emocionante.
+- ¡Jaque! Mi cerebro, hoy es tu gran día. Activa.
+- Jaque, ay. A ver qué hago con mi rey.
+- ¡Jaque! Qué momento tan tenso.
+- Me diste jaque. Calma, calma, que la solución está por ahí.
+- Jaque. Mi pulso se aceleró. ¡Pensemos!
+- Uf, jaque. Hay que defenderse con inteligencia.
+- ¡Jaque! Mi mente es un caos. A ordenar.

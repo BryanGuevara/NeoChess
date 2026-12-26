@@ -1,0 +1,117 @@
+[Event "IA Match"]
+[Site "Local Engine"]
+[Date "2026.12.07"]
+[Round "-"]
+[White "Jazmin"]
+[Black "MiniMax"]
+[Result "1-0"]
+[Variant "courier"]
+[FEN "rnebmnkbufzbenr/pppppppppppp/12/12/12/12/PPPPPPPPPPPP/RNEBMnKBuFzBENR w - - 0 1"]
+[Termination "Checkmate"]
+[Piezas: "P = Peón", "R = Torre", "N = Caballo", "Fz = General", "B = Courier", "E = Elefante", "Bu = Bufon", "Mn = Hombre", "K = Rey"]
+
+1. e3 e6
+2. c3 h6
+3. Be2 k6
+4. c4 e5
+5. Nc3 d6
+6. d3 Bg6
+7. Nj3 h5
+8. Nk5 Bi8
+9. h3 l6
+10. Nj3 h4
+11. i3 hxi3
+12. Bg3 Rl7
+13. Bh4 Bxh4
+14. Nxh4 ixj2
+15. d4 f6
+16. Bh5 Bd3+
+17. Mne2 Bxc4
+18. Ng6+ Kf7
+19. Nxe5+ Ke6
+20. Nxc4 Mne7
+21. d5+ Kd7
+22. a3 l5
+23. Bi4 i6
+24. Bg6 Buf7
+25. Bf5+ Kd8
+26. h4 j6
+27. a4 c6
+28. a5 i5
+29. h5 c5
+30. Ne4 Ri7
+31. Nxd6 Mnxd6
+32. Nxd6 g6
+33. hxg6 Buxg6
+34. Bxg6 Kd7
+35. Ne4 b6
+36. axb6 Kd8
+37. Rxa7 Rxa7
+38. bxa7 Rxa7
+39. Nc3 Ra1
+40. Nb1 k5
+41. Bf5 Eh6
+42. d6 Ni7
+43. d7 Ea6
+44. Bd3 Nxd7
+45. f3 l4
+46. k3 lxk3
+47. lxk3 Ec8
+48. Bf5 Nh5
+49. Buh2 Ng7
+50. Rl8 Nxf5
+51. Rxh8+ Nf8
+52. g3 Rxb1
+53. Mnd2 Ea6
+54. e4 Ne3+
+55. Ke2 Ng2
+56. Kd1 Ke7
+57. Rxh6 Rxb2
+58. Ri6 Nh7
+59. Ri7 Kd8
+60. Rxh7 f5
+61. Rh6 fxe4
+62. fxe4 Ec8
+63. Fzg1 Ea6
+64. Fzxg2 Ec8
+65. Rxj6 Ee6
+66. Rxe6 Kc8
+67. Rc6+ Kb8
+68. Ri6 Rb4
+69. Mne3 Kb7
+70. Rxi5 k4
+71. Eh3 Rb2
+72. Mnf2 Rb5
+73. g4 Rb4
+74. Re5 Kb6
+75. Mne2 Rc4
+76. Mnd3 Ra4
+77. Rk5 Ra2
+78. Mne2 Ka5
+79. Rxc5+ Ka6
+80. Rg5 Rb2
+81. Ej5 j1
+82. Rg8 Rb8
+83. Rxb8 Mnj2
+84. Rk8 Mnj3
+85. e5 Mnxk3
+86. Ee3 Mnj4
+87. Eh7 Ka5
+88. Rb8 k3
+89. Rj8 Mni5
+90. Rd8 k2
+91. Rd7 Kb4
+92. Rd4+ Kb3
+93. Ef5 k1
+94. e6 Mnj1
+95. Rd5 Kb2
+96. Rc5 Mni4
+97. Rb5+ Ka2
+98. Rb6 Mni2
+99. e7 Mnh3
+100. Mnf3 Mnh4
+101. e8 Mni5
+102. Rd6 Ka1
+103. Kc2 Mnxg2
+104. Ra6#
+1-0

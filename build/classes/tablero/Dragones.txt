@@ -1,0 +1,41 @@
+# NeoChess - tablero personalizado
+# Se puede editar a mano. Las lineas que empiezan con # son comentarios.
+#
+# Piezas:  b<id> = blancas, n<id> = negras, . = vacia   (ej. b100 = rey blanco)
+# Dragon (id 94): se escribe solo en su esquina superior izquierda; las otras
+# tres casillas de su cuerpo (derecha, abajo y abajo-derecha) deben ir vacias (.)
+# Casillas: . ninguna | VB VN VA victoria blancas/negras/ambos | TB TN TA tablas blancas/negras/ambos
+#           R rio | PB PN palacio blanco / negro
+version=1
+nombre=Dragones
+tipo=occidental
+filas=8
+columnas=8
+enroque=no
+muros=no
+duck=no
+voladoras=no
+sinJaques=no
+ahogadoJaque=no
+jaquePerpetuo=no
+dobleSalto=si
+inverso=no
+coronaciones=5
+tablero:
+n2 n3 n94 . n100 n4 n3 n2
+n1 n1 . . n1 n1 n1 n1
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+b1 b1 b1 b1 b94 . b1 b1
+b2 b3 b4 b100 . . b3 b2
+casillas:
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .

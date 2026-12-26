@@ -1,0 +1,42 @@
+[Event "IA Match"]
+[Site "Local Engine"]
+[Date "2026.12.12"]
+[Round "-"]
+[White "Jazmin"]
+[Black "MiniMax"]
+[Result "0-1"]
+[Variant "triṕle"]
+[FEN "rnbikhbnr/mmmmmmmmm/mmmmmmmmm/9/9/9/9/PPPPPPPPP/RNBQKQBNR w KQkq - 0 1"]
+[Termination "Checkmate"]
+[Piezas: "P = Peón", "R = Torre", "N = Caballo", "B = Alfil", "Q = Dama", "H = Hidra", "M = Mimic", "I = Amazona Infectada", "K = Rey"]
+
+1. d4 Mi5
+2. Bf4 Mc6
+3. d5 Mc5
+4. Bg3 Mh6
+5. h4 Mi4
+6. f3 Mc7
+7. Bxc5 Mi6
+8. Bxa7 Mxa7
+9. c3 Me3
+10. b4 Ma6
+11. Na3 Mh7
+12. Nc4 Ma7
+13. e4 Mb5
+14. Na3 Me3
+15. Nxb5 Mxb5
+16. Qd3 Rxa2
+17. Rd1 Me2
+18. Qxb5 Mxb5
+19. Qxb5 Rxg2
+20. Qf1 Rxg3
+21. b5 Mi3
+22. Nxi3 Ba7
+23. d6 Mxd6
+24. Ng4 Mh5
+25. Ni5 Mh6
+26. Nh3 Ic7
+27. Rxd6 Mxd6
+28. c4 Ia5+
+29. Ke2 Md2#
+0-1

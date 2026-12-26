@@ -1,0 +1,24 @@
+ANÁLISIS DE LA PARTIDA — Jazmin vs Bryan (visto por Jazmin)
+Resultado: Tablas (Insufficient material)
+Mis jugadas: 63  |  Imprecisiones: 0  |  Errores: 8  |  Errores graves: 4
+
+MOMENTOS CLAVE (mis peores jugadas, qué oso)
+1) Jugada 15: Qxh11  — Error grave (perdí ≈ 9.3 peones de ventaja)
+   Tras la respuesta de Bryan perdí ≈ 6.0 peones de material.
+   Yo habría jugado: Dama h8 → h2
+2) Jugada 28: Kj12  — Error grave (perdí ≈ 3.3 peones de ventaja)
+   Tras la respuesta de Bryan perdí ≈ 3.0 peones de material.
+   Yo habría jugado: Rey j13 → j12
+3) Jugada 63: Kg10  — Error grave (perdí ≈ 8.8 peones de ventaja)
+   Tras la respuesta de Bryan perdí ≈ 5.0 peones de material.
+   Yo habría jugado: Torre j11 → g11
+
+MI MEJOR JUGADA
+Jugada 31: Kk11 (mejoré mi posición ≈ 9.2 peones).
+
+QUÉ MEJORAR (nota para mí)
+- En la jugada 15 dejé una pieza sin protección, qué oso; antes de mover, voy a revisar qué pieza mía queda atacada.
+
+(En variantes la evaluación se basa en material y movilidad; es una guía aproximada.)
+
+LECCION: En la jugada 15 dejé una pieza sin protección, qué oso; antes de mover, voy a revisar qué pieza mía queda atacada.

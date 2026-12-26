@@ -1,0 +1,21 @@
+ANÁLISIS DE LA PARTIDA — Jazmin vs Bryan (visto por Jazmin)
+Resultado: Gané (Checkmate)
+Mis jugadas: 21  |  Imprecisiones: 1  |  Errores: 2  |  Errores graves: 0
+
+MOMENTOS CLAVE (mis peores jugadas, qué oso)
+1) Jugada 3: e6  — Error (perdí ≈ 1.6 peones de ventaja)
+   Yo habría jugado: Peón g7 → g6
+2) Jugada 9: g6  — Imprecisión (perdí ≈ 0.9 peones de ventaja)
+   Yo habría jugado: Peón c7 → c6
+3) Jugada 11: He6  — Error (perdí ≈ 2.2 peones de ventaja)
+   Yo habría jugado: Peón f7 → f6
+
+MI MEJOR JUGADA
+Jugada 13: Bxf2 (mejoré mi posición ≈ 4.9 peones).
+
+QUÉ MEJORAR (nota para mí)
+- En la jugada 11 perdí ventaja táctica: antes de mover, voy a buscar los jaques y las capturas de Bryan.
+
+(En variantes la evaluación se basa en material y movilidad; es una guía aproximada.)
+
+LECCION: En la jugada 11 perdí ventaja táctica: antes de mover, voy a buscar los jaques y las capturas de Bryan.

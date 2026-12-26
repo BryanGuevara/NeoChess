@@ -1,0 +1,44 @@
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.12.10"]
+[Round "-"]
+[White "Bryan"]
+[Black "Jazmin"]
+[Result "0-1"]
+[Variant "Fairy Chess 960"]
+[FEN "crfzcnpracrfzcn/ffffffff/8/8/8/8/FFFFFFFF/CrFzCnPrACrFzCn w - - 0 1"]
+[Termination "Checkmate"]
+[Piezas: "Cn = Centauro", "A = Amazona", "F = Ficha", "Cr = Corona", "Fz = General", "Pr = Príncipe"]
+
+1. Fe3 Fe6
+2. Fd3 Af6
+3. Cnb3 Fa6
+4. Ae2 Cnd6
+5. Fzc1 Ad5
+6. Ad4 Fb6
+7. Cnc4 Axc4
+8. Fb5 Fd5
+9. Fb3 Cnc5
+10. Ae5 Fc4
+11. Cra6 Ff6
+12. Fd4 Fd6
+13. Af4 Cng6
+14. Ag4 Cng5
+15. Ae3 Cnxa6
+16. Fzc2 Fc5
+17. Cng3 Cnb5
+18. Fa3 Cnxa3
+19. Fzc1 Cnxa2
+20. Cnf4 Cnxa1
+21. Cnxd5 Cnb2+
+22. Prd2 Cre4
+23. Ff3 Crb7
+24. Fzg2 Cng6
+25. Ae4 Cnxb3+
+26. Prd1 Fe3
+27. Axb7+ Fzxb7
+28. Fd4 Cnxd4
+29. Fzg3 Crh6
+30. Fg4 Cnf4
+31. Fzc2 Cne2#
+0-1

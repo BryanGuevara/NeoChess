@@ -1,0 +1,42 @@
+# NeoChess - tablero personalizado
+# Se puede editar a mano. Las lineas que empiezan con # son comentarios.
+#
+# Piezas:  b<id> = blancas, n<id> = negras, . = vacia   (ej. b100 = rey blanco)
+#          j<n>_<id> = pieza del jugador n (solo con multijugador=si, ej. j2_100 = rey del jugador 2)
+# Casillas: . ninguna | VB VN VA victoria blancas/negras/ambos | TB TN TA tablas blancas/negras/ambos
+#           R rio | PB PN palacio blanco / negro | V casilla vacia
+version=1
+nombre=Horda
+tipo=occidental
+filas=8
+columnas=8
+enroque=si
+muros=no
+duck=no
+voladoras=no
+piezasVoladoras=100
+piezasPalacio=100,22
+sinJaques=no
+ahogadoJaque=no
+jaquePerpetuo=no
+dobleSalto=si
+inverso=no
+coronaciones=5
+tablero:
+n2 n3 n4 n5 n100 n4 n3 n2
+n1 n1 n1 n1 n1 n1 n1 n1
+. . . . . . . .
+. b1 b1 . . b1 b1 .
+b1 b1 b1 b1 b1 b1 b1 b1
+b1 b1 b1 b1 b1 b1 b1 b1
+b1 b1 b1 b1 b1 b1 b1 b1
+b1 b1 b1 b1 b1 b1 b1 b1
+casillas:
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .
+. . . . . . . .

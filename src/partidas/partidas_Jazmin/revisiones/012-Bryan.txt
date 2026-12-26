@@ -1,0 +1,14 @@
+ANÁLISIS DE LA PARTIDA — Jazmin vs Bryan (visto por Jazmin)
+Resultado: Perdí (Checkmate)
+Mis jugadas: 12  |  Imprecisiones: 0  |  Errores: 0  |  Errores graves: 1
+
+MOMENTOS CLAVE (mis peores jugadas, qué oso)
+1) Jugada 12: Bj18  — Error grave (Bryan pasó a tener una ventaja decisiva, ugh)
+   Yo habría jugado: Torre n20 → n19
+
+QUÉ MEJORAR (nota para mí)
+- En la jugada 12 perdí ventaja táctica: antes de mover, voy a buscar los jaques y las capturas de Bryan.
+
+(En variantes la evaluación se basa en material y movilidad; es una guía aproximada.)
+
+LECCION: En la jugada 12 perdí ventaja táctica: antes de mover, voy a buscar los jaques y las capturas de Bryan.

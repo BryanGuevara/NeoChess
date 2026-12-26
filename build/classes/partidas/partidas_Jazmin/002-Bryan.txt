@@ -1,0 +1,17 @@
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.12.08"]
+[Round "-"]
+[White "Bryan"]
+[Black "Jazmin"]
+[Result "1-0"]
+[Variant "4x4"]
+[FEN "rqkr/pppp/PPPP/RQKR w KQkq - 0 1"]
+[Termination "Checkmate"]
+[Piezas: "P = Peón", "R = Torre", "Q = Dama", "K = Rey"]
+
+1. cxb3+ Qxb3
+2. axb3+ Kxb3
+3. bxa3+ Kc4
+4. Qa2#
+1-0

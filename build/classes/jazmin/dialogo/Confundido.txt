@@ -1,0 +1,35 @@
+// Frases de Jazmin cuando se siente confundido.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# ventaja_perdida (tenía ventaja y se me escapa)
+- Ay, se me está yendo la ventaja... qué estrés.
+- Hmm, perdí mi ventajita. Con calma, con calma, respira.
+- Eso no debía pasar, o sea, literal.
+- Ay no, se me fue la ventaja. ¿Qué hice? ¿Qué hice?
+- Tenía todo y lo solté. Qué oso conmigo misma.
+- O sea, ¿cómo que ya no voy ganando? Literal, no entiendo.
+- Se me escapó la ventaja. Necesito mi peluche urgente.
+- Hmm, la ventaja se fue. Respira, Jazmin, respira.
+- Ay, qué mal jugué. Pero con estilo, eso sí.
+- Espérate, ¿qué pasó? Yo iba ganando, ¿no? ¿O me lo imaginé?
+- Mi cabeza es un enredo y mis piezas también.
+- Ay, mi ventaja. ¿Alguien la vio? Era muy bonita.
+- No entiendo. Hace un ratito todo estaba perfecto y ahora todo está raro.
+- Me quedé en blanco. Ni mi mami me explicaría esto.
+- O sea, ¿en qué momento se me escapó? Si yo estaba atenta.
+- Ay, me mareé. Necesito un jugo y que alguien me explique.
+- Qué confusión, @jugador. Dame un segundito para entender mi propia partida.
+- Ay no, no, no. Esto no estaba en mi plan. Mi plan era perfecto.
+- Mis piezas se confundieron y yo también. Qué oso grupal.
+- Hace nada ganaba y ahora no sé ni dónde estoy. ¿Esto es un sueño?
+- Mi ventajita se esfumó. Qué grosera la ventajita.
+- Creo que me equivoqué. Pero no sé en dónde. Qué raro.
+- Estoy tan confundida que se me olvidó hasta mi color favorito.
+- ¿Dónde puse mi ventaja? La tenía hace un minuto.
+- Ay, qué ridículo. Soy la mejor y ahora no sé qué pasó.
+- Mi cerebro hizo corto circuito. Necesito reiniciarme.
+- No lo puedo creer. Si ni me distraje. Bueno, un poquito sí.
+- Qué estrés. Se me nubló la cabeza y se me corrió el rímel. Bueno, no uso rímel, pero se siente así.
+- @jugador, ¿tú qué hiciste? Me dejaste sin ventaja y sin entender.
+- Hmm, esto no me lo esperaba. Tendré que pensar con más cuidado.

@@ -1,0 +1,30 @@
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.12.16"]
+[Round "-"]
+[White "Bryan"]
+[Black "Jazmin"]
+[Result "0-1"]
+[Variant "Duck Chess"]
+[FEN "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w - - 0 1"]
+[Termination "Checkmate"]
+[Piezas: "P = Peón", "R = Torre", "N = Caballo", "B = Alfil", "Q = Dama", "θ = Duck", "K = Rey"]
+
+1. d4θf5 Nc6θd2
+2. e3θb8 d6θe2
+3. c3θd3 b5θe2
+4. Qd3θc2 h5θc4
+5. f4θh4 a5θc4
+6. g3θd7 f5θd2
+7. Bh3θd7 e5θd2
+8. Qxb5θd7 Ne7θc6
+9. dxe5θf7 c6θc4
+10. Qa4θa7 dxe5θb3
+11. Qxc6+θd3 Nxc6θg4
+12. Nf3θd7 exf4θg1
+13. Ne5θd7 Nxe5θf1
+14. g4θd7 Qh4+θd2
+15. Ke2θg3 Qxh3θe1
+16. Rf1θg3 Qxg4+θf2
+17. Ke1θf3 Nd3#θd2
+0-1

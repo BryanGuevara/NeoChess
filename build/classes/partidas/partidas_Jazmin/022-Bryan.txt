@@ -1,0 +1,21 @@
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.12.24"]
+[Round "-"]
+[White "Bryan"]
+[Black "Jazmin"]
+[Result "0-1"]
+[Variant "Fairy Chess 960"]
+[FEN "gfcluraclzzu/oooooooo/8/8/8/8/OOOOOOOO/GfClURaClZZU w - - 0 1"]
+[Termination "Checkmate"]
+[Piezas: "Z = Cebra", "Ra = Rey adventicio", "Cl = Canciller", "O = Oveja", "U = Unicornio", "Gf = Grifo"]
+
+1. Oe3 Gfd5+
+2. Od2 Ob6
+3. Oc3 Ue5
+4. Od3 Zd6
+5. Od4 Uxd4
+6. Oxd4 Gfh5+
+7. Cle2 Gfg4+
+8. Rac2 Uf5#
+0-1

@@ -1,0 +1,71 @@
+// Frases de MiniMax cuando se siente triste.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# general (frases de ánimo normales mientras se juega)
+- Voy perdiendo... pero no me rindo.
+- Esto no me está saliendo bien...
+- Mmm... estoy en problemas.
+- Qué mala racha en esta partida.
+- Necesito un milagro, @jugador.
+- Todo me sale mal hoy... qué cansancio.
+- Ya ni ganas tengo de pensar la jugada.
+- Qué pesado se siente el tablero hoy.
+- Estoy en un hoyo, @jugador. A ver si salgo.
+- No sé si podré remontar esto.
+- Siento un nudo en el pecho con esta posición.
+- Ya ni mis piezas me quieren.
+- Qué bajón de partida. Qué bajón.
+- Estoy desanimado... pero algo se me ocurrirá.
+- Hace un rato estaba feliz. Ahora mira cómo estoy.
+- Dame un abrazo virtual, que esto va mal.
+- Todo se ve gris. El tablero también.
+- No tengo energía ni para moverme. Pero me muevo.
+- Qué triste es perder poco a poco. Piezas a piezas.
+- A veces siento que el tablero me mira con lástima.
+- Mi ánimo se desinfló. Como un globo olvidado.
+- Quisiera acostarme y dormir veinte horas. Pero sigo jugando.
+- Ay, @jugador, hoy no es mi día. Ni mi semana.
+- Siento que ya me estoy despidiendo de esta partida.
+- Tengo ganas de llorar, pero también de seguir. Qué raro.
+- Cada jugada pesa más que la anterior.
+- Qué lástima. Qué lástima por mí.
+- Ni me quejo. Solo suspiro.
+- Estoy cansado, @jugador. Cansado de todo.
+- Se me apagaron las ganas. Se apagaron de golpe.
+- Quizás mañana me sienta mejor. Hoy, no.
+- Esta posición me hunde un poco más cada vez.
+- Tengo un nudo en la garganta con este tablero.
+- Qué silencio tan pesado. Me deprime esta partida.
+- Llevo @jugadas jugadas y siento que ya pasaron mil años.
+- No es que me rinda... es que ya no sé qué hacer.
+- A veces uno juega bien y pierde. Qué injusto es todo.
+- Voy a seguir, aunque me cueste. Aunque me duela.
+- Mi motivación se quedó en otra partida.
+- Ay, bro, qué mal me siento con esto.
+
+# memoria_derrota (voy perdiendo y el rival ya me ha ganado antes)
+- Ya me has ganado @veces_jugador, @jugador... no voy a dejar que sean más.
+- Esta vez no me pasa lo de la última partida.
+- Me has ganado @veces_jugador, @jugador. No me hagas sufrir otra vez.
+- Me ganaste @veces_jugador. Hoy quiero cambiar la historia.
+- Esto huele a otra derrota... ¡no! Ahora sí remonto.
+- Ya sé cómo se siente perder contigo. No quiero sentirlo de nuevo.
+- Ya me ganaste, @jugador. Pero hoy me siento distinto.
+- La última vez me hundiste. Hoy no me hundo.
+- Me duele recordar que me ganaste @veces_jugador, @jugador. Hoy quiero lo contrario.
+- Esto se parece a otra derrota. Qué tristeza. Qué ganas de cambiar el final.
+- No quiero perder otra vez contigo. Ya perdí @veces_jugador y fue suficiente.
+- Tengo miedo de que se repita la historia, @jugador.
+- Me ganaste @veces_jugador y me quedé con el corazón arrugado. Hoy quiero arreglarlo.
+- Otra vez voy perdiendo contigo. ¿Por qué siempre me pasa esto?
+- Recuerdo la última derrota. Fue un día gris. No quiero otro igual.
+- Ya me sé este camino. Termina en derrota. Hoy intento otro.
+- Cada vez que juego contigo, termino bajo la lluvia. Hoy quiero sol.
+- Me ganaste @veces_jugador, @jugador. Y yo vuelvo, porque soy un soñador.
+- No quiero otro mal recuerdo contigo. Hoy lo cambio. Creo.
+- Esta posición me da un mal presentimiento. Ya me pasó contigo.
+- Siento el peso de mis derrotas contigo. Pero hoy no me rendiré.
+- Mi historial contigo me entristece, @jugador. Quiero escribirlo distinto.
+- Por favor, @jugador, no me ganes otra vez. Hoy estoy muy sensible.
+- Me ganaste @veces_jugador. Hoy intento que mi ánimo no me gane a mí.

@@ -1,0 +1,33 @@
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.12.24"]
+[Round "-"]
+[White "Bryan"]
+[Black "Jazmin"]
+[Result "0-1"]
+[Variant "Fairy Chess 960"]
+[FEN "clukcmcmaucl/ssssssss/8/8/8/8/SSSSSSSS/ClUKCmCmAUCl w - - 0 1"]
+[Termination "Checkmate"]
+[Piezas: "A = Amazona", "Cm = Camello", "S = Soldado", "Cl = Canciller", "U = Unicornio", "K = Rey"]
+
+1. Sd3 Cmd5
+2. Se3 Ae6
+3. Sc3 Sa6
+4. Sd4 Cmg4
+5. Ag3 Cmxh1
+6. Axh1 Ue5
+7. Se4 Uxc3
+8. Clc2 Uxe1
+9. Clxe1 Clb6
+10. Se5 Clc6+
+11. Uc2 Af4+
+12. Ue3 Axe5
+13. Sf3 Ue6
+14. Sf4 Sd6
+15. Sf5 Uxf5
+16. Af1 Uxc2
+17. Clxc2 Clxc2+
+18. Kxc2 Ac6+
+19. Kb1 Ac3+
+20. Ka1 Ac2#
+0-1

@@ -1,0 +1,47 @@
+[Event "Multijugador"]
+[Site "Local Engine"]
+[Date "2026.12.17"]
+[Round "-"]
+[Result "J1"]
+[Variant "Multijugador"]
+[Board "14x14"]
+[Termination "Jaque mate"]
+[J1 "Bryan - Rojo - Adelante - Equipo 1"]
+[J2 "Minimax - Azul - Derecha - Equipo 2"]
+[J3 "Jazmin - Amarillo - Atrás - Equipo 3"]
+[J4 "Minimax - Verde - Izquierda - Equipo 4"]
+[FEN "x,x,x,J3R,J3N,J3B,J3K,J3Q,J3B,J3N,J3R,x,x,x/x,x,x,J3P,J3P,J3P,J3P,J3P,J3P,J3P,J3P,x,x,x/x,x,x,8,x,x,x/J2R,J2P,10,J4P,J4R/J2N,J2P,10,J4P,J4N/J2B,J2P,10,J4P,J4B/J2Q,J2P,10,J4P,J4K/J2K,J2P,10,J4P,J4Q/J2B,J2P,10,J4P,J4B/J2N,J2P,10,J4P,J4N/J2R,J2P,10,J4P,J4R/x,x,x,8,x,x,x/x,x,x,J1P,J1P,J1P,J1P,J1P,J1P,J1P,J1P,x,x,x/x,x,x,J1R,J1N,J1B,J1Q,J1K,J1B,J1N,J1R,x,x,x J1 1A,2A,3A,4A"]
+[Piezas: "P = Peón", "R = Torre", "N = Caballo", "B = Alfil", "Q = Dama", "K = Rey"]
+
+1. J1:Pf2-f3 J2:Na10-c9 J3:Ne14-f12 J4:Nn5-l6
+2. J1:Pg2-g4 J2:Nc9-e8 J3:Nj14-i12 J4:Nn10-l9
+3. J1:Ph2-h3 J2:Na5-c6 J3:Ni12-h10 J4:Nl6-j7
+4. J1:Qg1-f2 J2:Nc6-e7 J3:Nf12-h11 J4:Nl9-j8
+5. J1:Bi1-h2 J2:Ne8-g7 J3:Pj13-j12 J4:Nj8-h7
+6. J1:Bh2-g1 J2:Pb5-c5 J3:Ph13-h12 J4:Pm8-l8+
+7. J1:Pd2-d4+ J2:Pc5xd4+ J3:Pj12-j11 J4:Bn9-j5
+8. J1:Pe2-e3 J2:Ba6xf1 J3:Bi14xm10 J4:Rn11-n10
+9. J1:Pe3xd4 J2:Bf1-c4 J3:Bm10xj7 J4:Rn10xh10
+10. J1:Pd4-d5 J2:Bc4xd5 J3:Nh11-f12 J4:Pm4-k4
+11. J1:Qf2xb6# J2:Ka7xa8 J3:Bj7xg4 J4:Qn7xj11+
+12. J1:Nj1-i3+ J2:Ka8xa9+ J3:Pi13-i12 J4:Qj11xi12+
+13. J1:Ni3xg4+ J2:Ka9xb9+ J3:Nf12-h13 J4:Qi12xa4
+14. J1:Qb6-e9 J2:Kb9xb8 J3:Rk14-i14 J4:Qa4xa11
+15. J1:Ng4-h6 J2:Kb8xb7 J3:Pd13-d12 J4:Bj5-l7
+16. J1:Nh6-j7 J2:Kb7-c6 J3:Ri14-i6 J4:Bl7xf13+
+17. J1:Qe9-l9+ J2:Kc6-b5+ J3:Kg14xf13 J4:Qa11xb10
+18. J1:Nj7-k9 J2:Kb5-a4 J3:Qh14xm9# J4:-
+19. J1:Ql9xm9 J2:Ka4xb4 J3:Ri6xm6 J4:-
+20. J1:Rd1-d4 J2:Kb4-a5 J3:Rm6xn6 J4:-
+21. J1:Rd4-f4+ J2:- J3:Kf13-g12 J4:-
+22. J1:Nk9-j11 J2:- J3:Rn6xn4 J4:-
+23. J1:Qm9-g9+ J2:- J3:Nh13-g11 J4:-
+24. J1:Nj11-i13+ J2:- J3:Kg12-h13 J4:-
+25. J1:Ni13-h11 J2:- J3:Rn4-n6 J4:-
+26. J1:Qg9-d9+ J2:- J3:Pg13-g12 J4:-
+27. J1:Nh11-f10 J2:- J3:Kh13-g14 J4:-
+28. J1:Qd9xg12+ J2:- J3:Bf14-g13 J4:-
+29. J1:Rf4xk4 J2:- J3:Pd12-d11 J4:-
+30. J1:Rk4xk13 J2:- J3:Ng11-h9 J4:-
+31. J1:Rk13-k14# J2:- J3:- J4:-
+J1

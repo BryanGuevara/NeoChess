@@ -1,0 +1,68 @@
+[Event "IA Match"]
+[Site "Local Engine"]
+[Date "2026.12.11"]
+[Round "-"]
+[White "Jazmin"]
+[Black "MiniMax"]
+[Result "0-1"]
+[Variant "Pastoreo"]
+[FEN "re2papa2re/oooooooo/8/8/8/8/OOOOOOOO/Re2PaPa2Re w - - 0 1"]
+[Termination "Checkmate"]
+[Piezas: "Re = Resortera", "Pa = Pastor", "O = Oveja"]
+
+1. Oa3 Og6
+2. Ob4 Reb8
+3. Ref1 Ob6
+4. Oc3 Rec8
+5. Od4 Rexc2
+6. Og3 Ref8
+7. Oe3 Reh8
+8. Rexf7 Rec7
+9. Rexa7 Reh5
+10. Rea8 Rec8
+11. Rexd8 Rexa8
+12. Ref4 Reb8
+13. Ree4+ Pad8
+14. Og4 Reh1
+15. Pac2 Rec8
+16. Pac1 Rexe1+
+17. Pab2 Od6
+18. Ref4 Reg1
+19. Oh4 Pae7
+20. Oh2 Pad8
+21. Oh3 Rec7
+22. Ref3 Ree1
+23. Oa4 Pae8
+24. Paa2 Pae7
+25. Of4 Oc6
+26. Od3 Of6
+27. Reg3 Ref1
+28. Og4 Oa6
+29. Ob4 Oe6
+30. Oc4 Paf8
+31. Oe4 Ob6
+32. Red3 Pae8
+33. Red4 Pae7
+34. Od3 Red1
+35. Pab3 Pad6
+36. Red5 Ref1
+37. Ref5 Oxf5
+38. Oxf5 Oxf5
+39. Oxf5 Oxf5
+40. Oa4 Ref3
+41. Og4 Oe5
+42. Pac2 Oe7
+43. Ob4 Rexd3
+44. Pad1 Ref2
+45. Ob5 Paxb4
+46. Pae1 Rec2
+47. Oxa6 Oxa6
+48. Og5 Oe6
+49. Og4 Rea7
+50. Pad1 Reg2
+51. Oh6 Red7
+52. Oh4 Red8
+53. Oh5 Reh8
+54. Oh7 Rexh7
+55. Og5 Reh1#
+0-1

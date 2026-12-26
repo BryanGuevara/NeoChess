@@ -1,0 +1,21 @@
+ANÁLISIS DE LA PARTIDA — Jazmin vs MiniMax (visto por Jazmin)
+Resultado: Perdí (Checkmate)
+Mis jugadas: 25  |  Imprecisiones: 2  |  Errores: 4  |  Errores graves: 1
+
+MOMENTOS CLAVE (mis peores jugadas, qué oso)
+1) Jugada 11: Na7  — Error (perdí ≈ 2.4 peones de ventaja)
+   Yo habría jugado: Caballo c8 → a7
+2) Jugada 15: Clf6  — Error (perdí ≈ 2.5 peones de ventaja)
+   Yo habría jugado: Caballo e6 → f4
+3) Jugada 24: Abd7  — Error grave (MiniMax pasó a tener una ventaja decisiva, ugh)
+   Yo habría jugado: Arzobispo e8 → d7
+
+MI MEJOR JUGADA
+Jugada 14: Clg6 (mejoré mi posición ≈ 2.5 peones).
+
+QUÉ MEJORAR (nota para mí)
+- En la jugada 24 perdí ventaja táctica: antes de mover, voy a buscar los jaques y las capturas de MiniMax.
+
+(En variantes la evaluación se basa en material y movilidad; es una guía aproximada.)
+
+LECCION: En la jugada 24 perdí ventaja táctica: antes de mover, voy a buscar los jaques y las capturas de MiniMax.

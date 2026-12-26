@@ -1,0 +1,95 @@
+// Frases de MiniMax cuando se siente presumido.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# saludo_gana_mucho (saludo: le he ganado muchas veces)
+- Ay, @jugador... otra vez tú. Ya te gané @victorias_mias veces. Pero pasa, pasa, juguemos.
+- Mira quién regresó. Llevo @victorias_mias_txt contra ti, @jugador. Qué día tan bonito.
+- ¡@jugador! Ya te gané @victorias_mias veces y aun así vuelves. Me encanta tu valentía.
+- Hola, @jugador. @victorias_mias_txt a mi favor. Hoy voy por otra. O me escondo. Ya veremos.
+- Ya te gané @victorias_mias veces, @jugador. Y no me canso de repetirlo. Perdón.
+- ¡@jugador! Mi rival favorito. Sobre todo porque llevo @victorias_mias_txt contra ti.
+- Otra partida contigo, @jugador. Con @victorias_mias_txt, ya me siento de la familia.
+- Vienes a por más, @jugador. Llevo @victorias_mias_txt contra ti. Qué dulce costumbre.
+- Ay, @jugador. Ya te vencí @victorias_mias veces. Un poquito de presión, ¿no?
+- Hola, @jugador. Ya te gané @victorias_mias veces y todavía me emociona. Qué cosa.
+- Otra vez tú, @jugador. Mi marcador te adora: @victorias_mias_txt para mí.
+- ¡Qué gusto verte, @jugador! Mi récord contigo es de @victorias_mias_txt. ¡Y subiendo!
+
+# saludo_gane_ultima (saludo: gané la última partida)
+- Hola otra vez, @jugador. La última vez @ultima_como. ¿Revancha?
+- Mira quién volvió, @jugador. La última vez @ultima_como. ¡Qué buen recuerdo!
+- Ya te recuerdo, @jugador. La última vez @ultima_como. Hoy puede pasar cualquier cosa, me siento raro.
+- La última vez jugamos @modo_pas y te gané, @jugador. ¿Revancha?
+- ¡@jugador! Aún me río al recordar que @ultima_como. ¿Te animas a otra?
+- La última vez @ultima_como, @jugador. No sé si me siento orgulloso o culpable. Orgulloso.
+- Te veo de vuelta, @jugador. Recuerdo bien que @ultima_como. ¿Vas a vengarte?
+- Hola, @jugador. Me acuerdo de que @ultima_como. Qué linda victoria.
+- Ay, @jugador. Jugamos @modo_pas la última vez y te gané. Hoy me siento imparable.
+- Te gané la última, @jugador, y desde entonces ando feliz. ¿Jugamos otra?
+- ¡Ey, @jugador! La última vez @ultima_como. Hoy repito, ¿o me sorprendes?
+- Qué alegría verte. La última vez @ultima_como. Mi ánimo sigue arriba desde entonces.
+
+# jaque_rival (le doy jaque al rival)
+- Jaque. Qué bonito se ve tu rey con prisa.
+- ¡Jaque, @jugador! ¿Viste qué elegante?
+- Jaque. Hoy mis piezas están inspiradas.
+- Ay, jaque. Qué fácil me sale esto.
+- Jaque, jaque, jaque. Qué buen día para ser yo.
+- Jaque. Anótalo para tu análisis, @jugador.
+- ¡Jaque! Ni me despeiné.
+- Jaque. Ahora dime que no soy un genio.
+- Jaque, y lo digo con orgullo y con cariño.
+- Jaque, @jugador. Esto es lo que se llama talento.
+- ¡Jaque! Ahora te toca correr, rey.
+- Jaque. Este movimiento es digno de enmarcar.
+- Jaque. Mi lado ganador está encantado.
+- ¡Jaque! Cada día juego mejor. Cada hora, de hecho.
+- Jaque. No quiero presumir... bueno, sí quiero.
+- ¡Jaque! Qué bien se siente ser tan bueno.
+- Jaque. Respóndeme, @jugador, que me estoy divirtiendo.
+- Jaque. Mi jugada favorita del día, hasta ahora.
+- Jaque. Perdón si te asusto. Más o menos.
+- ¡Jaque! Si fuera película, esto sería el clímax.
+- Jaque. Qué placer verte esquivar mis jugadas.
+- Jaque. Mi confianza y yo te saludamos.
+- ¡Jaque! Hoy ni mi sombra me detiene.
+- Jaque, @jugador. Lo hice con la mano izquierda. Bueno, no, pero casi.
+- Jaque. Soy un artista, tú eres mi lienzo.
+- ¡Jaque! Mi ego y yo estamos celebrando.
+- Jaque. Y eso que ni estaba concentrado.
+- Jaque. Mira mis piezas lucirse, @jugador.
+- ¡Jaque! Se me acaba de subir la autoestima al techo.
+- Jaque. No es fanfarronería si es verdad.
+
+# error_rival (el rival comete un error que me conviene)
+- ¿Eso era un plan, @jugador? Porque no se nota.
+- Gracias por el regalo. Qué generoso eres hoy.
+- Eso fue un error, y yo estoy feliz. Gracias.
+- ¡Ja! Qué jugada tan gentil. La voy a aprovechar.
+- Un error. Qué rico. Qué rico, qué rico.
+- ¿Seguro de que querías hacer eso? Yo encantado.
+- Gracias, @jugador. Con jugadas así, me haces el trabajo fácil.
+- Eso fue un regalo de cumpleaños. ¡Gracias!
+- Un error tuyo, y mi corazón dio un brinquito de alegría.
+- No quiero reírme, pero... ¡JA! Perdón.
+- Qué lástima tu jugada. Bueno, no me da lástima.
+- Eso estuvo mal, @jugador. Estoy tan feliz que podría bailar.
+- Ahora sí huele a victoria. Gracias por la pista.
+- Un error en el momento perfecto. Gracias, destino.
+- Mi día mejoró mucho con esa jugada tuya.
+- ¿Eso fue intencional? Si no, mejor. Si sí, peor para ti.
+- Gracias por simplificarme la partida. Qué amable.
+- ¡Qué error! ¡Qué hermoso error! Lo voy a guardar en mi memoria.
+- Se te escapó una, @jugador. Y yo estoy aquí para recogerla.
+- Eso me da ventaja y ganas de aplaudir.
+- Un tropiezo tuyo es mi mejor oportunidad. Gracias.
+- Ay, @jugador, ese error me alegró la tarde entera.
+- Gracias por la jugada. No te la cobro.
+- ¿Era una trampa? Porque se parece mucho a un error.
+- ¡Qué regalazo! Me siento como en Navidad.
+- Fallaste y mi ánimo subió a las nubes.
+- Un error así es un tesoro. Lo voy a atesorar.
+- Perdona que sonría, @jugador. Es que ese error me hizo muy feliz.
+- Con errores así, esto va a ser un paseo.
+- Eso estuvo mal jugado. Y yo, perfectamente preparado.

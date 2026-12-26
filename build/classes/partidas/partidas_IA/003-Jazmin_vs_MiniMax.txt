@@ -1,0 +1,22 @@
+[Event "IA Match"]
+[Site "Local Engine"]
+[Date "2026.12.09"]
+[Round "-"]
+[White "Jazmin"]
+[Black "MiniMax"]
+[Result "1-0"]
+[Variant "4x4"]
+[FEN "rqpar/pppp/PPPP/RQPaR w KQkq - 0 1"]
+[Termination "Checkmate"]
+[Piezas: "P = Peón", "R = Torre", "Q = Dama", "Pa = Pastor"]
+
+1. axb3+ Paxb3
+2. cxd3+ Rxd3
+3. Pac2 Rd4
+4. Paxa4 Rxd2+
+5. Rxd2 Qa4+
+6. Paxa4 axb2
+7. Ra3 Pab4
+8. Paxb2+ Pac4
+9. Rxc3#
+1-0

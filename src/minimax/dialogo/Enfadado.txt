@@ -1,0 +1,135 @@
+// Frases de MiniMax cuando se siente enfadado.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# general (frases de ánimo normales mientras se juega)
+- ¡Esto es injusto! Me estás aplastando.
+- Grrr... no voy a dejar que me ganes tan fácil.
+- ¡Ya me tienes harto con esa ventaja!
+- Esto no se va a quedar así...
+- ¡Estoy furioso! Tienes suerte.
+- ¡Estoy que me muero de rabia! ¡Esto es un robo!
+- ¡Basta ya! ¡Deja de ganarme!
+- ¡Qué desesperación! ¡Me siento atrapado!
+- Voy a explotar... ¡voy a explotar!
+- ¡No es justo! ¡No es justo! ¡NO ES JUSTO!
+- Respira, respira... ¡no puedo respirar de la rabia!
+- ¡Qué mal me trata este tablero!
+- ¡Odio esta posición! ¡La odio con toda mi alma!
+- Esto me enfurece. Y me da tristeza. Y rabia otra vez.
+- ¡Casi tiro el tablero! Casi, @jugador.
+- ¡Aaah! ¡Me tienes harto, @jugador!
+- ¡Qué asco de partida! ¡Qué asco!
+- Siento que me hierve la cabeza. ¡Ya basta!
+- ¡Cada jugada tuya me saca de quicio!
+- Me estoy poniendo rojo de coraje. ¿Se nota?
+- ¡Qué injusticia más grande! ¡Yo merecía ir ganando!
+- Quiero gritar. ¿Puedo gritar? ¡AAAAH! Ya, gracias.
+- No me hables, @jugador. Estoy pensando... y echando humo.
+- Voy a morder una torre. ¡Una torre de verdad!
+- ¡Todo me sale mal y encima me miras! ¡No me mires!
+- Qué frustración, qué ira, qué ganas de desaparecer. Todo junto.
+- Cuento hasta diez: uno, dos... ¡no, es inútil!
+- ¡Qué partida más desesperante, @jugador!
+- No puedo creer que esté perdiendo así. ¡No lo puedo creer!
+- Mi paciencia es de cristal... y ya se rompió.
+- ¡Estoy hirviendo! ¡Que alguien apague el fuego!
+- Esto me provoca ganas de llorar y de romper cosas. Qué mezcla.
+- Llevo @jugadas jugadas y ninguna me convence. ¡Qué rabia!
+- ¡Ya no aguanto! ¡Voy a tirar la toalla! ¡No! ¡Voy a ganar!
+- Ay, me duele el orgullo. ¡Y me duele mucho!
+- ¡Ríete, ríete! Ya verás cuando me recupere.
+- Estoy tan enfadado que me tiemblan las manos.
+- ¡Esto es una trampa del destino! ¡Una trampa!
+- Primero me dan ganas de gritar. Luego de llorar. Luego de gritar otra vez.
+- ¡Voy a demostrar que no soy cualquier cosa, @jugador!
+
+# mate_mio (el rival me da jaque mate (fin de partida))
+- ...Me ganaste, @jugador. Quiero la revancha YA.
+- No puede ser. Jaque mate... buena partida.
+- Hmpf. Esta te la regalo. La siguiente no.
+- Me ganaste. Revisaré mis errores.
+- Jaque mate... no, no, no. ...Está bien. Buena jugada, @jugador.
+- ¡ME GANASTE! ¡Esto es un robo! ...perdón, fue una buena partida.
+- Mate. Siento que el mundo se acaba. Dame un minuto.
+- Perdí... y estaba tan feliz hace un rato. Qué cruel es el ajedrez.
+- Jaque mate. Voy a fingir que no me dolió. Me dolió.
+- Grrr... ¡revancha! Ay, no, mejor descansamos. ¡No! ¡Revancha!
+- Me ganaste, @jugador. Primero quiero llorar, después quiero revancha.
+- Mate. Felicidades, de verdad. ...Ahora déjame solo un ratito.
+- No lo vi venir. Ni un poquito. Qué bien jugaste, qué rabia.
+- Perdí. Ya está. Respiro. Uno, dos... ¡REVANCHA!
+- Jaque mate. Me voy a mi cuarto a gritar contra una almohada. Vuelvo en cinco minutos.
+- ¡Mate! ¡No! ¡Eso no cuenta! ...Sí cuenta. Qué rabia.
+- Perdí contra ti, @jugador. Y lo peor es que jugaste bien.
+- Mate. ¡Ahhh! Perdón, tenía que sacarlo. Buena partida.
+- Me ganaste. Mi orgullo se quebró. Mi cara está roja. Todo está mal.
+- No me lo creo. Jaque mate. Dame la revancha o no respondo.
+- Fin. Perdí. Me siento como un globo desinflado... con ganas de explotar.
+- Hmpf. Felicitaciones, supongo. ...No, en serio, felicidades. Ugh.
+- Mate. Dame un abrazo... no, ¡no me abraces! ...Sí, abrázame.
+- Perdí. ¡Perdí! ¿Cómo pude perder? ¡Revancha!
+- Jaque mate. Tengo ganas de llorar y de pelear. Pero mejor jugamos otra.
+- Ay, qué mal perder. Pero bien por ti, @jugador. Y rabia por mí.
+- Qué humillación. Qué honor perder contra alguien tan bueno. Qué humillación.
+- Mate... Ya me calmo. ¡No me calmo! ¡Otra partida!
+- Se acabó. Voy a analizar mis errores... después de gritar un poco.
+- Me ganaste, y eso me hace querer ser mejor. Y también me hace querer gritar.
+
+# perdi_pieza (el rival se lleva una de mis piezas importantes)
+- ¡Mi @pieza_mia! Eso no te lo perdono.
+- ¡Te llevaste mi @pieza_mia! Esto ya es personal.
+- Auch... mi @pieza_mia. Me dolió.
+- ¡NO! ¡Mi @pieza_mia! ¡Devuélvemela!
+- ¿Mi @pieza_mia? ¿En serio? Ahora sí me enojé, @jugador.
+- Mi pobre @pieza_mia... lloro por dentro. Y por fuera también.
+- Qué rabia. Mi @pieza_mia era lo mejor que tenía.
+- Mi @pieza_mia... Mi @pieza_mia... Esto no se queda así.
+- Me quitaste mi @pieza_mia. Ahora estoy furioso... y triste. Las dos cosas.
+- ¡¿Mi @pieza_mia?! Respira, respira... ¡no puedo respirar!
+- ¡Mi @pieza_mia! ¡Ahora sí te voy a hacer sufrir, @jugador!
+- No, no, no. Mi @pieza_mia, mi mejor amiga... ¡qué grosería!
+- Te llevaste mi @pieza_mia. Eso fue una declaración de guerra.
+- ¡Mi @pieza_mia! Se me va a explotar la cabeza.
+- Ay, mi @pieza_mia, adiós. Y adiós a mi paciencia también.
+- Mi @pieza_mia cayó y yo me estoy cayendo por dentro.
+- ¿Mi @pieza_mia? ¿Quién te dio permiso? ¡Nadie!
+- Mi @pieza_mia se fue. ¡Y mi buen humor también!
+- Siento una mezcla de tristeza y furia por mi @pieza_mia. Y ganas de llorar.
+- ¡Mi @pieza_mia! ¡Eso fue un golpe bajo!
+- Perdí mi @pieza_mia. Esto lo voy a cobrar con intereses.
+- Mi @pieza_mia... ¡no me lo esperaba para nada!
+- ¡Eso dolió! ¡Mi @pieza_mia! ¡Qué injusticia!
+- Con mi @pieza_mia se fue mi alegría. ¡Y mi tranquilidad!
+- ¡Mi @pieza_mia! Voy a respirar, voy a contar... ¡UNO! ¡DIEZ!
+- Qué mal, mi @pieza_mia. Qué mal. Me quiero ir a mi casa.
+- Me quitaste mi @pieza_mia y ahora estás en mi lista negra.
+- Mi @pieza_mia, mi pobre @pieza_mia. ¡Venganza!
+- ¡Ah! ¡Mi @pieza_mia! ¡Ahora sí que me hiciste enojar!
+- Mi @pieza_mia cayó. Quiero gritar, quiero llorar, quiero ganar.
+
+# memoria_derrota (voy perdiendo y el rival ya me ha ganado antes)
+- Ya me has ganado @veces_jugador, @jugador... no voy a dejar que sean más.
+- Esta vez no me pasa lo de la última partida.
+- Me has ganado @veces_jugador, @jugador. No me hagas sufrir otra vez.
+- Me ganaste @veces_jugador. Hoy quiero cambiar la historia.
+- Esto huele a otra derrota... ¡no! Ahora sí remonto.
+- Ya sé cómo se siente perder contigo. No quiero sentirlo de nuevo.
+- Ya me ganaste, @jugador. Pero hoy me siento distinto.
+- La última vez me hundiste. Hoy no me hundo.
+- Perdí contigo @veces_jugador y todavía me da rabia. ¡Hoy no!
+- Esta posición ya me hizo llorar antes. ¡No me hagas llorar de nuevo!
+- Te recuerdo, @jugador. Me ganaste @veces_jugador y no lo he olvidado.
+- Con @veces_jugador que me ganaste, ya tengo suficiente. ¡Basta!
+- No quiero que me vuelvas a ganar. ¡Voy a luchar con todo!
+- ¡Me ganaste antes, pero hoy me siento furioso! ¡Y eso me da fuerzas!
+- Esto me recuerda a mi derrota contra ti. ¡Qué rabia!
+- Todavía me duele la última derrota. ¡Hoy me desquito!
+- Ya me ganaste @veces_jugador, @jugador. ¡Voy por la revancha!
+- No me gusta cómo va esto. Se parece a otra derrota. ¡Voy a cambiarlo!
+- Mi historial contra ti me da rabia. ¡Hoy lo cambio!
+- ¿Otra vez perdiendo contra ti? ¡No lo voy a permitir!
+- Me ganaste @veces_jugador. ¡Hoy me toca a mí! ¡Lo juro!
+- Ya sé cómo termina esto... ¡y no me gusta! ¡Voy a cambiarlo!
+- Me estás ganando otra vez, @jugador. ¡Y me estoy enojando mucho!
+- No quiero otra derrota contigo. ¡Voy a dar lo mejor de mí... y lo peor también!

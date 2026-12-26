@@ -1,0 +1,43 @@
+# NeoChess - tablero personalizado
+# Se puede editar a mano. Las lineas que empiezan con # son comentarios.
+#
+# Piezas:  b<id> = blancas, n<id> = negras, . = vacia   (ej. b100 = rey blanco)
+# Casillas: . ninguna | VB VN VA victoria blancas/negras/ambos | TB TN TA tablas blancas/negras/ambos
+#           R rio | PB PN palacio blanco / negro
+version=1
+nombre=Invasión a Oriente
+tipo=chino
+filas=10
+columnas=9
+enroque=no
+muros=no
+duck=no
+voladoras=si
+sinJaques=no
+ahogadoJaque=si
+jaquePerpetuo=si
+dobleSalto=si
+inverso=no
+coronaciones=2, 3, 4, 5
+tablero:
+n2 n26 n29 n22 n100 n22 n29 n26 n2
+. . . . . . . . .
+. n9 . . . . . n9 .
+n28 . n28 . n28 . n28 . n28
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+b1 b1 b1 b1 b1 b1 b1 b1 b1
+b2 b3 b4 b5 b100 b30 b4 b3 b2
+casillas:
+. . . PN PN PN . . .
+. . . PN PN PN . . .
+. . . PN PN PN . . .
+. . . . . . . . .
+R R R R R R R R R
+R R R R R R R R R
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .

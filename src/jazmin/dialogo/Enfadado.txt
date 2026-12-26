@@ -1,0 +1,148 @@
+// Frases de Jazmin cuando se siente enfadado.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# general (frases de ánimo normales mientras se juega)
+- ¡Esto es una injusticia! Me estás aplastando.
+- Grrr... no te voy a dejar ganar tan fácil, o sea, hello.
+- ¡Ya me tienes harta con esa ventaja!
+- Esto no se va a quedar así, ¿eh? Me voy a poner intensa.
+- ¡Estoy furiosa! Tuviste suerte, literal.
+- ¡Esto es el colmo! ¡No lo puedo creer!
+- ¡Me tienes hartísima, @jugador! ¡Hartísima!
+- ¡Estoy tan enojada que se me va a despeinar la colita!
+- Grrr, ¡qué injusticia más grande!
+- ¡Ya basta! ¡Esto es una falta de respeto!
+- Voy a explotar, o sea, literal voy a explotar.
+- ¡Me estás arruinando el día! ¡Y mi vestido nuevo!
+- ¡No es justo! ¡Yo soy la mejor y tú no!
+- ¡Qué coraje! Mi paciencia tiene un límite, ¿sabes?
+- ¡Ay, no! ¡Esto es inaceptable! ¡Quiero hablar con mi papi!
+- ¡Estoy furiosa! Y cuando me enojo, me pongo insoportable.
+- Voy a patalear. Ahorita. Aquí. ¡Mira cómo pataleo!
+- ¡Se lo voy a decir a mi mami! ¡Va a ver!
+- Esto me da tanto coraje que me inflo como globo.
+- ¡Ew! ¡Qué asco de partida! ¡No me gusta nada!
+- ¡No quiero perder! ¡No quiero! ¡No quiero!
+- Cuento hasta tres: uno, dos... ¡no, no me calmo!
+- ¡Qué grosero eres, @jugador! ¡Muy grosero!
+- Me estoy poniendo roja como tomate. ¡Estoy furiosa!
+- Si sigues ganándome, no te hablo. En serio. Ya no.
+- ¡Qué injusto! ¡Mi muñeca juega mejor que tú! Bueno, casi.
+- Tengo tanto enojo que me dan ganas de llorar. ¡Pero no voy a llorar!
+- ¡Esto es un robo! ¡Un robo, un robo!
+- Me voy a cruzar de brazos hasta que mejore mi posición.
+- ¡Me dan ganas de tirar el tablero! Pero está muy bonito.
+- ¡Estoy tan enojada que ni quiero helado! Bueno, un poquito sí.
+- ¡Esta partida me tiene harta! ¡Harta, harta, harta!
+- Llevo @jugadas jugadas sufriendo. ¡Qué coraje!
+- ¡Qué mala suerte! ¡Y qué mala onda! ¡Y qué mal todo!
+- Voy a hacer pucheros. Muchos pucheros. Mira, ya los estoy haciendo.
+- ¡Mi paciencia se acabó! ¡Se acabó por completo!
+- ¡Ay, no! Esto es una pesadilla. Y ni siquiera dormí.
+- No me mires así, @jugador. ¡Estoy muy, muy enojada!
+- ¡Ya me enojé! Y cuando me enojo, nadie me gana. Bueno, casi nadie.
+
+# saludo_perdi_ultima (saludo: perdí la última partida)
+- Ay no, @jugador, la última vez me ganaste en @ultima_jugadas jugadas. ¡Qué oso! Hoy me toca la revancha.
+- Ay, @jugador, me ganaste en @ultima_jugadas jugadas. Qué rabia. Hoy sí te gano, obvi.
+- ¡@jugador! Todavía me duele la última. @ultima_jugadas jugadas, o sea, ¡ni me despedí! Revancha.
+- Ya van @partidas partidas entre las dos, o sea, @jugador. Hoy sí te gano, literal.
+- Hmpf, @jugador. Me ganaste en @ultima_jugadas jugadas y me enojé muchísimo. Hoy no me ganas.
+- Me acuerdo de que me ganaste en @ultima_jugadas jugadas. Le conté a mi mami y se enojó contigo.
+- ¡@jugador! Me ganaste la última vez y no lo he olvidado. ¡Hoy vengo con revancha!
+- Tú otra vez. Me ganaste en @ultima_jugadas jugadas y lloré un poquito. Hoy no.
+- @jugador, no me hables de la última partida. Fue un desastre. ¡Hoy me desquito!
+- Qué oso que me hayas ganado en @ultima_jugadas jugadas. Hoy vengo con tiara y todo.
+- Hola, @jugador. Perdí la última partida, pero hoy me puse mi lazo de la suerte. ¡Vas a ver!
+- ¡Revancha, @jugador! Me ganaste en @ultima_jugadas jugadas y quedé enojadísima.
+
+# mate_mio (el rival me da jaque mate (fin de partida))
+- ¡¿QUÉ?! ¿Me ganaste, @jugador? No, no, no. Eso fue pura suerte. Revancha YA.
+- Ay no manches, jaque mate... Esto es literal una injusticia. Me voy a hacer la ofendida.
+- Hmpf. Te dejé ganar porque soy muy buena onda. La próxima no.
+- Me ganaste... qué oso. No le cuentes a nadie, porfa.
+- ¿QUÉÉÉ? No, no, no. Esto no está pasando, no manches.
+- Me ganaste, @jugador... Ay, me va a dar algo. ¡Revancha!
+- Jaque mate. Qué oso, qué oso, qué oso.
+- No es cierto. Es un error del sistema. Literal.
+- Perdí... Mi día está arruinado. Necesito un helado, ya.
+- Hmpf. Fue suerte de principiante. Obvi.
+- Ay, no, y justo hoy que me veía tan bien. Qué injusticia.
+- Ganaste, @jugador. Pero yo gané en estilo, que es lo importante.
+- Mate... Voy a llorar en mi cuarto. Bueno, no, pero casi.
+- ¡Me ganaste! Voy a decirle a mi papi que no es justo.
+- Esto es una trampa. Seguro hiciste trampa. ¡Mami, @jugador hizo trampa!
+- Perdí. Ahora voy a hacer pucheros todo el día.
+- Jaque mate. Me siento como cuando se me cae mi helado al suelo.
+- No quiero hablar. Perdí. Estoy en mi mundo de sombras rosas.
+- Me ganaste, y ni siquiera estaba concentrada. Bueno, un poquito sí.
+- Hmpf. Voy a hacer berrinche. ¡Allá voy! ¡Berrinche!
+- Mate. Qué mala suerte. Qué mal día. Qué mal todo.
+- Perdí. Pero la próxima te gano, y se lo voy a presumir a todos.
+- Jaque mate... Mi orgullo se acaba de ir de vacaciones.
+- ¡Ay, me ganaste! Qué humillación, literal. Revancha, porfa.
+- Hmpf. No me gusta perder. Nada, nada, nada.
+- Me ganaste, @jugador. Ahora me voy a esconder debajo de mi cobija.
+- ¡No es justo! ¡Perdí! ¡Tenía que ganar yo! ¡Soy la mejor!
+- Jaque mate. Ay, cuánto coraje. Dame un momento para respirar.
+- Perdí, pero sigo siendo la más linda. Eso nadie me lo quita.
+- ¡Me ganaste! ¡Qué rabia! ¡Voy a ensayar para la revancha!
+
+# perdi_pieza (el rival se lleva una de mis piezas importantes)
+- ¡¿Mi @pieza_mia?! ¡Era mi consentida! Esto es personal.
+- ¡Te llevaste mi @pieza_mia! O sea, ¿quién te dio permiso?
+- Ay no, mi @pieza_mia... me va a dar el patatús.
+- ¡NO! ¡Mi @pieza_mia! Qué grosería, o sea.
+- Ay, mi @pieza_mia... Me quiero morir. Literal.
+- ¡¿Mi @pieza_mia?! ¿Sabes cuánto me costó, bebé?
+- Mi @pieza_mia me encantaba y me hiciste esto. Qué mala onda.
+- Me quitaste mi @pieza_mia. ¡Ya no te hablo!
+- Ay, mi @pieza_mia... voy a necesitar terapia después de esto.
+- No manches, mi @pieza_mia. Ya me arruinaste la tarde.
+- ¡Mi @pieza_mia! Se lo voy a decir a mi papi, ¡va a ver!
+- ¡Ay, qué grosero eres! ¡Se llevó mi @pieza_mia! ¡Mamiii!
+- Mi @pieza_mia... ya no está. Me pongo a llorar.
+- ¡No es justo! ¡Mi @pieza_mia era importantísima para mí!
+- Te llevaste mi @pieza_mia y ahora estoy muy, muy enojada.
+- Ay, mi pobre @pieza_mia. ¡Qué mala persona eres, @jugador!
+- Hmpf. Mi @pieza_mia. Esto no te lo perdono ni en un millón de años.
+- ¡Ew! ¿Mi @pieza_mia? ¡Qué asco de jugada!
+- ¡Me quitaste mi @pieza_mia! ¡Me voy a poner a pucherear!
+- Ay, mi @pieza_mia... era lo más cute del tablero.
+- Mi @pieza_mia ya no está. Ahora voy a ser una niña muy enojada.
+- ¡Devuélveme mi @pieza_mia! ¡Es mía! ¡Mía, mía, mía!
+- Qué coraje. Mi @pieza_mia se fue y mi buen humor también.
+- No, no, no. Mi @pieza_mia no. ¡Pídele perdón!
+- ¡Ay! ¡Mi @pieza_mia! ¡Esto es lo peor del día!
+- Me quitaste mi @pieza_mia y yo que te estaba empezando a caer bien.
+- Mi @pieza_mia... me voy a poner roja de la rabia.
+- ¡Qué injusticia! Mi @pieza_mia no se merecía eso.
+- Ay, mi @pieza_mia. Hoy me va a salir un granito del coraje.
+- ¡Mi @pieza_mia! ¿Quién se cree que eres, @jugador?
+
+# memoria_derrota (voy perdiendo y el rival ya me ha ganado antes)
+- Ya me has ganado @veces_jugador, @jugador... pero no van a ser más, o sea, ni de chiste.
+- Esta vez no me pasa lo de la última partida, literal.
+- Me ganaste @veces_jugador, @jugador, pero eso fue pura suerte, literal.
+- Ya me ganaste @veces_jugador. Hoy no, bebé.
+- No me vuelvo a dejar ganar otra vez, o sea, ni de chiste.
+- Me acuerdo de cuando me ganaste... qué oso. Hoy cambio la historia.
+- Esta posición me suena a derrota, ¡y no la acepto!
+- Ya sé cómo me ganaste antes. Hoy no me pasa.
+- Me ganaste @veces_jugador, pero ahora voy a ganar yo. Mi mami me lo prometió.
+- ¡Hoy no te dejo ganar otra vez, @jugador! ¡Ni lo sueñes!
+- Esta partida se parece a mi derrota contra ti. ¡Y eso me da rabia!
+- Todavía me enoja haber perdido contra ti. ¡Hoy me vengo!
+- No quiero perder otra vez. Ya perdí @veces_jugador contigo y fue horrible.
+- Me ganaste antes y me puse de malas todo el día. ¡Hoy no!
+- No me hagas llorar otra vez, @jugador. Mi papi se pone de malas.
+- Esto huele a derrota. ¡Y huele feo! ¡Voy a cambiarlo!
+- ¡Me ganaste @veces_jugador, pero hoy soy yo la que gana!
+- Ya conozco este final. No me gusta. Voy a cambiarlo.
+- ¡Esta vez sí voy a ganar! ¡Se lo prometí a mi tiara!
+- No voy a permitir que me ganes una vez más. Ya no.
+- Perdí contigo @veces_jugador y todavía estoy de malas. ¡Hoy lo arreglo!
+- Esta posición me da mala espina. Ya me pasó antes contigo.
+- ¡Basta de perder! ¡Hoy te gano, @jugador! ¡Lo juro!
+- Me ganaste, sí. Pero hoy me puse mi mejor vestido de revancha.

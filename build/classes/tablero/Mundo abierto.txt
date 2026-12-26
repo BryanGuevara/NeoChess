@@ -1,0 +1,63 @@
+# NeoChess - tablero personalizado
+# Se puede editar a mano. Las lineas que empiezan con # son comentarios.
+#
+# Piezas:  b<id> = blancas, n<id> = negras, . = vacia   (ej. b100 = rey blanco)
+# Casillas: . ninguna | VB VN VA victoria blancas/negras/ambos | TB TN TA tablas blancas/negras/ambos
+#           R rio | PB PN palacio blanco / negro
+version=1
+nombre=Mundo abierto
+tipo=occidental
+filas=20
+columnas=20
+enroque=no
+muros=no
+duck=no
+voladoras=no
+sinJaques=no
+ahogadoJaque=no
+jaquePerpetuo=no
+dobleSalto=si
+inverso=no
+coronaciones=5
+tablero:
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . n2 n3 n4 n5 n100 n4 n3 n2 . . . . . .
+. . . . . . n1 n1 n1 n1 n1 n1 n1 n1 . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . b1 b1 b1 b1 b1 b1 b1 b1 . . . . . .
+. . . . . . b2 b3 b4 b5 b100 b4 b3 b2 . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+casillas:
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . .

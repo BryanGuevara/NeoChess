@@ -1,0 +1,23 @@
+ANÁLISIS DE LA PARTIDA — Jazmin vs MiniMax (visto por Jazmin)
+Resultado: Gané (Checkmate)
+Mis jugadas: 103  |  Imprecisiones: 10  |  Errores: 11  |  Errores graves: 3
+
+MOMENTOS CLAVE (mis peores jugadas, qué oso)
+1) Jugada 37: Rxa7  — Error grave (perdí ≈ 3.1 peones de ventaja)
+   Tras la respuesta de MiniMax perdí ≈ 4.0 peones de material.
+   Yo habría jugado: Courier g6 → j3
+2) Jugada 47: lxk3  — Error grave (perdí ≈ 3.1 peones de ventaja)
+   Yo habría jugado: Peón l2 → k3
+3) Jugada 50: Rl8  — Error grave (perdí ≈ 3.1 peones de ventaja)
+   Tras la respuesta de MiniMax perdí ≈ 3.0 peones de material.
+   Yo habría jugado: Torre l1 → l8
+
+MI MEJOR JUGADA
+Jugada 60: Rxh7 (mejoré mi posición ≈ 5.1 peones).
+
+QUÉ MEJORAR (nota para mí)
+- En la jugada 37 dejé una pieza sin protección, qué oso; antes de mover, voy a revisar qué pieza mía queda atacada.
+
+(En variantes la evaluación se basa en material y movilidad; es una guía aproximada.)
+
+LECCION: En la jugada 37 dejé una pieza sin protección, qué oso; antes de mover, voy a revisar qué pieza mía queda atacada.

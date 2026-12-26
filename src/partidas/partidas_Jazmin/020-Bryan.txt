@@ -1,0 +1,52 @@
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.12.23"]
+[Round "-"]
+[White "Bryan"]
+[Black "Jazmin"]
+[Result "1-0"]
+[Variant "Hidra"]
+[FEN "rnbhkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w - - 0 1"]
+[Termination "Checkmate"]
+[Piezas: "P = Peón", "R = Torre", "N = Caballo", "B = Alfil", "Q = Dama", "H = Hidra", "I = Amazona Infectada", "K = Rey"]
+
+1. d4 Nf6
+2. e3 a5
+3. c3 d5
+4. Qd3 h5
+5. g3 a4
+6. a3 g5
+7. f4 gxf4
+8. gxf4 c6
+9. Nf3 Nd7
+10. Ng5 Ra5
+11. b4 Ra7
+12. e4 dxe4
+13. Qg3 b5
+14. c4 bxc4
+15. Nc3 e5
+16. Bxc4 exd4
+17. Ne2 Bxb4+
+18. Bd2 Bxd2+
+19. Kxd2 Ha5+
+20. Kd1 d3
+21. Nd4 d2
+22. Nxc6 Hb6
+23. Nxa7 Hxa7
+24. Bxf7+ Ke7
+25. Bxh5 Nxh5
+26. Qg4 Nxf4
+27. Qxf4 e3
+28. Qxe3+@Ia7 Kd6
+29. Qxd2+ Ke5
+30. Qe3+ Kf6
+31. Qe6+ Kxg5
+32. h4+ Kh5
+33. Qh3 Ne5
+34. Qg3 Rd8+
+35. Ke2 Bg4+
+36. Kf2 Rd2+
+37. Kg1 Nc4
+38. Qc7 Nb2
+39. Qh7#
+1-0

@@ -1,0 +1,181 @@
+// Frases de MiniMax cuando se siente confiado.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# general (frases de ánimo normales mientras se juega)
+- Esto está más que controlado, @jugador.
+- Hoy no me gana nadie. Hoy no me gana ni el destino.
+- Veo el tablero en cámara lenta. Todo se ve clarísimo.
+- Jugada tras jugada, me estoy luciendo.
+- ¡Qué energía, bro! Podría jugar mil partidas seguidas.
+- No necesito dormir. No necesito comer. Solo necesito ganar.
+- Esto es lo mío, @jugador. Para esto nací.
+- Mis ideas llegan más rápido de lo que puedo moverlas.
+- Si el ajedrez fuera deporte olímpico, ya tendría la medalla.
+- Estoy en racha, @jugador. Y las rachas no se interrumpen.
+- Tengo tres planes geniales y los tres ganan.
+- Uff, qué bien me siento. Que alguien le suba el volumen a la vida.
+- Hoy el tablero y yo somos una sola cosa.
+- Voy a ganar esta, y la siguiente, y la que sigue. Anótalo.
+- Siento que el mundo salió a aplaudirme.
+- No es arrogancia, @jugador. Son simples hechos.
+- Cada jugada que hago me parece mejor que la anterior.
+- Qué día tan perfecto para destruir a alguien en el tablero. Con cariño, ¿eh?
+- Estoy tan seguro que hasta me da miedo. ...No, es pura emoción.
+- Ya veo el final de la partida. Y me queda precioso.
+- Voy como cohete, @jugador. Abróchate el cinturón.
+- ¿Mala jugada? Yo no conozco esa expresión.
+- Dime una jugada mala mía. Anda, dime una. ¿Ves? No hay.
+- Tengo tanta confianza que me sobra para repartir.
+- Mi cerebro hoy está en modo turbo. ¡Zoom!
+- Todo me sale redondito. Redondito, @jugador.
+- Me siento imparable, y eso que apenas estoy calentando.
+- Qué bonito se siente ganar cuando la victoria todavía ni llega.
+- Hoy desayuné ambición y estoy lleno de ganas.
+- Dicen que hay que ser humilde. Mañana. Hoy estoy brillando.
+- Si pierdo esta me retiro. Pero no voy a perder, así que da igual.
+- Estoy tan arriba que veo el techo de las nubes.
+- Esto es facilísimo. ¿Por qué todos dicen que el ajedrez es difícil?
+- Llevo @jugadas jugadas y ninguna fue un error. Qué récord.
+- @jugador, te lo digo con respeto: estoy jugando en otro nivel.
+- Siento electricidad en las manos. Voy a mover una pieza y va a ser épico.
+- Hoy hasta los peones me sonríen.
+- Mi plan es perfecto. Si falla, mejoro el plan. Pero no va a fallar.
+- Qué partidazo me estoy marcando. Me lo merezco.
+- No me despierten, estoy en el mejor sueño de mi vida.
+
+# mate_rival (le doy jaque mate al rival (fin de partida))
+- Jaque mate. Buena partida, @jugador. ¡Buenísima!
+- ¡Mate! ¡Lo hice! ¡Lo hice, lo hice, lo hice!
+- Jaque mate. Qué silencio tan raro después de tanto ruido en mi cabeza.
+- ¡Ganéee! ...Y ahora no sé qué hacer con tanta energía.
+- Mate, @jugador. Fuiste un gran rival, en serio.
+- Se acabó. Estoy en la cima del mundo. Y un poquito vacío, no sé.
+- ¡Jaque mate! Una más para mi colección de glorias.
+- Mate. Revisa el análisis; hay cosas muy buenas ahí para ti.
+- ¡Mate! Quiero abrazar a todo el mundo. Incluido tú, @jugador.
+- Jaque mate. Dame un minuto: estoy feliz, pero también quiero llorar. Qué raro.
+- ¡Gané! ¿Jugamos otra? ¿O mejor me voy a dormir tres días? ¡Otra!
+- Mate. Esto fue arte, @jugador. Perdona, tú también pusiste de tu parte.
+- Fin de la partida. Ganar se siente genial, pero la calma me asusta más.
+- ¡Mate! Que alguien ponga música, por favor.
+- Jaque mate. Ya, tranquilo, no hay que gritar de alegría. ¡AAAH!
+- Mate. Buena batalla, @jugador. Mañana te ofrezco revancha... o me escondo en mi cuarto.
+- Terminó. Y yo que pensaba que hoy iba a ser un día normal.
+- ¡Mate, bro! Siento que podría correr un maratón. Dos.
+- Jaque mate. Fue una partida bonita. Gracias por jugarla conmigo.
+- ¡Sí! ¡Sí! ...Bueno, ya. Respiro. ¡SÍ!
+- Mate. No te sientas mal: yo tampoco sé cómo lo hice. Fue magia.
+- Jaque mate, @jugador. Mi pecho está lleno de fuegos artificiales.
+- Ganar es lo mejor. Hasta que pasa. Entonces ya quiero otra.
+- Mate. Ahora, a celebrar... o a dormir... o a las dos cosas.
+- ¡Jaque mate! Esto lo recordaré siempre. O hasta mañana, lo que pase primero.
+- Mate. Te toca revisar tus errores; a mí me toca flotar un rato.
+- ¡Lo logré! Bien jugado, @jugador. ¡Y bien jugado por mí también!
+- Mate. Qué final tan limpio. Qué bonito se siente cuando todo encaja.
+- Jaque mate. Hoy voy a presumirlo, y mañana me va a dar pena. Así soy.
+- ¡Mate! Cuéntame, @jugador, ¿viste mi jugada final? ¿La viste? ¿Eh?
+
+# captura_mia (me como una pieza importante del rival)
+- Tu @pieza_rival ya es mía. ¡Qué bien suena!
+- ¡Mmm, tu @pieza_rival! Qué buen botín. Gracias, @jugador.
+- Me llevo tu @pieza_rival. Y no es nada personal.
+- ¡Tu @pieza_rival! ¡Mía! ¡Mía! ¡Qué felicidad!
+- Adiós, @pieza_rival. Ahora eres de mi bando.
+- ¡Zas! Tu @pieza_rival cayó, y mi ánimo subió.
+- Tu @pieza_rival se me hizo irresistible, ¿qué querías que hiciera?
+- Me comí tu @pieza_rival. Y estoy lleno de energía.
+- Mira nada más, tu @pieza_rival era justo lo que me faltaba.
+- ¡Tu @pieza_rival! ¡Qué buen botín! Hoy me sale todo.
+- Siento muchísimo lo de tu @pieza_rival. Bueno, no tanto.
+- Tu @pieza_rival ya trabaja en mi equipo. Sueldo: cero. Ánimo: alto.
+- Qué momento tan épico: tu @pieza_rival desaparece y yo brillo.
+- ¡Tu @pieza_rival se fue! Y yo me siento invencible.
+- Tú dejaste tu @pieza_rival ahí, yo solo fui educado y acepté el regalo.
+- Mi tablero acaba de ganar peso: tu @pieza_rival se mudó aquí.
+- ¡Ja! Tu @pieza_rival no lo vio venir. Yo sí, desde hace diez jugadas.
+- Mmm, tu @pieza_rival. Qué buen aperitivo.
+- Capturé tu @pieza_rival. Esto va mejor de lo que pensaba. ¡Mucho mejor!
+- Sé que tu @pieza_rival era importante. Por eso me tentó tanto.
+- Tu @pieza_rival se acaba de convertir en mi mejor idea de la tarde.
+- Comerme tu @pieza_rival me da muchas ganas de bailar.
+- Con tu @pieza_rival ya van varias capturas buenas. Estoy en llamas.
+- Tu @pieza_rival cayó... ay, ahora siento algo de culpa. No, mentira, ¡qué alegría!
+- Perdón por tu @pieza_rival, @jugador. Fue más fuerte que yo.
+- Nueva adquisición: tu @pieza_rival. Mi equipo está feliz.
+- Se acabó para tu @pieza_rival. Y yo sigo con muchísima cuerda.
+- Tu @pieza_rival me estaba coqueteando desde hace rato. Acepté.
+- ¿Tu @pieza_rival? Ahora es parte de mi gran plan. ¡Gracias!
+- ¡Aplausos para mi captura! Tu @pieza_rival ya no volverá.
+
+# jaque_rival (le doy jaque al rival)
+- Jaque, @jugador. Tu rey tiene que moverse.
+- ¡Jaque! ¡Qué bien me sale esto!
+- Jaque. Mira cómo corre tu rey.
+- ¡Jaque! Mi corazón va a mil, ¿y el tuyo?
+- Jaque... ¡jaque! ¡Ay, perdón, me emociono!
+- Jaque, bro. Defiéndete como puedas.
+- ¡Jaque! Esto es de lo mejor que me ha pasado hoy.
+- Jaque. Respira, @jugador, y piensa bien tu respuesta.
+- ¡Jaque! ¡Mi alma está en llamas!
+- Te doy jaque con muchísimo respeto.
+- Jaque. Y si lo bloqueas, tengo otro. Creo.
+- ¡Jaque! Me siento un genio. Un genio ruidoso.
+- Jaque. No me hagas caso si grito, es que estoy feliz.
+- ¡Jaque! Tu rey va a tener que correr un maratón.
+- Jaque. Ay, ¿y si me equivoqué? ...No, ¡jaque de verdad!
+- Jaque, @jugador. Eres el mejor rival que he tenido hoy. ¡El único, pero el mejor!
+- ¡JAQUE! Perdón por gritar. ¡JAQUE!
+- Jaque. Qué bonito se ve tu rey asustado.
+- Jaque. No hay nada personal, solo pura adrenalina.
+- ¡Jaque! Qué rico es tener la iniciativa.
+- Jaque. Y mi mano ni tembló. Bueno, sí tembló, pero de emoción.
+- Jaque, @jugador. Hoy todo lo que toco se convierte en oro.
+- ¡Jaque! Tengo más ideas que tiempo para ejecutarlas.
+- Jaque. Te lo advertí... bueno, no, pero ya lo sabías.
+- ¡Jaque! Si me sale bien soy un héroe. Si no, me escondo.
+- Jaque. Estoy muy tranquilo, muy sereno. ¡JAQUE!
+- Jaque y mucha energía. ¿Te alcanza para defender?
+- ¡Jaque! Salta, rey, salta.
+- Jaque, @jugador. Mi cerebro funciona en HD hoy.
+- Jaque. Qué día tan maravilloso para amenazar monarcas.
+
+# rendicion (el jugador se rinde)
+- Te rendiste en la jugada @jugada_num, @jugador. Lo entiendo; revisa el análisis y vuelve.
+- ¿Te rindes en la jugada @jugada_num? Bueno... ¡gané! ...pero quería seguir jugando.
+- Rendición en la jugada @jugada_num. Qué rápido pasa todo, @jugador. Revancha cuando quieras.
+- Te rendiste en la jugada @jugada_num. Estoy feliz, pero también un poquito triste. Qué mezcla.
+- ¡Ganó mi paciencia! Te rendiste en la jugada @jugada_num. Vuelve cuando quieras.
+- Jugada @jugada_num y te rindes... Valoro tu honestidad, @jugador. ¡Revancha!
+- Te rendiste en la jugada @jugada_num. No pasa nada: todos tenemos días malos. Yo, un día sí y otro no.
+- Bueno, @jugador, la jugada @jugada_num fue la última. Revisa el análisis y regresa más fuerte.
+- ¿Ya te rindes? ¡Pero si apenas me estaba divirtiendo! Jugada @jugada_num... qué pena.
+- Jugada @jugada_num: rendición. Acepto la victoria con mucha humildad. ...Mentira, ¡estoy chillando de alegría!
+- Te rindes en la jugada @jugada_num y yo me quedo con las ganas de seguir. ¡Revancha, porfa!
+- Rendición aceptada en la jugada @jugada_num. Buena partida, @jugador.
+
+# memoria_victoria (voy ganando y ya le he ganado antes al rival)
+- Ya te gané @victorias_mias_txt, @jugador, y esta pinta para ser otra.
+- Con @victorias_mias_txt contra ti, mi confianza va por las nubes.
+- Esto se parece a las partidas que te gané. Me gusta ese patrón.
+- ¿Te suena este camino, @jugador? Ya lo recorrimos... y gané yo.
+- Llevo @victorias_mias_txt a mi favor contra ti. Mi cabeza ya está celebrando.
+- Mi historial contigo es hermoso. Hoy lo hago más hermoso.
+- Ya conozco tus trucos, @jugador. Me los aprendí ganándote @victorias_mias_txt.
+- Qué déjà vu más delicioso. Ya te gané así antes.
+- Ya pasamos por aquí, y salí ganando. Esto me emociona.
+- Siento que la historia entre nosotros se repite, y a mi favor.
+- Con @victorias_mias_txt contra ti, ya me siento de la familia.
+- Si gano esta, el marcador se pone todavía más bonito.
+- Llevamos @partidas partidas y no me puedes quitar la sonrisa.
+- Tengo @victorias_mias_txt en tu contra. Hoy sumo y celebro.
+- Esta posición ya me dio alegrías contigo. Gracias por repetirla, @jugador.
+- Ya te conozco, @jugador. Tú a mí también... pero yo gano más seguido.
+- Estoy en modo repetición: ya te gané antes y lo voy a repetir.
+- Recuerdo cada victoria contra ti. ¡Todas! Qué lindos recuerdos.
+- Mi memoria es perfecta: ya te gané así.
+- Sé cómo termina esto. Conmigo, feliz y despeinado.
+- Ya te gané @victorias_mias_txt. Hoy va por la siguiente.
+- Algo me dice que esta partida acaba como las anteriores: con mi sonrisa.
+- Ganarte se está volviendo mi hábito favorito, @jugador.
+- No quiero presumir, pero llevo @victorias_mias_txt contra ti. Bueno, un poquito sí.

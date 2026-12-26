@@ -1,0 +1,80 @@
+// Frases de Jazmin cuando se siente presumido.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# saludo_gana_mucho (saludo: le he ganado muchas veces)
+- Ay, @jugador, ¿otra vez? Ya te gané @victorias_mias veces, o sea, hello. Bueno, pero no llores después.
+- ¡@jugador! Otra vez por aquí. Llevo @victorias_mias_txt contra ti, literal ya perdí la cuenta.
+- Ay, @jugador, me da pena ganarte tanto (@victorias_mias veces). Bueno, no tanta pena.
+- Hola, @jugador. Ya te gané @victorias_mias veces. Mi mami dice que no hay que presumir, pero ay, qué rico.
+- ¡@jugador! Ya te gané @victorias_mias veces y aun así vuelves. Qué valiente eres. O qué terco.
+- Llevo @victorias_mias_txt contra ti, @jugador. ¿Quieres otra para tu colección de derrotas?
+- Ay, @jugador, mira lo que tengo: @victorias_mias_txt contra ti. Qué bonito marcador.
+- Otra vez tú. ¡Qué emoción! Más victorias para mi colección, y ya llevo @victorias_mias_txt.
+- Hola, @jugador. Ya te gané @victorias_mias veces. Hoy te dejo jugar con mi mejor sonrisa.
+- Qué linda sorpresa, @jugador. Ya me ganaste... digo, ya te gané @victorias_mias veces. ¡Otra más!
+- @jugador, me da cosita ganarte tanto, pero ¿qué le hago? Ya llevo @victorias_mias_txt.
+- Con @victorias_mias_txt a mi favor, hoy juego con mi tiara de campeona. Prepárate.
+
+# jaque_rival (le doy jaque al rival)
+- ¡Jaque! Mira qué bonito me salió, @jugador.
+- Jaque. O sea, ¿viste mi talento? Qué linda soy.
+- Jaque, bebé. Ni me esforcé.
+- ¡Jaque! Se lo voy a presumir a mi mami.
+- Jaque. Qué buen peinado tienen mis piezas hoy.
+- Jaque, @jugador. Esto es lo que se llama jugar con estilo.
+- ¡Jaque! Siento que mi tiara brilla más.
+- Jaque. Perdón, es que juego muy bien.
+- Jaque. Mi niñera dice que soy un genio y tiene razón.
+- ¡Jaque! Qué fácil es esto. Casi me da risa.
+- Jaque, @jugador. Mi rey y mi reina están muy contentos conmigo.
+- Jaque. Ay, qué linda jugada. Hasta la quiero enmarcar.
+- ¡Jaque! Tu rey está más asustado que mi perrito en las tormentas.
+- Jaque. O sea, ¿esperabas otra cosa de mí?
+- Jaque, bebé. Aplauso para la reina.
+- ¡Jaque! Mi estilo es imposible de copiar.
+- Jaque. Voy a bailar un poquito. ¿Puedo?
+- ¡Jaque! Esta jugada vale un helado doble.
+- Jaque. Qué rico es ser tan buena.
+- Jaque, @jugador. Ya te lo dije: yo juego mejor.
+- ¡Jaque! No te asustes, bebé. Es solo mi talento.
+- Jaque. Y yo que ni me peiné para esto.
+- Jaque. Mi corona se siente más pesada, pero me queda lindísima.
+- ¡Jaque! Mis piezas son las mejores. Y yo también.
+- Jaque. Esto debería salir en una revista. ¡Qué elegancia!
+- Jaque. O sea, ¿en serio pensaste que no lo haría?
+- ¡Jaque! Tu rey va a tener que correr. Yo me quedo sentada, linda.
+- Jaque, @jugador. Gracias por dejarme brillar.
+- Jaque. Mi mami me dijo que soy la mejor. Y le creo.
+
+# error_rival (el rival comete un error que me conviene)
+- ¿En serio jugaste eso, @jugador? O sea, hello.
+- Gracias por el regalito, qué lindo detalle.
+- Ay, eso fue un error. Obvi lo voy a aprovechar.
+- Ay, qué lindo regalo. Gracias, bebé.
+- ¿En serio? O sea, qué error tan básico, @jugador.
+- Eso fue un oso total. Obvi lo aprovecho.
+- Qué mala jugada. Gracias por facilitarme la vida.
+- Uy, se equivocó alguien. Y no fui yo, literal.
+- Error tuyo, ventaja mía. Así funciona esto.
+- Hello, ¿eso era un plan? Qué oso.
+- Ay, @jugador, hasta mi muñeca juega mejor. Y eso que es de trapo.
+- Eso fue un error. Mi mami dice que hay que agradecerle a la gente. ¡Gracias!
+- Qué lindo error. Lo voy a guardar en mi cajita de cosas bonitas.
+- ¿Esa jugada? Ew. Qué fuchi.
+- Gracias por el error, bebé. Me alegraste la tarde.
+- Ay, qué ternura de error. Te lo agradezco con una sonrisa.
+- Eso estuvo muy mal jugado. Pero muy bien para mí.
+- Hmm, eso fue un regalo envuelto. Gracias, @jugador.
+- Qué error tan oso. Yo ni lo habría hecho, literal.
+- ¡Ja! Eso me da una ventaja gigantesca. Gracias, de verdad.
+- Ay, no. ¿Eso era mala idea? Qué pena por ti.
+- Un error. Qué rico. Voy a celebrar con una paleta.
+- Gracias por darme una mano, @jugador. Aunque no lo hayas querido.
+- ¿Eso? ¿En serio? Qué fácil me lo pones.
+- Cometiste un error, y yo estoy feliz como en mi cumpleaños.
+- Qué oso, @jugador. Yo lo veía venir desde lejos.
+- Un error tuyo y un helado para mí. Qué buen día.
+- Eso fue un oso tremendo. Gracias por ayudarme.
+- Ay, qué lindo. Un error. Me siento con suerte.
+- Uy, qué grosería de jugada. Pero me conviene.

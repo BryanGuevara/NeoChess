@@ -1,0 +1,41 @@
+# NeoChess - tablero personalizado
+# Se puede editar a mano. Las lineas que empiezan con # son comentarios.
+#
+# Piezas:  b<id> = blancas, n<id> = negras, . = vacia   (ej. b100 = rey blanco)
+# Casillas: . ninguna | VB VN VA victoria blancas/negras/ambos | TB TN TA tablas blancas/negras/ambos
+#           R rio | PB PN palacio blanco / negro
+version=1
+nombre=Pastoreo
+tipo=occidental
+filas=9
+columnas=9
+enroque=no
+muros=no
+duck=no
+voladoras=no
+sinJaques=no
+ahogadoJaque=si
+jaquePerpetuo=si
+dobleSalto=no
+inverso=no
+coronaciones=5
+tablero:
+n19 . n36 n34 n34 n34 n36 . n19
+n35 n35 n35 n35 n35 n35 n35 n35 n35
+. n35 n35 n35 n35 n35 n35 n35 .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. b35 b35 b35 b35 b35 b35 b35 .
+b35 b35 b35 b35 b35 b35 b35 b35 b35
+b19 . b36 b34 b34 b34 b36 . b19
+casillas:
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .
+. . . . . . . . .

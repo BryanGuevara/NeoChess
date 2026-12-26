@@ -1,0 +1,17 @@
+ANÁLISIS DE LA PARTIDA — Jazmin vs Bryan (visto por Jazmin)
+Resultado: Gané (Checkmate)
+Mis jugadas: 8  |  Imprecisiones: 0  |  Errores: 1  |  Errores graves: 0
+
+MOMENTOS CLAVE (mis peores jugadas, qué oso)
+1) Jugada 4: Zd6  — Error (perdí ≈ 2.0 peones de ventaja)
+   Yo habría jugado: Unicornio c8 → e6
+
+MI MEJOR JUGADA
+Jugada 7: Gfg4+ (mejoré mi posición ≈ 16.8 peones).
+
+QUÉ MEJORAR (nota para mí)
+- Mi error más fuerte fue en la apertura (jugada 4): tengo que desarrollar mis piezas, enrocar pronto y no debilitar a mi rey.
+
+(En variantes la evaluación se basa en material y movilidad; es una guía aproximada.)
+
+LECCION: Mi error más fuerte fue en la apertura (jugada 4): tengo que desarrollar mis piezas, enrocar pronto y no debilitar a mi rey.

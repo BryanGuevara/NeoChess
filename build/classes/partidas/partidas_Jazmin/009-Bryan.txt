@@ -1,0 +1,45 @@
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.12.12"]
+[Round "-"]
+[White "Bryan"]
+[Black "Jazmin"]
+[Result "1/2-1/2"]
+[Variant "Tamerlán"]
+[FEN "Xe1cm1mg1mg1cm1eX/1rnexjwkfzjexnrX/Xp()p(EX)p(CM)p(E)p(W)p(K)p(FZ)p(J)p(MG)p(N)p(R)X/X11X/X11X/X11X/X11X/XP()P(EX)P(CM)P(E)P(W)P(K)P(FZ)P(J)P(MG)P(N)P(R)X/XRNExJWKFzJExNR1/XE1Cm1Mg1Mg1Cm1EX w - - 0 1"]
+[Termination "King reached draw square"]
+[Piezas: "R = Torre", "N = Caballo", "Cm = Camello", "X = Muro", "Fz = General", "W = Visir", "Mg = Máquina de guerra", "Ex = Explorador", "J = Jirafa", "E = Elefante", "K = Rey", "P = Peón de peones", "(R) = Peón de Torre", "(N) = Peón de Caballo", "(Cm) = Peón de Camello", "(J) = Peón de Jirafa", "(Fz) = Peón de General", "(W) = Peón de Visir", "(Mg) = Peón de Máquina de guerra", "(Ex) = Peón de Explorador", "(E) = Peón de Elefante", "(K) = Peón de Rey"]
+
+1. (W)f4 b7
+2. (K)g4 Cmi7
+3. (K)g5 Cme7
+4. (Fz)h4 Nd7
+5. Wg3 (K)g7
+6. (Ex)c4 Nj7
+7. Exb4 Nc5
+8. (Cm)d4 Cmxh4
+9. Wxh4 Cmxf4
+10. (E)xf4 Ne6
+11. (E)f5 Nf4+
+12. Kf3 Nxe2
+13. Kxe2 (J)i7
+14. Nj4 Exxf5
+15. Je3 Exxj1
+16. Nh3 Exxh3
+17. Fzxh3 (Ex)c7
+18. Ne1 (Fz)h7
+19. Ed3 (J)i6
+20. Ef5 Rj9
+21. Wi5 Nxi5
+22. (Mg)j4 Nxh3
+23. Ej3 Nxg5
+24. Mgf3 Nxf3
+25. Kxf3 (Cm)d7
+26. Ke4 (R)l7
+27. Kd5 (Ex)c6+
+28. Kd6 (K)g6
+29. Kc7 (K)xf5
+30. Kc8 Ed8
+31. Kxb9 Mgd10
+32. Ka9
+1/2-1/2

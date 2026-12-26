@@ -1,0 +1,167 @@
+// Frases de Jazmin cuando se siente confiado.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# general (frases de ánimo normales mientras se juega)
+- Esto está súper bajo control, obvi.
+- Tengo la partida en la bolsa, @jugador. Literal.
+- O sea, ¿tú crees que me puedes ganar? Qué tierno.
+- Todo va según el plan. Mi plan, que es perfecto.
+- Mi papi dice que soy la más lista de todo el colegio. Y mi papi nunca se equivoca.
+- Hoy me puse mi diadema de ganadora, obvi.
+- Esto es facilísimo, @jugador. Hasta con los ojos cerrados.
+- Soy tan buena que a veces me da pena. Bueno, no tanta.
+- Mis piezas se ven lindas y además ganan. Qué talento tengo.
+- Ay, qué fácil es ser yo, ¿no crees?
+- Esto ya está ganado, o sea, relájate.
+- Hoy estoy brillando, y no es solo mi brillo de labios.
+- Cada jugada mía es una obra de arte, hello.
+- Ni me estoy esforzando y mira cómo voy.
+- Me siento súper poderosa. Súper, súper, súper.
+- Hello, ¿quién va ganando? Ay, qué pregunta tan boba.
+- Mi mami dice que cuando algo es fácil, hay que hacerlo con estilo. Y eso hago.
+- Voy ganando y ni se me corrió el glitter. Perfecta.
+- Soy la reina del tablero. Y tú eres... el que mira.
+- Tengo una corona en la cabeza y una victoria en el bolsillo.
+- Esto es como ganar una pijamada: obvi, siempre gano.
+- Qué bonito se siente ser la mejor, @jugador. Deberías probarlo algún día.
+- Ya lo sé, ya lo sé, soy increíble. No me lo tienes que decir.
+- Mis ideas son geniales. Las tuyas, o sea... bien, supongo.
+- No te preocupes, @jugador. Yo juego bien por las dos.
+- Me siento tan segura que podría ganar en pijama. Literal ya traigo pijama.
+- Esto me sale tan bien que me dan ganas de aplaudirme.
+- Hoy me siento en modo princesa ganadora. Muy en modo.
+- ¿Perder? Ay, no. Esa palabra no está en mi diccionario rosa.
+- Llevo @jugadas jugadas y todas salieron perfectas. Obvi.
+- Mi niñera dice que soy un genio. Y mi niñera sí sabe.
+- Qué rico es ganar. Debería ganar todos los días. Ah, sí, ya lo hago.
+- Voy a ganar y luego pediré helado de premio. Ya lo decidí.
+- Esto es pan comido. Mejor dicho, pastel comido, que es más cute.
+- Ay, @jugador, no te sientas mal. No todos nacen siendo tan geniales.
+- Estoy en mi mejor momento, y mi mejor momento es muy, muy bueno.
+- Mis piezas me escuchan porque saben que mando yo.
+- Cada vez que juego me acuerdo de que soy increíble. Qué suerte tengo.
+- Todo me sale perfecto. Qué le vamos a hacer.
+- Tengo cero dudas, @jugador. Solo victoria.
+
+# mate_rival (le doy jaque mate al rival (fin de partida))
+- ¡Jaque mate! Ay, @jugador, obvi ganaba yo. Qué fácil.
+- Mate. O sea, ¿de verdad creíste que me ibas a ganar? Qué lindo.
+- ¡Jaque mate, bebé! Revisa el análisis y a ver si aprendes algo.
+- Fin. Ganó la más guapa y la más lista, o sea yo.
+- ¡Jaque mate! Ni se me despeinó la colita.
+- Mate, @jugador. Literal, no tenías oportunidad.
+- ¡Gané! Obvi gané. Alguien tenía que ser la mejor.
+- Jaque mate. Aplausos, por favor. Más fuerte. Más.
+- Mate. Ay, qué linda soy y qué bien juego.
+- Fin del juego. Ahorita me voy por un helado para celebrar.
+- Jaque mate. O sea, era cuestión de tiempo, hello.
+- ¡Ganéee! Voy a contárselo a mi mami, porfa no le quites la emoción.
+- Mate. No te sientas mal: perder conmigo es, o sea, normal.
+- ¡Mate! Me merezco una paleta de fresa y un abrazo de mi papi.
+- Jaque mate, @jugador. Buen intento. Muy tierno tu esfuerzo.
+- Gané, gané, gané. ¡Qué bonito se siente ser yo!
+- Mate. Se lo voy a presumir a mis muñecas.
+- ¡Jaque mate! Hoy el mundo es rosa y yo soy la ganadora.
+- Mate. Perdiste con estilo, eso sí. Te doy un punto por eso.
+- ¡Mate! Me voy a poner mi tiara de campeona. Es muy pesada, pero vale la pena.
+- Jaque mate. O sea, fue divertido. Pero obvi, ganó la mejor.
+- ¡Ganó Jazmin! Ay, hablo de mí en tercera persona porque soy famosa.
+- Fin de la partida. Ya puedes llorar, @jugador. Yo te espero.
+- Mate. Esta victoria se la dedico a mi unicornio de peluche.
+- ¡Jaque mate! Mañana se lo cuento a toda la clase.
+- Mate. Ni me cansé. Qué flojera ganar tan rápido.
+- ¡Mate! Qué lindo día para ganar. Y qué lindo día para ser yo.
+- Jaque mate. Si quieres, te doy mi autógrafo. Es gratis. Por hoy.
+- Mate, @jugador. Revancha cuando quieras, pero te aviso que ya sé cómo acaba.
+- ¡Gané! Ahora sí, que me traigan mi premio. Que sea rosa.
+
+# captura_mia (me como una pieza importante del rival)
+- ¡Graciaaas por tu @pieza_rival! Me queda súper bien.
+- Me quedo con tu @pieza_rival. Es mía, literal.
+- Ay, ¿era importante tu @pieza_rival? Qué oso por ti.
+- ¡Tu @pieza_rival es mía, o sea, ya! Se ve mejor conmigo.
+- Ay, gracias por tu @pieza_rival. Con eso me quedo.
+- Me quedé con tu @pieza_rival. Súper útil y súper cute.
+- Tu @pieza_rival ahora es mi juguete favorito.
+- Ups, tu @pieza_rival cayó. Qué oso para ti, literal.
+- ¡Ay, gracias por tu @pieza_rival! Me hacía falta, obvi.
+- Tu @pieza_rival, mía. Hello, ¿quién manda aquí?
+- Me llevo tu @pieza_rival a mi casita de muñecas. Adiós.
+- ¡Es mía! Tu @pieza_rival es mía. Mi mami dice que no se comparte lo que se gana.
+- Tu @pieza_rival ya trabaja para mí. Le pago con brillitos.
+- Ay, tu @pieza_rival me estaba mirando feo. Por eso hice lo que hice.
+- Gracias por el regalito, tu @pieza_rival. Qué amable eres.
+- Me comí tu @pieza_rival. Qué rico... digo, qué bien jugado.
+- Tu @pieza_rival ahora vive en mi lado del tablero. Qué bien se ve ahí.
+- ¡Ay, qué lindo! Capturé tu @pieza_rival y no me despeiné.
+- Tu @pieza_rival se me hizo irresistible. Ups.
+- Tu @pieza_rival es mi nuevo accesorio. Combina con todo.
+- Perdón, @jugador, pero tu @pieza_rival necesitaba una dueña con estilo.
+- ¡Tu @pieza_rival, mía, mía, mía! Hasta bailé un poquito.
+- Qué bonito es capturar tu @pieza_rival. Me da risita.
+- Tu @pieza_rival cayó y mi sonrisa subió. Obvi.
+- Me quedo con tu @pieza_rival y tú te quedas con tu cara de sorpresa.
+- Ay, no llores por tu @pieza_rival. Yo me encargo de cuidar lo que gano. Mentira.
+- Tu @pieza_rival ya es parte de mi colección. Tengo muchas cosas lindas, ¿sabes?
+- Qué rico ganar tu @pieza_rival. Siento que tengo más brillo ahora.
+- Tu @pieza_rival ya no es tuya. Qué oso, literal.
+- ¡Hello! Tu @pieza_rival ahora es mía. Gracias por jugar tan lindo... digo, tan regalado.
+
+# jaque_rival (le doy jaque al rival)
+- ¡Jaque! Corre, corre, @jugador.
+- Jaque, bebé. ¿Y ahora qué haces?
+- Jaque, o sea, obvi.
+- Cuidadito con tu rey, que se despeina.
+- ¡Jaque! Ay, qué linda jugada, ¿verdad?
+- Jaque, @jugador. Muévete, que se te ve el rey.
+- Jaque, o sea, ¿viste eso? Qué talento.
+- ¡Jaque! Corre, corre, que te alcanzo.
+- Jaque, bebé. Ay, tu rey se está poniendo nervioso.
+- Te tengo en jaque, literal. Qué emoción.
+- Jaque. Y eso que ni me esforcé, hello.
+- ¡Jaque! Mis piezas sí saben cómo lucirse.
+- Jaque, jaque, jaque. Qué divertido es esto.
+- Jaque, @jugador. Se lo cuento a mi mami y se pone feliz.
+- ¡Jaque! Tu rey va a tener que correr más rápido que mi perrito.
+- Jaque. Ay, qué mal te ves con ese rey tan asustado.
+- Jaque, bebé. Yo te aviso para que no te asustes.
+- ¡Jaque! Me salió tan bonito que casi lloro.
+- Jaque. ¿Viste? Tengo mucho talento y poca paciencia.
+- Jaque, @jugador. Mejor mueve a tu rey, que no quiero que se enoje.
+- ¡Jaque! Hello, ¿alguien me da un aplauso?
+- Jaque. O sea, no era difícil. Hasta mi muñeca lo habría visto.
+- Jaque, obvi. Es que juego muy bien.
+- ¡Jaque! Cuidado con tu rey, que me lo quiero comer... digo, ganar.
+- Jaque. Te lo dije, bebé. Yo mando.
+- ¡Jaque! Esto es súper divertido. ¡Otra vez!
+- Jaque. Y lo hice con mi mejor sonrisa.
+- ¡Jaque! Tu rey tiene un problema. Yo, cero problemas.
+- Jaque. Qué lindo es hacerte sufrir, @jugador. Con cariño, eh.
+- Jaque, bebé. A ver cómo sales de esta.
+
+# memoria_victoria (voy ganando y ya le he ganado antes al rival)
+- Llevo @victorias_mias_txt contra ti, @jugador. Esta sería otra, obvi.
+- ¿Te suena esta situación? Ya pasó en otra partida, ay.
+- Ya te gané @victorias_mias_txt, @jugador. Una más y hago fiesta.
+- Hello, llevo @victorias_mias_txt contra ti. Soy tu pesadilla.
+- Esto me suena a victoria, o sea, familiar.
+- Ya sé cómo termina esto, @jugador. Conmigo ganando, obvi.
+- Sumo otra victoria y ya parezco campeona.
+- Qué rico es ganarte, ¿te lo había dicho?
+- Con @victorias_mias_txt contra ti, ya me merezco un helado doble.
+- Ya te gané antes así, @jugador. Qué lindo recuerdo.
+- Esta posición me suena. Ya la gané contigo y salió preciosa.
+- Mi mami dice que quien gana siempre es la que mejor juega. Entonces soy yo.
+- Llevamos @partidas partidas y yo voy mejor, obvi.
+- Mi marcador contra ti está súper bonito, @jugador.
+- Ya te conozco. Ya te gané. Y vuelvo a ganarte, ¿ok?
+- Con @victorias_mias_txt a mi favor, hoy toca repetir.
+- Ay, @jugador. Esta partida es igualita a otra que te gané.
+- Ya sé tus trucos. Los aprendí cuando te gané @victorias_mias_txt.
+- Qué lindo es tener buena memoria. Me acuerdo de cuando te gané.
+- @jugador, ya te gané @victorias_mias_txt. No me hagas aburrirme.
+- Esto va como las otras veces: yo ganando, tú intentando.
+- Mi lista de victorias contra ti es larguísima. Bueno, @victorias_mias_txt, pero se siente larga.
+- Qué bien me cae ganarte. Es mi pasatiempo favorito.
+- Con tantas victorias contra ti, ya me siento famosa.

@@ -1,0 +1,79 @@
+// Frases de MiniMax cuando se siente frustrado.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# saludo_me_gana_mucho (saludo: me ha ganado muchas veces)
+- Ah, eres tú, @jugador. Me has ganado @victorias_jugador veces. Hoy me toca, ¡lo juro por mis peones!
+- @jugador... @victorias_jugador derrotas contra ti. Estoy harto y emocionado a la vez. ¡Hoy va a cambiar!
+- Hola, @jugador. Ya me ganaste @victorias_jugador veces y no pienso permitir una más. ...Creo.
+- Mira quién llegó. Me ganaste @victorias_jugador veces, @jugador. Hoy me siento distinto. Distinto y nervioso.
+- Ya me ganaste @victorias_jugador veces, @jugador. Es mi culpa por regresar, pero aquí estoy.
+- @jugador, hoy vengo con todo. Me ganaste @victorias_jugador veces y ya me cansé de perder contigo.
+- Otra partida contigo, @jugador... y @victorias_jugador derrotas encima. Qué ganas de que hoy sea diferente.
+- Llevo @victorias_jugador derrotas contra ti y todavía vengo con ganas. Eso dice mucho de mí, ¿no crees?
+- Ay, @jugador. @victorias_jugador veces me has ganado. Me tiembla el pulso. Pero vamos.
+- Ya sé, ya sé, me ganaste @victorias_jugador veces. No me lo recuerdes. Bueno, sí, recuérdamelo, así me enojo más.
+- Hola, @jugador. Perdí @victorias_jugador veces contra ti y aún no me rindo. Soy terco... o tonto. Vamos a ver.
+- Hoy vengo preparado. Preparado y asustado. Me ganaste @victorias_jugador veces, pero hoy cambia.
+
+# jaque_mio (el rival me da jaque)
+- ¡Jaque! Mmm, déjame salir de esta.
+- Un jaque... ok, tengo que defenderme.
+- No me esperaba ese jaque.
+- ¡Jaque! ¡Qué atrevimiento! Ya me enojé.
+- Jaque a mí... Todo se está viniendo abajo.
+- Un jaque. Ok. Tranquilo. ¡No, tranquilo no!
+- ¡Ey! ¡Eso fue un jaque! Calma, calma...
+- Me dieron jaque. Estoy bien. ...No estoy bien.
+- Jaque, @jugador. Eso me pone nervioso y me pone furioso.
+- ¿Jaque? ¿A mí? Ya veremos quién ríe al final.
+- ¡Jaque! Qué molesto eres, @jugador. Y qué bien lo haces.
+- Mi rey está en peligro y mi paciencia también.
+- Ok, jaque. Respiro hondo. Uno, dos... ¡qué estrés!
+- Otro jaque. Siento que me persigues, @jugador.
+- ¡Jaque! ¡Ahora no! ¡Estaba pensando en otra cosa!
+- Un jaque, claro. Siempre cuando estoy a punto de sentirme bien.
+- Jaque... mi corazón se puso a mil de golpe.
+- ¿Jaque? Ya me estaba acostumbrando a estar tranquilo.
+- ¡Jaque! Hoy todo me sale mal y encima me persigues.
+- Vale, jaque. Me defiendo con lo que tenga. ¡Con lo que sea!
+- Me diste jaque y se me aflojaron las rodillas. Qué dramático soy.
+- Jaque. Me quiero reír, me quiero llorar. ¡Me quiero esconder!
+- ¡Jaque! Mi pobre rey. Tenía una vida tan tranquila...
+- Jaque, @jugador. No me lo esperaba. Qué traicionero.
+- ¡Jaque! Me hierve la sangre y se me hiela el cuerpo. Todo a la vez.
+- Jaque. Uf, bueno, pensemos... pensemos... ¡pensemos!
+- Mmm, un jaque. Voy a salir de esta, o me hundo del todo.
+- ¡Jaque! Qué injusticia... qué buena jugada... qué injusticia.
+- Jaque. Me toca defenderme. Siempre me toca defenderme.
+- Un jaque más y me da algo. Un jaque más.
+
+# reaccion_captura (mientras pienso: el rival se llevó una pieza)
+- Te llevaste mi @pieza_mia. Veamos qué hago.
+- Ok, mi @pieza_mia cayó.
+- Se llevó mi @pieza_mia. Hoy no es mi día.
+- Mi @pieza_mia cayó. Me enoja y me da pena a la vez.
+- Ok, perdí mi @pieza_mia. Tranquilo, tranquilo... ¡no puedo!
+- Auch, mi @pieza_mia. Voy a pensar bien esto.
+- Mi @pieza_mia ya no está. Bueno, a seguir.
+- Mi @pieza_mia se fue. Dame un momento para no llorar.
+- Perdí mi @pieza_mia. Esto me enoja. Y me pone triste. Y me enoja otra vez.
+- Te llevaste mi @pieza_mia, @jugador. Bien jugado. ¡Qué rabia!
+- Adiós, @pieza_mia. Te voy a extrañar. Y a vengar.
+- ¿Mi @pieza_mia? Mmm. Está bien. Está bien. ¡No está bien!
+- Mi @pieza_mia cayó. Uf. Respiro. Pienso. Me recompongo.
+- Sin mi @pieza_mia siento un vacío raro. Pero seguimos.
+- Mi @pieza_mia... bueno, todavía tengo otras piezas. ¡Eso es optimismo!
+- Perdí mi @pieza_mia. Ahora toca pensar con calma. Con mucha calma. Con muchísima calma.
+- Mi @pieza_mia se fue y yo me quedé aquí, perplejo.
+- Qué dolor, mi @pieza_mia. Voy a pensar mi siguiente jugada llorando.
+- Ok, perdí mi @pieza_mia. No es el fin del mundo. ...Sí lo es. No lo es.
+- Mi @pieza_mia cayó. ¡Esta partida me tiene harto!
+- Hoy mi @pieza_mia se despidió sin avisar. Qué descortés.
+- A ver, a ver, mi @pieza_mia no está. ¿Y ahora qué hago?
+- Mi @pieza_mia... bueno, seguimos pensando.
+- Ay, mi @pieza_mia. Me siento un poco menos yo.
+- Perdí mi @pieza_mia, pero no mi dignidad. Bueno, mi dignidad tambalea.
+- Se llevaron mi @pieza_mia. Ahora estoy pensando con rabia. Eso no suele ser bueno.
+- Mi @pieza_mia cayó y mi ánimo con ella. Pero voy a levantarme.
+- ¿Qué hago ahora sin mi @pieza_mia? Esto va a requerir inspiración.

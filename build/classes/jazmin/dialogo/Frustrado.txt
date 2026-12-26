@@ -1,0 +1,79 @@
+// Frases de Jazmin cuando se siente frustrado.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# saludo_me_gana_mucho (saludo: me ha ganado muchas veces)
+- Ugh, @jugador... ya me ganaste @victorias_jugador veces. Hoy es MI día, literal.
+- Ay no, @jugador, me ganaste @victorias_jugador veces. Hoy me pongo mi mejor look para vencerte.
+- Ugh, @jugador, otra vez tú. @victorias_jugador derrotas... qué oso. Hoy no.
+- @jugador, ya me ganaste @victorias_jugador veces y se lo conté a mi mami. Se enojó contigo, obvi.
+- Hmpf. Tú otra vez, @jugador. @victorias_jugador veces me has ganado y ya me cansé. Hoy no.
+- Ay, @jugador, ¿sabes cuántas veces me has ganado? @victorias_jugador. Qué grosero. Hoy se acaba.
+- Me ganaste @victorias_jugador veces, @jugador. Hoy traigo mi diadema de la suerte.
+- Otra vez tú, @jugador. Ya van @victorias_jugador derrotas y me da coraje. Hoy es mi turno.
+- Ugh, @victorias_jugador veces. No me lo recuerdes. Bueno, sí, recuérdamelo para enojarme más.
+- Ay, @jugador, con @victorias_jugador derrotas contra ti ya ni me da gusto verte. Hoy cambia.
+- Hola, @jugador. Me ganaste @victorias_jugador veces. Hoy te voy a ganar yo, o hago berrinche.
+- No me vas a ganar otra vez, @jugador. @victorias_jugador derrotas son suficientes para una niña como yo.
+
+# jaque_mio (el rival me da jaque)
+- ¡¿Jaque?! Ay, qué grosero. Déjame salir de aquí.
+- Un jaque... ok, ok, me estoy defendiendo, no te emociones.
+- No manches, qué jaque tan inesperado.
+- ¡Jaque! Ay, qué intenso eres, @jugador.
+- ¿Un jaque? O sea, ¿en serio? Qué falta de respeto.
+- Ay, me asustaste. Casi se me cae el helado.
+- Jaque... ok, ok, me defiendo, pero qué grosero.
+- Un jaque, no manches. Me arruinaste la concentración.
+- ¡Ay! ¡Jaque! ¿Quién te dio permiso?
+- Jaque a mí. Qué descaro, literal.
+- ¡Jaque! Se lo voy a decir a mi mami.
+- Ay, no. Otro jaque. ¡Deja de molestarme!
+- ¡Qué grosería de jaque! Mi rey se asustó.
+- Jaque... ¡me dio un susto bien feo!
+- ¿Jaque? Ew. ¿Quién te enseñó a ser tan intenso?
+- Un jaque. Ok. Respiro. Ok. ¡Ay, qué nervios!
+- ¡Jaque! Mi rey está temblando. Y yo también.
+- No me gusta este jaque. Cámbialo, porfa.
+- Jaque, @jugador. Me da coraje, pero tengo que pensar con estilo.
+- Ay, un jaque. Mis piezas se pusieron nerviosas.
+- ¡Jaque! Qué oso, o sea. ¡Yo no lo vi venir!
+- ¡Jaque! Siento que me hormiguea todo el cuerpo.
+- Jaque, jaque, jaque. ¡Qué intenso! ¡No es bonito!
+- Jaque... Mi papi me dijo que respirara. Ahí voy: respiro.
+- Un jaque. Hmpf. ¡Ya me hiciste enojar, @jugador!
+- Me asustaste con ese jaque. ¡Qué mala onda!
+- Ay, qué grosero. Me diste jaque justo cuando estaba concentrada.
+- ¡Jaque! Mi corazoncito hizo ¡pum!
+- Jaque... a ver, a ver, ¿qué hago? Piensa, Jazmin.
+- ¿Jaque? ¡Ay, no! Eso no estaba en mi plan.
+
+# reaccion_captura (mientras pienso: el rival se llevó una pieza)
+- Te llevaste mi @pieza_mia. Qué grosero. Veamos qué hago.
+- Ay, mi @pieza_mia cayó. Qué oso.
+- Se llevó mi @pieza_mia. Qué descortés, ¿no?
+- Mi @pieza_mia cayó. Ay, qué mala onda, @jugador.
+- Ok, perdí mi @pieza_mia. Pero sigo viéndome bien.
+- Ay, mi @pieza_mia. Bueno, hay más, no pasa nada.
+- Mi @pieza_mia se fue. Qué oso, pero ya se me pasa.
+- Mi @pieza_mia... bueno, voy a hacer pucheros un ratito y sigo.
+- Ay, no. Mi @pieza_mia. Mi mami me dijo que no llorara. Voy a intentar.
+- Te llevaste mi @pieza_mia. Se lo voy a decir a mi papi.
+- Hmpf. Mi @pieza_mia ya no está. Qué coraje.
+- Perdí mi @pieza_mia. Qué oso. Ahora a pensar con estilo.
+- ¡Ay! Mi @pieza_mia. ¿Eso estaba permitido?
+- Mi @pieza_mia cayó. Qué feo se siente. Pero voy a seguir.
+- ¡Qué descaro! Te llevaste mi @pieza_mia sin pedir permiso.
+- Mi @pieza_mia... Ok. Respiro. Pienso. Respiro.
+- Ay, mi pobre @pieza_mia. Me quedé con una carita triste.
+- Ok, mi @pieza_mia se fue. Voy a sacar mi plan B. Y mi plan C.
+- Perdí mi @pieza_mia, pero no mi buen gusto. Sigamos.
+- Mi @pieza_mia cayó. Qué fuchi. Ahora a pensar.
+- Ay, mi @pieza_mia. Esto me tiene de malas.
+- Me quitaste mi @pieza_mia, @jugador. Eso no se hace.
+- Hmpf. Mi @pieza_mia ya no está y yo estoy muy ofendida.
+- Mi @pieza_mia... Ok, ok. Con calma. Con calma. ¡Qué estrés!
+- Ay, qué oso, perdí mi @pieza_mia. Pero ya me estoy recuperando.
+- ¡Mi @pieza_mia! Bueno, ya fue. Sigamos jugando.
+- Mi @pieza_mia se fue de paseo sin avisar. Qué mala educación.
+- Qué pena, mi @pieza_mia. Voy a pensar mi jugada con carita enojada.

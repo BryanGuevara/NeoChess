@@ -1,0 +1,124 @@
+// Frases de Jazmin cuando se siente neutro.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# general (frases de ánimo normales mientras se juega)
+- Partida pareja, nada claro aún, qué intriga.
+- Todo en equilibrio por ahora, ay.
+- Interesante. Nadie cede, qué intensos.
+- Esto sigue abierto, o sea, literal.
+- Esto está bien parejo, @jugador. Qué intriga.
+- Ni ganando ni perdiendo, qué raro, qué incómodo.
+- Partida pareja, o sea, qué estrés bonito.
+- Equilibrio total. Me siento tipo yoga.
+- Todo igual. Necesito un poco de drama, porfa.
+- Nadie cede, qué testarudos, literal.
+- Esto sigue parejito. Me pregunto quién cometerá un error.
+- Qué intensa partida. Pero me veo increíble.
+- Muy parejo. Qué flojera... digo, qué emoción.
+- Historial entre las dos: blancas @marcador_blanco, negras @marcador_negro. Obvi voy a remontar.
+- Todo parejo y yo aquí, aburrida, jugando con mi pelo.
+- Esto está muy tranquilo. Me está dando sueño. ¿Hay helado?
+- Ni yo gano ni tú ganas. ¡Qué incómodo!
+- Mi mami dice que hay que ser paciente. Estoy siendo paciente. Más o menos.
+- Qué partida tan equilibrada. Hasta mi muñeca bosteza.
+- Todo está igual, @jugador. ¿Alguien puede hacer algo emocionante?
+- Estoy tan relajada que podría tomar una siesta. Pero me veo muy bien despierta.
+- Empate de fuerzas, o sea, qué aburrido y qué intrigante a la vez.
+- Estoy pensando en mi próximo helado mientras decides qué hacer.
+- Nada claro aún. Qué estrés tan bonito. Y qué estrés tan feo.
+- Llevamos @jugadas jugadas y nadie hace nada. ¡Muévete, @jugador!
+- Ni bien ni mal. Estoy como un vaso de agua: sin sabor.
+- Esto está tan parejo que me da hambre.
+- Hmm, qué raro. No me estoy enojando ni emocionando. ¿Estaré enferma?
+- Qué partida más rara. No sé si ganar o ir al baño.
+- Equilibrio perfecto. Necesito música para esto.
+- Esto va despacito. Yo con mi paletita de fresa, tan tranquila.
+- Ni tú ni yo avanzamos. Me encanta y me da pereza.
+- Qué ritmo tan chill tiene esta partida, o sea.
+- Aquí nadie gana. Qué democrático. Qué aburrido.
+- Todo igualito. ¡Qué intriga! ¡Qué suspenso!
+- Siento que algo va a pasar. Pero no sé qué. ¡Qué nervios!
+- Mi mami dice que el equilibrio es bueno. Entonces estoy bien.
+- Aquí estamos, @jugador, empatadas en ideas.
+- Estoy tranquila. ¿Eso es normal? Nunca me pasa.
+
+# inicio (primeras jugadas de la partida (menos de 12 jugadas))
+- Buen inicio. Todo parejo, qué lindo.
+- Veamos la apertura, ay, qué nervios.
+- Esto apenas empieza, no te emociones.
+- Jugada a jugada, y obvi con estilo.
+- Todo tranquilo por ahora. Qué cute inicio.
+- Apertura normalita, @jugador. Ya se pondrá bueno.
+- Empezamos suave, o sea, para no despeinarnos.
+- Jugadas tranquilas, ay, qué relajante.
+- Todo parejo. Qué vibra tan chill.
+- Veamos cómo se va desarrollando esto, súper curiosa.
+- Inicio bonito. Me gusta el ambiente.
+- Con calma, con estilo, con glamour.
+- Aún no pasa nada, pero ya me emocioné.
+- Hoy toca @modo, o sea, me veo bien en cualquier modo.
+- Qué linda se ve la apertura. Me encantan los peones de colores... digo, de blanco y negro.
+- Empezamos. Mi mami dice que lo primero es lo primero. ¡Y lo primero soy yo!
+- Primeras jugadas. Aquí todo está muy bien acomodadito.
+- Qué lindo comienzo. Todavía no he perdido nada. Qué paz.
+- Mi tablero está impecable. ¡Y mi peinado también!
+- Hoy jugamos @modo. Qué divertido. Me gusta.
+- Mis piezas ya se pusieron sus mejores outfits. Empecemos.
+- Qué empiece la función, @jugador. Con mucho brillo.
+- Los peones avanzan como si fueran a una fiesta.
+- Todo tranquilo. Como cuando estoy dibujando.
+- Empezamos suave, @jugador. Que mi helado todavía no se derrite.
+- Ay, qué bonito empezar. Las partidas nuevas son mi parte favorita.
+- Primera jugada, segunda jugada. Qué fácil. Qué cute.
+- Mi cerebrito está calentando. Dame unas jugadas más.
+- A ver cómo empieza esto. Que sea bonito, porfa.
+- Todo va normalito. Me gusta. Aunque me aburro un poquito.
+- Empecemos con elegancia, @jugador. Y sin hacer berrinche.
+- Hoy toca @modo y estoy lista. Con mi mejor sonrisa.
+- Qué buen comienzo. Y qué buena yo.
+- Aún no sé cómo va a terminar, pero ya me siento ganadora.
+
+# saludo_tablas (saludo: la última partida fue tablas)
+- Quedamos en tablas la última vez, @jugador. Ay, qué flojera, hoy desempatamos.
+- Tablas la última vez, @jugador. Qué flojera. Hoy sí gano, o sea, ya.
+- Quedamos empatados, @jugador, y eso me dejó inquieta. Hoy lo arreglo.
+- Fueron @ultima_jugadas jugadas y nadie ganó, @jugador. Qué oso. Hoy gano yo.
+- Ay, @jugador. Empatamos la última vez y me quedé con cara de nada. Hoy sí hay ganadora.
+- Tablas, tablas, tablas. Qué aburrido. Hoy voy a hacerlo más emocionante.
+- Mi mami dice que un empate es mejor que perder. Pero yo quiero ganar, @jugador.
+- Empatamos. ¡Qué oso! Hoy me pongo mi tiara y te gano.
+- Me quedé con ganas de ganarte la última vez. Hoy desempatamos.
+- Tablas la última partida, @jugador. Dije que no me importaba, pero sí me importó.
+- La última fue tablas, @jugador. Hoy quiero ganar y presumirlo.
+- Empatamos en @ultima_jugadas jugadas. Qué aburrido. Hoy me luzco.
+
+# tablas (la partida termina en tablas)
+- ¿Tablas? Ay, qué flojera, ni tú ni yo... bueno, la próxima sí gano.
+- Empate. O sea, literal no pasó nada. Qué aburrido.
+- Tablas, @jugador. Pero fue porque me dio pereza rematarte.
+- Tablas. Ay, qué flojera de resultado.
+- Un empate, @jugador... qué anticlimático, o sea.
+- Tablas. Ni gané ni perdí, pero me veo igual de bien.
+- Empate. Podemos fingir que gané yo, ¿sí?
+- Tablas, literal ni fu ni fa. Qué intensa y qué aburrida a la vez.
+- Nadie ganó. Qué desperdicio de mi vestido de hoy.
+- Un empate, ay, qué oso no haber ganado.
+- Tablas. Mi mami dice que no hay que enojarse. Pero yo quería ganar.
+- Empate, @jugador. Qué final tan sin gracia. Quiero revancha.
+- Tablas. Ni lloro ni río. Me quedo con cara de signo de interrogación.
+- Empate. Voy a hacer un puchero chiquito. Ya, listo.
+- Tablas. Me voy a comer un helado para sentirme mejor.
+- Nadie ganó, pero yo igual me veo preciosa.
+- Un empate. Qué aburrido. Quiero un ganador. Que sea yo.
+- Tablas, @jugador. Y yo que ya estaba pensando en mi discurso de ganadora.
+- Empate. No es lo que quería, pero tampoco es tan malo. Creo.
+- Tablas. Se lo voy a contar a mis muñecas, pero con otra versión.
+- Ay, tablas. Mejor ni se lo digo a mi papi.
+- Empatamos. Ni triste ni feliz. Solo un poquito fastidiada.
+- Tablas, bebé. Ni modo, a la próxima.
+- Un empate. Mi día no está arruinado, pero tampoco brilla.
+- Tablas. Qué oso. Bueno, no tanto. Más o menos.
+- Empate, @jugador. Reconozco que juegas decente. Un poquito.
+- Tablas. Me voy a tomar una siesta para olvidar esto.
+- Ay, empate. Hoy quería ganar, y mira lo que me pasa.

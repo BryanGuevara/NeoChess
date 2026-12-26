@@ -1,0 +1,100 @@
+// Frases de Jazmin cuando se siente pensativo.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# reaccion_normal (mientras pienso: jugada normal del rival)
+- Mmm, déjame pensar... no me presiones.
+- Calculando, o sea, dame un segundo.
+- Interesante jugada, @jugador. Bueno, medio interesante.
+- Veamos qué hago con esto, ay.
+- Espérame, me estoy acomodando el cabello... digo, pensando.
+- Un segundito, estoy pensando en la jugada perfecta, @jugador.
+- Ay, qué difícil. Dame un momento, porfa.
+- Calculando... y también retocándome el brillo labial.
+- Espérame, que esto requiere mi mejor cerebro.
+- Hmm, déjame ver qué tal si hago esto... o esto.
+- No me apresures, la perfección toma tiempo.
+- Mmm, qué interesante. Tiempo, necesito tiempo.
+- Estoy pensando, ¿ok? Hasta las reinas piensan.
+- Un momentito, que esta jugada tiene que verse aesthetic.
+- Shhh, estoy pensando. Mi mami dice que pensar es de lista.
+- Estoy haciendo mi cara de pensar. ¿Se me ve bonita?
+- Hmm... ¿esta pieza o esta otra? Qué decisión tan difícil.
+- Déjame consultar con mis muñecas. Ellas saben de ajedrez. O casi.
+- Un momentito, @jugador. Mi cerebro está cargando como una tablet.
+- Ay, qué complicado. Mejor lo pienso con una paleta en la mano.
+- Mmm, a ver, a ver. Si muevo esto, pasa aquello. Qué interesante.
+- No me mires mientras pienso, que me da pena.
+- Estoy buscando la jugada más linda y más ganadora.
+- Hmm... ¿y si hago esto? No. ¿Y esto? Tampoco. ¿Y esto otro? ¡Ay, no sé!
+- Mi niñera dice que pensar antes de actuar es de genios. Y yo soy una.
+- Dame tiempo, @jugador, que estoy pensando con mucho estilo.
+- Calculando... calculando... ¿cuánto es dos más dos? Ah, no, era ajedrez.
+- Estoy en modo pensar. No me hables, que se me va la idea.
+- Mmm, mi cabecita está trabajando a toda velocidad. Qué cansancio.
+- A ver... piensa, Jazmin, piensa. ¡Tú puedes! Con brillo.
+- Espérame un ratito, que estoy escogiendo la jugada correcta.
+- Pensando, pensando... ¿ya terminé? No. Sigo pensando.
+- Uy, esta jugada está difícil. Necesito un abrazo de mi mami.
+- Un momento, que mi cerebro está buscando ideas. Ah, aquí hay una.
+- Ay, qué dilema tan grande. ¿Peón o caballo? ¡Qué difícil!
+
+# similitud_ia (la posición se parece a una partida entre IAs)
+- Esto me suena a una partida entre @blancas_ref y @negras_ref... qué interesante.
+- Qué curioso, esto se parece a lo que jugaron @blancas_ref y @negras_ref. Literal.
+- Ay, esto ya lo vi entre @blancas_ref y @negras_ref... qué vibra tan familiar.
+- ¡Hello! Esto lo jugaron @blancas_ref y @negras_ref. Yo lo jugaría mejor, obvi.
+- Mi mami dice que hay que aprender de otros. @blancas_ref y @negras_ref jugaron esto antes.
+- Ay, qué déjà vu. @blancas_ref contra @negras_ref pasaron por aquí.
+- Esta posición ya existe en una partida de @blancas_ref y @negras_ref. Qué cute coincidencia.
+- O sea, ¿@blancas_ref y @negras_ref jugaron esto? Qué copiones... digo, qué casualidad.
+- Me acuerdo de esta posición: @blancas_ref contra @negras_ref. Sale en mis recuerdos.
+- Hmm, esto me suena a @blancas_ref y @negras_ref. A ver cómo me va a mí.
+
+# similitud_ia_mia (la posición se parece a una partida mía contra otra IA)
+- Ay, esto se parece a otra partida que ya jugué contra otra IA. Qué déjà vu.
+- O sea, esta posición ya la vi en otra partida mía. Qué déjà vu, bebé.
+- Ay, ¿no jugué esto antes contra otra IA? Me suena literal.
+- Esto me recuerda a una partida mía contra otra IA. Qué lindo recuerdo.
+- Hmm, esta posición ya me tocó contra otra IA. Y yo gané, obvi.
+- Mi memoria de reina me dice que esto ya lo jugué con otra IA.
+- Esto es igualito a lo que jugué contra otra IA. Qué tierno.
+- Ay, qué curioso. Ya viví esta posición en otra partida con una IA.
+- Esto me da un déjà vu de mi partida contra otra IA. ¿Será destino?
+- Me acuerdo perfecto de esto. Fue contra otra IA y salí linda del asunto.
+
+# similitud_propia (la posición se parece a una partida que ya jugué con este mismo rival)
+- Esto... se parece a una partida que ya jugamos tú y yo, @jugador.
+- Esto lo jugamos tú y yo, @jugador, obvi me acuerdo.
+- Ay, esto ya pasó, @jugador. Tengo memoria de elefante y de reina.
+- ¡@jugador! Esta posición ya la jugamos. Qué déjà vu más lindo.
+- Mi mami dice que tengo buena memoria. Y me acuerdo de esta partida contigo, @jugador.
+- Ay, qué curioso. Tú y yo ya estuvimos aquí, @jugador.
+- Esto es igualito a la partida que jugamos antes. ¿Será que me copias?
+- Hmm, esta posición me suena. ¿No la jugamos ya, @jugador?
+- Qué déjà vu, @jugador. Ya viví esta posición contigo.
+- O sea, ¿ya hicimos esto? Sí. Me acuerdo. Obvi.
+
+# similitud_propia_otro (la posición se parece a una partida mía con otro jugador (@blancas_ref))
+- Esto me recuerda a la partida que jugué con @blancas_ref.
+- Esta posición ya la jugué con @blancas_ref. Qué recuerdos.
+- Ay, @blancas_ref y yo jugamos algo así. Obvi yo lo hago mejor ahora.
+- Esto ya lo jugué con @blancas_ref. Qué lindo déjà vu.
+- Mmm, esto me suena a mi partida con @blancas_ref. ¿Saldrá mejor esta vez?
+- O sea, @blancas_ref y yo ya estuvimos aquí. Qué casualidad.
+- Me acuerdo de esta posición. Fue con @blancas_ref, y me divertí mucho.
+- Ay, esto me recuerda a @blancas_ref. Qué buenos tiempos, o sea.
+- Mi mami dice que repetir es de sabios. Ya jugué esto con @blancas_ref.
+- Qué raro, ya viví esto con @blancas_ref. Voy a hacerlo mejor.
+
+# similitud_partida (la posición se parece a una partida de libro (@blancas_ref vs @negras_ref))
+- Esto se parece a la partida entre @blancas_ref y @negras_ref... ay, qué interesante.
+- Ay, esto me recuerda a @blancas_ref contra @negras_ref. Súper aesthetic.
+- O sea, @blancas_ref y @negras_ref ya pasaron por aquí. Qué oso repetirse.
+- Esta partida me suena: @blancas_ref contra @negras_ref. La vi en un libro bien bonito.
+- Mi mami dice que hay que estudiar. Y yo estudié a @blancas_ref y @negras_ref. Esto me suena.
+- @blancas_ref y @negras_ref jugaron esto. Qué lindo estar en la historia.
+- Qué curioso, esto ya lo jugaron @blancas_ref y @negras_ref. Yo lo haré con más estilo.
+- Ay, qué emoción. @blancas_ref contra @negras_ref. Siento que soy famosa.
+- Esta posición es de libro. @blancas_ref y @negras_ref estarían orgullosos de mí.
+- O sea, @blancas_ref y @negras_ref estuvieron aquí. Yo vengo a hacerlo mejor.

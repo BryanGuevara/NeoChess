@@ -1,0 +1,21 @@
+ANÁLISIS DE LA PARTIDA — Jazmin vs MiniMax (visto por Jazmin)
+Resultado: Perdí (Checkmate)
+Mis jugadas: 55  |  Imprecisiones: 7  |  Errores: 0  |  Errores graves: 2
+
+MOMENTOS CLAVE (mis peores jugadas, qué oso)
+1) Jugada 14: Og4  — Error grave (perdí ≈ 12.0 peones de ventaja)
+   Yo habría jugado: Oveja e3 → d3
+2) Jugada 35: Pab3  — Imprecisión (perdí ≈ 1.1 peones de ventaja)
+   Yo habría jugado: Pastor a2 → b3
+3) Jugada 36: Red5  — Error grave (MiniMax pasó a tener una ventaja decisiva, ugh)
+   Yo habría jugado: Resortera d4 → d5
+
+MI MEJOR JUGADA
+Jugada 10: Rea8 (mejoré mi posición ≈ 5.0 peones).
+
+QUÉ MEJORAR (nota para mí)
+- En la jugada 14 perdí ventaja táctica: antes de mover, voy a buscar los jaques y las capturas de MiniMax.
+
+(En variantes la evaluación se basa en material y movilidad; es una guía aproximada.)
+
+LECCION: En la jugada 14 perdí ventaja táctica: antes de mover, voy a buscar los jaques y las capturas de MiniMax.

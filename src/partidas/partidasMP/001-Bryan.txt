@@ -1,0 +1,36 @@
+[Event "Multijugador"]
+[Site "Local Engine"]
+[Date "2026.12.16"]
+[Round "-"]
+[Result "J1+J2+J3+J4+J5"]
+[Variant "Diez jugadores 2 equipos"]
+[Board "10x10"]
+[Termination "Jaque mate"]
+[J1 "Bryan - Rojo - Adelante - Equipo 1"]
+[J2 "Minimax - Azul - Adelante - Equipo 1"]
+[J3 "Jazmin - Amarillo - Adelante - Equipo 1"]
+[J4 "Minimax - Verde - Adelante - Equipo 1"]
+[J5 "Minimax - Turquesa - Adelante - Equipo 1"]
+[J6 "Jazmin - Naranja - Atrás - Equipo 2"]
+[J7 "Minimax - Rosa - Atrás - Equipo 2"]
+[J8 "Minimax - Celeste - Atrás - Equipo 2"]
+[J9 "Jazmin - Marrón - Atrás - Equipo 2"]
+[J10 "Minimax - Morado - Atrás - Equipo 2"]
+[FEN "J6K,J6Q,J7K,J7Q,J8K,J8Q,J9K,J9Q,J10K,J10Q/J6P,J6P,J7P,J7P,J8P,J8P,J9P,J9P,J10P,J10P/10/10/10/10/10/10/J1P,J1P,J2P,J2P,J3P,J3P,J4P,J4P,J5P,J5P/J1K,J1Q,J2K,J2Q,J3K,J3Q,J4K,J4Q,J5K,J5Q J1 1A,2A,3A,4A,5A,6A,7A,8A,9A,10A"]
+[Piezas: "P = Peón", "Q = Dama", "K = Rey"]
+
+1. J1:Pa2-a3 J2:Pc2-c3 J3:Pe2-e4 J4:Ph2-h3 J5:Pj2-j3 J6:Pb9-b7 J7:Pd9-d7 J8:Pf9-f8 J9:Ph9-h8 J10:Pi9-i8
+2. J1:Qb1-a2+ J2:Qd1-h5+ J3:Ke1-d1+ J4:Pg2-g3+ J5:Pi2-i3+ J6:Qb10-b9 J7:Kc10-b10 J8:Pe9-e8 J9:Ph8-h7 J10:Ki10-i9
+3. J1:Pb2-b4 J2:Qh5xe8# J3:Pf2-f4+ J4:Qh1-f3+ J5:Pj3-j4+ J6:Pa9-a7 J7:Pd7-d6 J8:Qf10-e9 J9:Kg10xh10 J10:Pi8xh7
+4. J1:Qa2-b2 J2:Qe8xe9+ J3:Qf1-e1+ J4:Kg1-h1+ J5:Qj1-j3+ J6:Qb9xh3+ J7:Qd10xe9+ J8:Ke10-d10+ J9:Kh10xg9+ J10:Qj10-f10+
+5. J1:Pa3-a4 J2:Pc3-c4+ J3:Qe1-e2+ J4:Kh1-g1+ J5:Qj3-f7+ J6:Qh3xi3+ J7:Pc9-c8+ J8:Kd10-c9+ J9:Kg9-g10+ J10:Ki9-h10+
+6. J1:Qb2-a3 J2:Kc1-b1 J3:Pe4-e5 J4:Kg1-h1 J5:Ki1-j1 J6:Qi3xj4+ J7:Pd6xe5+ J8:Kc9-b9+ J9:Kg10-g9+ J10:Pj9-j7+
+7. J1:Qa3-c1 J2:Pc4-c5 J3:Pf4xe5 J4:Qf3-f6+ J5:Kj1-i1+ J6:Qj4xb4+ J7:Kb10-a9+ J8:Kb9-a8+ J9:Kg9-g10+ J10:Qf10-i7+
+8. J1:Qc1-c2 J2:Kb1-a2 J3:Pe5-e6 J4:Qf6-e5+ J5:Ki1-j1+ J6:Qb4-b1# J7:Ka9-b10+ J8:Ka8-b9+ J9:Kg10-g9+ J10:Qi7xd2+
+9. J1:Qc2xb1 J2:Ka2-a3 J3:- J4:Qe5-j10# J5:Qf7xh7 J6:Pb7-b6 J7:Qe9xe6+ J8:Kb9-a9+ J9:Kg9-g10+ J10:-
+10. J1:Qb1xd1 J2:Pc5xb6 J3:- J4:Qj10xj7 J5:Kj1-j2 J6:Pa7xb6 J7:Qe6-f6+ J8:Ka9-a8+ J9:Kg10-g9+ J10:-
+11. J1:Ka1-b1 J2:Ka3-a2 J3:- J4:Qj7xe2 J5:Kj2-j1 J6:Ka10-b9 J7:Qf6-c6+ J8:Ka8-a9+ J9:Kg9-f10+ J10:-
+12. J1:Qd1xd2 J2:Ka2-a1 J3:- J4:Kh1-i1 J5:Qh7-a7# J6:Kb9-a10 J7:Qc6-f6+ J8:- J9:Kf10-g9+ J10:-
+13. J1:Pa4-a5 J2:Ka1-a2 J3:- J4:Qe2-e10+ J5:Qa7-b8# J6:Pb6xa5 J7:- J8:- J9:- J10:-
+14. J1:Qd2xa5 J2:Ka2-a1 J3:- J4:Qe10xc8# J5:- J6:- J7:- J8:- J9:- J10:-
+J1+J2+J3+J4+J5

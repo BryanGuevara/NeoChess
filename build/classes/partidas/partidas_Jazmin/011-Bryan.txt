@@ -1,0 +1,14 @@
+[Event "Bot Match"]
+[Site "Local Engine"]
+[Date "2026.12.13"]
+[Round "-"]
+[White "Bryan"]
+[Black "Jazmin"]
+[Result "1-0"]
+[Variant "Mi tablero"]
+[FEN "rnbqkbnr/uuuuuuuu/8/8/8/8/UUUUUUUU/RNBQKBNR w - - 0 1"]
+[Termination "Checkmate"]
+[Piezas: "R = Torre", "N = Caballo", "B = Alfil", "Q = Dama", "U = Unicornio", "K = Rey"]
+
+1. Ub5#
+1-0

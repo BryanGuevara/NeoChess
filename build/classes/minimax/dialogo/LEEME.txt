@@ -1,0 +1,44 @@
+LEEME - diálogos de MiniMax
+=======================
+
+Cada archivo es una emoción: Iniciando, Confiado, Presumido, Emocionado, Neutro, Pensativo,
+Confundido, Sorprendido, Frustrado, Triste y Enfadado (.txt).
+General.txt guarda frases que se agregan a otras (marcador y lección del saludo, etc.).
+
+FORMATO
+  // esto es un comentario
+  # nombre_seccion (descripción opcional)    <- situación en que se usan las frases de abajo
+  - una frase por línea, empezando con "- "
+
+Las secciones existen porque no todas las frases sirven en cualquier momento (una frase de
+"jaque mate" no puede salir a mitad de partida). En cada archivo, "general" son las frases de
+ánimo normales. Puedes agregar todas las frases que quieras a cualquier sección; se elige una al azar.
+Si una emoción no tiene esa sección, se usa la de General.txt o la sección "general" del archivo.
+
+VARIABLES (se escriben dentro de la frase)
+  @jugador            nombre del rival
+  @modo               modo de juego actual
+  @modo_pas           último modo que se jugó contra ese rival ("ninguno" si es la primera vez)
+  @marcador_blanco    victorias de quien juega con blancas (historial contra ese rival)
+  @marcador_negro     victorias de quien juega con negras
+  @partidas           partidas jugadas contra ese rival
+  @tablas             tablas contra ese rival
+  @victorias_jugador  veces que el rival me ha ganado (número)
+  @veces_jugador      igual, con la palabra: "1 vez" / "3 veces"
+  @victorias_mias     veces que yo le he ganado (número)
+  @victorias_mias_txt igual, con la palabra: "1 victoria" / "3 victorias"
+  @jugadas            jugadas (medias jugadas) de la partida actual
+  @jugada_num         número de jugada actual
+  @pieza_mia          pieza mía que me capturaron (en minúsculas: "dama")
+  @pieza_rival        pieza del rival que capturé
+  @leccion            lección del análisis de la última partida
+  @ultima_jugadas     jugadas que duró la última partida
+  @ultima_como        "te rendiste en la jugada N" / "te gané en N jugadas"
+  @blancas_ref        jugador de blancas de la partida parecida (secciones similitud_*)
+  @negras_ref         jugador de negras de la partida parecida
+  @tablas_txt         " - tablas N" si hay tablas, vacío si no (para el marcador del saludo)
+
+Escribe la variable seguida de un espacio o de un signo (@jugador, @modo.). Si escribes una
+variable que no existe se queda tal cual en la frase y se avisa en la consola.
+Para agregar una variable nueva: Frases.Datos (clases/Frases.java) y datos() en Dialogo.java.
+Después de editar los .txt vuelve a compilar (Clean and Build) para que se copien.

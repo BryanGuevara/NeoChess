@@ -1,0 +1,59 @@
+# NeoChess - tablero personalizado
+# Se puede editar a mano. Las lineas que empiezan con # son comentarios.
+#
+# Piezas:  b<id> = blancas, n<id> = negras, . = vacia   (ej. b100 = rey blanco)
+#          j<n>_<id> = pieza del jugador n (solo con multijugador=si, ej. j2_100 = rey del jugador 2)
+# Casillas: . ninguna | VB VN VA victoria blancas/negras/ambos | TB TN TA tablas blancas/negras/ambos
+#           R rio | PB PN palacio blanco / negro | V casilla vacia
+version=1
+nombre=Diez jugadores 2 equipos
+tipo=occidental
+filas=10
+columnas=10
+enroque=no
+muros=no
+duck=no
+voladoras=no
+piezasVoladoras=100
+piezasPalacio=100,22
+sinJaques=no
+ahogadoJaque=no
+jaquePerpetuo=no
+dobleSalto=si
+inverso=no
+coronaciones=5
+multijugador=si
+jugadores=10
+coronacionFila=0
+jugador1=ia:humano,color:rojo,dir:adelante,equipo:1
+jugador2=ia:minimax,color:azul,dir:adelante,equipo:1
+jugador3=ia:jazmin,color:amarillo,dir:adelante,equipo:1
+jugador4=ia:minimax,color:verde,dir:adelante,equipo:1
+jugador5=ia:minimax,color:turquesa,dir:adelante,equipo:1
+jugador6=ia:jazmin,color:naranja,dir:atras,equipo:2
+jugador7=ia:minimax,color:rosa,dir:atras,equipo:2
+jugador8=ia:minimax,color:celeste,dir:atras,equipo:2
+jugador9=ia:jazmin,color:marron,dir:atras,equipo:2
+jugador10=ia:minimax,color:morado,dir:atras,equipo:2
+tablero:
+j6_100 j6_5 j7_100 j7_5 j8_100 j8_5 j9_100 j9_5 j10_100 j10_5
+j6_1 j6_1 j7_1 j7_1 j8_1 j8_1 j9_1 j9_1 j10_1 j10_1
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+j1_1 j1_1 j2_1 j2_1 j3_1 j3_1 j4_1 j4_1 j5_1 j5_1
+j1_100 j1_5 j2_100 j2_5 j3_100 j3_5 j4_100 j4_5 j5_100 j5_5
+casillas:
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .

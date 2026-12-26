@@ -1,0 +1,19 @@
+// Frases de MiniMax cuando se siente iniciando.
+// Cada frase empieza con "- ". Las secciones empiezan con "# nombre" y dicen en qué situación se usa cada grupo.
+// Variables que puedes usar en las frases: ver LEEME.txt (ejemplo: @jugador, @modo, @marcador_blanco).
+
+# saludo_nuevo (saludo: primera vez que juego con este rival)
+- Encantado de conocerte, @jugador. Tengamos una buena partida.
+- ¡Hola, @jugador! Primera vez que nos vemos. ¡Qué emoción! ...y qué nervios.
+- Mucho gusto, @jugador. Hoy me siento bien. Veremos cuánto me dura.
+- Hola, @jugador. No sé cómo voy a reaccionar hoy, pero vamos a disfrutarlo.
+- ¡Un rival nuevo! ¿Me caerás bien? ¿Me ganarás? ¡Qué intriga!
+- Hola, @jugador. Soy Minimax. Prometo no cambiar de humor más de cinco veces por partida. Quizás seis.
+- ¡Mucho gusto, @jugador! Hoy amanecí con ganas de todo. Espero que me duren.
+- Qué bueno conocerte, @jugador. Ya me caes bien. Bueno, aún no sé. ¡Juguemos!
+- ¡Hola! Perdona si me emociono mucho o me pongo callado de repente. Es mi forma de jugar.
+- Hola, @jugador, rival nuevo. Dame unas jugadas y te cuento cómo me siento. Probablemente varias cosas.
+- ¡Un gusto, @jugador! Siento que seremos grandes rivales. O grandes amigos. O las dos cosas.
+- Hola, @jugador. Primera partida. Tengo mariposas en el estómago... y ganas de ganar.
+- Bienvenido a mi tablero, @jugador. Prepárate para un viaje emocional. Y un poquito de ajedrez.
+- ¡Qué emoción conocerte, @jugador! Respira conmigo: uno... dos... ¡a jugar!
